@@ -523,6 +523,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 
   function progress(text, fraction) {
     document.getElementById('load-what').textContent = text;
+    if (refreshing) document.getElementById('progress').textContent = cachedNote() + ' \u00b7 refreshing: ' + text;
     var detail = /(\d[\d,]*\/\d[\d,]*)/.exec(text);
     var li = live.step && document.querySelector('#steps li[data-step="' + live.step + '"] small');
     if (li) li.textContent = detail ? detail[1] : '';
@@ -1584,8 +1585,8 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
      ['Accounts read on the homeserver', s.scanned],
      ['Accounts that could not be read', s.unread],
      ['Confirmed Loopky accounts', t.accounts],
-     ['Requests made', requests],
-     ['Failed requests', failures],
+     ['Requests made', s.requests],
+     ['Failed requests', s.failures],
      ['Scanned at', s.at]].concat(Object.keys(s.capped).map(function (k) {
       return ['Limit reached, counts are a lower bound', k + ' \u00d7 ' + fmt(s.capped[k])];
     })).forEach(function (r) {
@@ -1596,6 +1597,64 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     });
 
     document.getElementById('out').hidden = false;
+  }
+
+  /* ---------------- cache ---------------- */
+
+  /* The last finished scan, kept in IndexedDB per Nexus/homeserver pair. Opening the page
+     draws it at once, then scans again in the background when it is older than FRESH_MS,
+     and swaps in the new numbers only when that scan finishes. ?fresh=1 skips the cache. */
+  var CACHE_DB = 'loopky-dashboard';
+  var CACHE_STORE = 'snapshots';
+  var CACHE_VERSION = 1;
+  var CACHE_KEY = NEXUS + '|' + HOMESERVER;
+  var FRESH_MS = 15 * 60000;
+  var MAX_AGE_MS = 7 * DAY;
+  /* Render-time and scan-only fields: render recomputes the first, never reads the second. */
+  var UNCACHED_RE = /^(srsChunks|settings|pStudied|pReviews|pCreated|pStudiers)$/;
+
+  function openDb() {
+    return new Promise(function (done, fail) {
+      if (!window.indexedDB) { fail(new Error('no IndexedDB')); return; }
+      var req = indexedDB.open(CACHE_DB, 1);
+      req.onupgradeneeded = function () { req.result.createObjectStore(CACHE_STORE); };
+      req.onsuccess = function () { done(req.result); };
+      req.onerror = function () { fail(req.error); };
+      req.onblocked = function () { fail(new Error('IndexedDB blocked')); };
+    });
+  }
+
+  function cacheTx(mode, work) {
+    return openDb().then(function (db) {
+      return new Promise(function (done, fail) {
+        var tx = db.transaction(CACHE_STORE, mode);
+        var req = work(tx.objectStore(CACHE_STORE));
+        tx.oncomplete = function () { db.close(); done(req && req.result); };
+        tx.onerror = tx.onabort = function () { db.close(); fail(tx.error); };
+      });
+    });
+  }
+
+  /* Null when there is nothing usable: no IndexedDB, another format, or too old to trust. */
+  function readCache() {
+    return cacheTx('readonly', function (store) { return store.get(CACHE_KEY); }).then(function (snap) {
+      if (!snap || snap.v !== CACHE_VERSION || !snap.data || !(Date.now() - snap.savedAt < MAX_AGE_MS)) return null;
+      return snap;
+    }).catch(function () { return null; });
+  }
+
+  function writeCache(data) {
+    try {
+      var copy = JSON.parse(JSON.stringify(data, function (key, value) { return UNCACHED_RE.test(key) ? undefined : value; }));
+      return cacheTx('readwrite', function (store) {
+        return store.put({ v: CACHE_VERSION, savedAt: Date.now(), data: copy }, CACHE_KEY);
+      }).catch(function () { /* a full or blocked store only costs the next visit a scan */ });
+    } catch (e) { return Promise.resolve(); }
+  }
+
+  function ageText(t) {
+    var m = Math.round((Date.now() - t) / 60000);
+    return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : m < 1440 ? Math.round(m / 60) + 'h ago' : Math.round(m / 1440) + 'd ago';
   }
 
   /* ---------------- wiring ---------------- */
@@ -1640,10 +1699,27 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     if (on) outEl.hidden = true;
   }
 
-  function start() {
+  /* True while a scan runs behind a cached dashboard that stays on screen. */
+  var refreshing = false;
+  var cachedAt = 0;
+  function cachedNote() {
+    return 'Showing the scan from ' + ageText(cachedAt) + (last && last.deep ? '' : ' \u00b7 review state skipped');
+  }
+
+  function showSnapshot(data) {
+    last = data;
+    showLoading(false);
+    fillPeriods();
+    setPeriod(periodKey);
+    exportBtn.disabled = false;
+  }
+
+  function start(background) {
+    background = background === true && !!last;
     var deep = document.getElementById('deep').checked;
+    refreshing = background;
     runBtn.disabled = true;
-    exportBtn.disabled = true;
+    if (!background) exportBtn.disabled = true;
     requests = 0;
     failures = 0;
     capped = {};
@@ -1654,8 +1730,8 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     document.querySelector('.counter[data-count="reviews"]').hidden = !deep;
     loadingEl.classList.remove('failed');
     document.getElementById('load-retry').hidden = true;
-    statusEl.textContent = '';
-    showLoading(true);
+    statusEl.textContent = background ? cachedNote() + ' \u00b7 refreshing\u2026' : '';
+    if (!background) showLoading(true);
     progress('Read live from Nexus and the homeserver, in this browser.', 0);
     requestAnimationFrame(tick);
 
@@ -1663,22 +1739,30 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       step('numbers');
       progress('Drawing the dashboard', 1);
       /* One frame for the last counts and the full bar before the panel goes. */
-      return new Promise(function (done) { setTimeout(done, 450); }).then(function () {
-        last = summarize(raw, deep);
-        last.scanned = Object.keys(raw.accounts).length;
+      return new Promise(function (done) { setTimeout(done, background ? 0 : 450); }).then(function () {
+        var fresh = summarize(raw, deep);
+        fresh.scanned = Object.keys(raw.accounts).length;
+        fresh.requests = requests;
+        fresh.failures = failures;
         var took = Math.round((Date.now() - live.startedAt) / 1000);
         live.startedAt = 0;
-        showLoading(false);
-        fillPeriods();
-        setPeriod(periodKey);
+        refreshing = false;
+        cachedAt = Date.now();
+        writeCache(fresh);
+        showSnapshot(fresh);
         statusEl.textContent = 'Scanned ' + new Date().toLocaleTimeString('en', { hour: '2-digit', minute: '2-digit' }) +
           ' \u00b7 ' + took + 's \u00b7 ' + requests.toLocaleString('en') + ' requests' +
           (failures ? ', ' + failures + ' failed' : '') + (deep ? '' : ' \u00b7 review state skipped') +
           (last.unread ? ' \u00b7 ' + last.unread + ' accounts could not be read, rescan for a full count' : '');
-        exportBtn.disabled = false;
       });
     }).catch(function (e) {
       live.startedAt = 0;
+      refreshing = false;
+      if (background) {
+        /* The cached numbers stay; only the refresh failed. */
+        statusEl.textContent = cachedNote() + ' \u00b7 refresh failed: ' + ((e && e.message) ? e.message : String(e)) + '. Press Rescan to try again.';
+        return;
+      }
       loadingEl.classList.add('failed');
       document.getElementById('load-title').textContent = 'The scan stopped';
       document.getElementById('load-what').textContent = (e && e.message) ? e.message : String(e);
@@ -1687,8 +1771,8 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     }).then(function () { runBtn.disabled = false; });
   }
 
-  runBtn.addEventListener('click', start);
-  document.querySelector('#load-retry button').addEventListener('click', start);
+  runBtn.addEventListener('click', function () { start(!!last); });
+  document.querySelector('#load-retry button').addEventListener('click', function () { start(false); });
 
   exportBtn.addEventListener('click', function () {
     if (!last) return;
@@ -1703,8 +1787,17 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
   });
 
-  /* No confirmation step: opening the page is the request. */
-  start();
+  /* No confirmation step: opening the page is the request. A cached scan is drawn at once,
+     and refreshed behind it when stale; with no cache the page scans as before. */
+  (params.get('fresh') ? Promise.resolve(null) : readCache()).then(function (snap) {
+    if (!snap) { start(false); return; }
+    cachedAt = snap.savedAt;
+    document.getElementById('deep').checked = !!snap.data.deep;
+    showSnapshot(snap.data);
+    runBtn.disabled = false;
+    statusEl.textContent = cachedNote();
+    if (Date.now() - snap.savedAt >= FRESH_MS) start(true);
+  });
 })();
 </script>
 </body>
