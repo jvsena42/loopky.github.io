@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/ko/medical-students/",
       "inLanguage": "ko",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -197,7 +206,7 @@
       <p class="fineprint">무료. 광고 없음. 오픈소스.</p>
     </div>
     <div class="ghero-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-deck.webp" width="1280" height="800" alt="태블릿에 표시된 덱, 통계 옆에 전체 카드 목록" loading="eager" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-deck.webp" data-ios-src="../../assets/img/guides/tablet-deck-ios.webp" data-ios-height="960" width="1280" height="800" alt="태블릿에 표시된 덱, 통계 옆에 전체 카드 목록" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -247,7 +256,7 @@
       </div>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-answer.webp" width="540" height="1200" alt="카드를 평가하는 화면, 버튼마다 다음 복습이 표시됨" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="카드를 평가하는 화면, 버튼마다 다음 복습이 표시됨" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -259,7 +268,7 @@
       <p>이미지가 많은 카드는 태블릿에서 가장 잘 보이고, 평가 버튼도 카드 바로 옆에 있습니다.</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-answer.webp" width="1280" height="800" alt="태블릿에서 카드를 평가하는 화면" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-answer.webp" data-ios-src="../../assets/img/guides/tablet-answer-ios.webp" data-ios-height="960" width="1280" height="800" alt="태블릿에서 카드를 평가하는 화면" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

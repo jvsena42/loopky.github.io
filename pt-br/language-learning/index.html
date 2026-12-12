@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/pt-br/language-learning/",
       "inLanguage": "pt-BR",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -189,7 +198,7 @@
       <p class="fineprint">Grátis. Sem anúncios. Open source.</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-study.webp" width="540" height="1200" alt="Uma carta de estudo com os botões Ouvir e Falar" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-study.webp" data-ios-src="../../assets/img/guides/phone-study-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Uma carta de estudo com os botões Ouvir e Falar" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -228,7 +237,7 @@
       <p>Cada lado do baralho tem seu próprio idioma, do japonês ao português do Brasil. As vozes vêm do seu celular, e as gravações nunca são guardadas.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-answer.webp" width="540" height="1200" alt="Dando nota a uma carta, cada botão mostrando a próxima revisão" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Dando nota a uma carta, cada botão mostrando a próxima revisão" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -240,7 +249,7 @@
       <p>Cole uma lista de palavras das suas anotações ou de uma planilha. O Loopky acha o separador e monta as cartas. Ou peça para uma IA escrever o baralho.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-paste.webp" width="540" height="1200" alt="Colando uma lista de palavras no Loopky" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Colando uma lista de palavras no Loopky" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -252,7 +261,7 @@
       <p>A aba Descobrir lista baralhos públicos por idioma e tópico. Siga um, ou clone e deixe do seu jeito.</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-discover.webp" width="1280" height="800" alt="A aba Descobrir num tablet" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-discover.webp" data-ios-src="../../assets/img/guides/tablet-discover-ios.webp" data-ios-height="960" width="1280" height="800" alt="A aba Descobrir num tablet" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

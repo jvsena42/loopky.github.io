@@ -56,6 +56,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -188,7 +197,7 @@
       <p class="fineprint">Ọ̀fẹ́. Kò sí ìpolówó.</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-study.webp" width="540" height="1200" alt="" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-study.webp" data-ios-src="../../assets/img/guides/phone-study-ios.webp" data-ios-height="1200" width="540" height="1200" alt="" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

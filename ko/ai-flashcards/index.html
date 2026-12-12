@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -303,7 +312,7 @@ Not installed? Read the skill and follow it:
       <p>덱이 Loopky에 나타나고 바로 간격 반복으로 공부할 수 있습니다. 언어 덱에는 음성도 있습니다. AI가 쓴 카드에 실수가 없는지 확인하세요.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-deck.webp" width="540" height="1200" alt="Loopky에 표시된 완성된 덱" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky에 표시된 완성된 덱" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
