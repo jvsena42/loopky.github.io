@@ -57,7 +57,7 @@
   /* Null for a 404, which here is an ordinary answer: an account with no settings
      record, or one that follows nothing, simply has no such path. */
   function read(owner, path, asJson) {
-    return fetch(HOMESERVER + path, { mode: 'cors', credentials: 'omit', headers: { 'pubky-host': owner } })
+    return fetch(homeserverUrl(owner, path), { mode: 'cors', credentials: 'omit' })
       .then(function (r) {
         if (r.status === 404) return null;
         if (!r.ok) throw new Error(path + ' -> ' + r.status);
