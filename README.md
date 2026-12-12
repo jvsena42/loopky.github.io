@@ -74,6 +74,16 @@ sends nothing. Author names come from Nexus `POST /v0/stream/users/by_ids`, a hu
 per request, rather than one `/v0/user` read per author. Nexus has nothing that
 returns the manifests themselves, so those stay one read each.
 
+The finished list is kept in `localStorage`: for 15 minutes it stands in for a walk, and
+for a week it is what the grid shows while a new walk runs. A walk that missed decks is
+shown but not kept.
+
+Both servers speak HTTP/1.1, so a browser holds six connections to each and no more.
+Asking for more at once does nothing; only fewer requests make these pages faster. The
+dashboard works the same way: one `/pub/` listing per account in place of a listing per
+folder, names and self-tags from `users/by_ids`, and tag records, whose id is a hash of
+what they say, kept in IndexedDB between scans.
+
 Three details are carried over from the app because each one is load-bearing:
 
 - **`skip` advances by the window asked for, never by what came back.** It is an

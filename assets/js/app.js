@@ -215,6 +215,7 @@
   var failed = false;
   /* Whether the live walk has been started; until then the snapshot is all there is. */
   var walking = false;
+  var naming = false;
   var selected = [];
   var query = '';
   var shown = PAGE;
@@ -463,15 +464,20 @@
   function startDiscover() {
     if (!grid) return;
     walking = true;
-    renderDiscover();
+    /* An earlier visit's list, searchable while the new walk runs. If that walk fails,
+       the list stays. */
+    var kept = keptDecks(FRESH_MS) ? null : keptDecks(MAX_AGE_MS);
+    if (kept) adoptDecks(kept); else renderDiscover();
 
-    loadDecks().then(function (list) {
-      if (!list.length) { failed = true; renderDiscover(); return; }
-      adoptDecks(list);
-    }).catch(function () {
+    function unreachable() {
+      if (kept) return;
       failed = true;
       renderDiscover();
-    });
+    }
+    loadDecks().then(function (list) {
+      if (!list.length) { unreachable(); return; }
+      adoptDecks(list);
+    }).catch(unreachable);
   }
 
   /* The live walk reads every deck on the network, a few hundred requests, so it
@@ -501,12 +507,16 @@
     list.forEach(function (d) {
       if (authors.indexOf(d.author) === -1) authors.push(d.author);
     });
+    /* Names land on the list on screen by then, which a finished walk may have swapped
+       in, and a batch of them draws the grid once. */
     resolveNames(authors, function (pubky, name) {
       var touched = false;
-      list.forEach(function (d) {
+      (decks || []).forEach(function (d) {
         if (d.author === pubky) { d.authorName = name; touched = true; }
       });
-      if (touched && decks === list) renderDiscover();
+      if (!touched || naming) return;
+      naming = true;
+      setTimeout(function () { naming = false; renderDiscover(); }, 0);
     });
   }
 

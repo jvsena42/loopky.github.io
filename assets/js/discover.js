@@ -116,7 +116,7 @@ function taggedSubjects(skip) {
         at: (r.details && r.details.indexed_at) || 0,
       };
     });
-  }).catch(function () { return []; });
+  }).catch(function () { walkComplete = false; return []; });
 }
 
 /**
@@ -269,7 +269,11 @@ function verifiedDeck(subject) {
       deck.at = subject.at;
       return deck;
     })
-    .catch(function () { return null; });
+    .catch(function (e) {
+      /* A 404 is an answer, the deck is gone. Anything else is a deck this walk missed. */
+      if (!/ -> 404$/.test(e && e.message)) missedDecks++;
+      return null;
+    });
 }
 
 /* ---------------- put together ---------------- */
@@ -294,13 +298,43 @@ function rank(a, b) {
     (b.at - a.at);
 }
 
+/* ---------------- the list, kept between visits ---------------- */
+
+/* The last walk, kept in this browser, so coming back or switching language does not
+   read every manifest again. It stands in for a walk while it is under FRESH_MS old; up
+   to MAX_AGE_MS it is only something to show while a new walk runs. */
+var DECKS_KEY = 'loopky-discover-1';
+var FRESH_MS = 15 * 60000;
+var MAX_AGE_MS = 7 * 86400000;
+
+/* What went wrong in the walk: an incomplete list is shown but never kept. */
+var walkComplete = true;
+var missedDecks = 0;
+
+function keptDecks(maxAge) {
+  try {
+    var kept = JSON.parse(localStorage.getItem(DECKS_KEY));
+    var age = Date.now() - kept.at;
+    return age >= 0 && age < maxAge && Array.isArray(kept.decks) && kept.decks.length ? kept.decks : null;
+  } catch (e) { return null; }
+}
+
+function keepDecks(list) {
+  /* A few decks fail every time, so a handful missed does not spoil the list. */
+  if (!list.length || !walkComplete || missedDecks > list.length / 20) return;
+  try {
+    localStorage.setItem(DECKS_KEY, JSON.stringify({ at: Date.now(), decks: list }));
+  } catch (e) { /* storage off or full: the next visit walks again */ }
+}
+
 /* The one walk in flight or done, so the grid and a WebMCP tool call (webmcp.js)
    share a fetch rather than each paging the indexer. Dropped when it fails or comes
    back empty, which is what the grid's "Try again" retries. */
 var loadedDecks = null;
 
 /**
- * Every deck on the network, fetched once per page load.
+ * Every deck on the network, fetched once per page load, or not at all when a walk
+ * from the last few minutes is at hand.
  *
  * [onPartial] is called with the decks verified so far, each time a batch lands, so
  * the grid fills as the manifests arrive rather than after the slowest one. Only the
@@ -309,8 +343,13 @@ var loadedDecks = null;
  */
 function loadDecks(onPartial) {
   if (!loadedDecks) {
+    var fresh = keptDecks(FRESH_MS);
+    if (fresh) return (loadedDecks = Promise.resolve(fresh));
+    walkComplete = true;
+    missedDecks = 0;
     loadedDecks = walkDecks(onPartial).then(function (list) {
       if (!list.length) loadedDecks = null;
+      keepDecks(list);
       return list;
     }, function (e) {
       loadedDecks = null;

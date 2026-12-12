@@ -381,7 +381,13 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
   var DAY = 86400000;
   var AGAIN_DELAY_MS = 600000;
   var CONCURRENCY = 8;
+  /* Tag and post reads at once within one account. Both servers speak HTTP/1.1, so a browser
+     sends six at a time whatever is asked; two left an account with hundreds of tags reading
+     alone at a third of that. */
+  var PER_ACCOUNT = 6;
   var LIST_PAGE = 500;
+  var SURVEY_PAGE = 1000;   /* the most one homeserver listing returns */
+  var USERS_PER_REQUEST = 100;   /* the most /v0/stream/users/by_ids accepts */
   var MAX_LIST_PAGES = 40;
   var NEXUS_WINDOW = 100;
   var POST_WINDOW = 50;   /* the most /v0/stream/posts accepts */
@@ -417,7 +423,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
   /* Rate limits (429), server errors and dropped connections are retried with backoff,
      honouring Retry-After. Without this each scan lost a different few accounts to
      transient errors, so the totals changed from one scan to the next. */
-  function http(url, headers) {
+  function http(url, init) {
     var attempt = 0;
     function later(r) {
       var after = r && parseFloat(r.headers.get('retry-after'));
@@ -427,7 +433,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     }
     function go() {
       requests++;
-      return fetch(url, { mode: 'cors', credentials: 'omit', headers: headers || undefined }).then(function (r) {
+      return fetch(url, Object.assign({ mode: 'cors', credentials: 'omit' }, init)).then(function (r) {
         if ((r.status === 429 || r.status >= 500) && attempt < RETRIES) return later(r);
         return r;
       }, function (e) {
@@ -439,20 +445,28 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     return go();
   }
 
-  function nexus(path) {
-    return http(NEXUS + path).then(function (r) {
+  function nexus(path, body) {
+    return http(NEXUS + path, body && {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
+    }).then(function (r) {
       if (!r.ok) { failures++; var e = new Error(path + ' -> ' + r.status); e.status = r.status; throw e; }
       return r.json();
     });
   }
 
-  /* Null for a 404: an account that never wrote the path. */
+  /* Null for a 404: an account that never wrote the path. The account goes in the query
+     rather than the `pubky-host` header, which would cost every read a CORS preflight. */
   function hs(owner, path, asJson) {
-    return http(HOMESERVER + path, { 'pubky-host': owner }).then(function (r) {
+    return http(HOMESERVER + path + (path.indexOf('?') < 0 ? '?' : '&') + 'pubky-host=' + owner).then(function (r) {
       if (r.status === 404) return null;
       if (!r.ok) { failures++; throw new Error(path + ' -> ' + r.status); }
       return asJson ? r.json().catch(function () { return null; }) : r.text();
     });
+  }
+
+  function uriLines(text) {
+    return (text || '').split('\n').map(function (l) { return l.trim(); })
+      .filter(function (l) { return l.indexOf('pubky://') === 0; });
   }
 
   /* Every entry under [dir], following the cursor; stops on a page that adds nothing. */
@@ -466,8 +480,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       var q = '?limit=' + LIST_PAGE + (shallow ? '&shallow=true' : '') +
         (cursor ? '&cursor=' + encodeURIComponent(cursor) : '');
       return hs(owner, dir + q, false).then(function (text) {
-        var lines = (text || '').split('\n').map(function (l) { return l.trim(); })
-          .filter(function (l) { return l.indexOf('pubky://') === 0; });
+        var lines = uriLines(text);
         var fresh = lines.filter(function (l) { return !seen[l]; });
         fresh.forEach(function (l) { seen[l] = true; all.push(l); });
         if (lines.length < LIST_PAGE || !fresh.length) return all;
@@ -569,6 +582,45 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     }
     function note(name, count, error, info) { sources[name] = { count: count, error: error || null, info: info || null }; }
 
+    /* What an account holds, from one listing of everything under /pub/. Nearly every account
+       fits in one page, and that page answers every folder listing below and says which
+       records exist at all. An account too big for it is null here and is listed folder by
+       folder instead. */
+    var trees = {};
+    function survey(p) {
+      return hs(p, '/pub/?limit=' + SURVEY_PAGE, false).then(function (text) {
+        var lines = uriLines(text);
+        trees[p] = lines.length < SURVEY_PAGE ? lines : null;
+      }, function () { trees[p] = null; });
+    }
+    function entries(p, dir, shallow) {
+      if (!trees[p]) return listAll(p, dir, shallow);
+      var root = 'pubky://' + p + dir;
+      var under = trees[p].filter(function (l) { return l.indexOf(root) === 0; });
+      if (!shallow) return Promise.resolve(under);
+      var first = {};
+      under.forEach(function (l) { first[root + /^[^/]*\/?/.exec(l.slice(root.length))[0]] = true; });
+      return Promise.resolve(Object.keys(first));
+    }
+    /* One JSON record, or null without asking when the survey shows it is not there. */
+    function record(p, path) {
+      if (trees[p] && trees[p].indexOf('pubky://' + p + path) < 0) return Promise.resolve(null);
+      return hs(p, path, true);
+    }
+
+    /* A tag record. Its id is a hash of the URI and label inside, so one read before says the
+       same thing now: these are kept between scans, and a rescan reads only new ones. */
+    function tagRecord(p, path) {
+      var key = p + path;
+      if (tagCache[key]) return Promise.resolve(tagCache[key]);
+      return hs(p, path, true).then(function (t) {
+        if (t && typeof t.uri === 'string' && typeof t.label === 'string') {
+          tagCache[key] = { uri: t.uri, label: t.label, created_at: t.created_at };
+        }
+        return t;
+      });
+    }
+
     /* 1. The loopky-deck stream, paged by the window asked for (an offset into the raw set).
        Not scoped to an app: Nexus answers `app=` with a 400 since pubky-nexus#1129, so the
        stream carries anything labelled loopky-deck, and only deck manifests are kept. A page
@@ -604,9 +656,29 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 
     /* 2. The deck's followers: Loopky writes loopky-followed when someone follows. Only the
        author puts topic labels on a deck, so anyone else's label came from another client and
-       is not a lead worth five homeserver reads. */
+       is not a lead worth a homeserver read. The loopky-followed stream names the few decks
+       anyone follows; only those are looked up, or every deck when that stream fails. */
+    function followedDecks() {
+      var uris = {};
+      var pages = 0;
+      function more() {
+        if (pages >= MAX_NEXUS_PAGES) { cap('Nexus loopky-followed stream pages'); return Promise.resolve(); }
+        var at = NEXUS_WINDOW * pages++;
+        return nexus('/v0/stream/resources?tags=loopky-followed&sorting=timeline&limit=' +
+          NEXUS_WINDOW + '&skip=' + at).then(function (list) {
+          if (!Array.isArray(list) || !list.length) return;
+          list.forEach(function (r) { uris[(r.details && r.details.uri) || ''] = true; });
+          return more();
+        });
+      }
+      return more().then(function () {
+        return Object.keys(nexusDecks).filter(function (k) { return uris[nexusDecks[k].uri]; });
+      }, function () { return Object.keys(nexusDecks); });
+    }
     function deckTaggers() {
-      var keys = Object.keys(nexusDecks);
+      return followedDecks().then(readDeckTaggers);
+    }
+    function readDeckTaggers(keys) {
       var done = 0;
       var taggers = {};
       return pooled(keys, CONCURRENCY, function (key) {
@@ -699,9 +771,33 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       return more().then(function () { done(); }, done);
     }
 
-    /* 5. Verify the directory: a loopky-user tag counts only when the account put it on itself. */
+    /* 5. Verify the directory: a loopky-user tag counts only when the account put it on itself.
+       Nexus returns users a hundred at a time with their name and first few tags and taggers,
+       which settles nearly all of them. Whoever it leaves open is asked about alone. */
+    var names = {};
+    function nexusUsers() {
+      var all = Object.keys(candidates);
+      var batches = [];
+      for (var i = 0; i < all.length; i += USERS_PER_REQUEST) batches.push(all.slice(i, i + USERS_PER_REQUEST));
+      progress('Nexus: names and self-tags');
+      return pooled(batches, CONCURRENCY, function (ids) {
+        return nexus('/v0/stream/users/by_ids', { user_ids: ids }).then(function (list) {
+          (Array.isArray(list) ? list : []).forEach(function (u) {
+            var d = (u && u.details) || {};
+            if (!candidates[d.id]) return;
+            if (typeof d.name === 'string' && !PUBKY_RE.test(d.name)) names[d.id] = d.name.trim();
+            (u.tags || []).forEach(function (t) {
+              if (t.label === 'loopky-user' && (t.taggers || []).indexOf(d.id) >= 0 &&
+                  candidates[d.id].via['loopky-user directory']) selfTagged[d.id] = true;
+            });
+          });
+        });
+      });
+    }
     function verifySelfTags() {
-      var dir = Object.keys(candidates).filter(function (p) { return candidates[p].via['loopky-user directory']; });
+      var dir = Object.keys(candidates).filter(function (p) {
+        return candidates[p].via['loopky-user directory'] && !selfTagged[p];
+      });
       return pooled(dir, CONCURRENCY, function (p) {
         return nexus('/v0/user/' + p + '/taggers/loopky-user?limit=100').then(function (res) {
           var users = (res && res.users) || (Array.isArray(res) ? res : []);
@@ -725,14 +821,18 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     function readAccount(p) {
       var a = { pubky: p, name: '', decks: [], subs: [], srsChunks: [], studied: {}, states: 0,
         lastReview: 0, firstSeen: 0, hasSettings: false, any: false, settings: null };
-      return Promise.all([
-        listAll(p, '/pub/loopky/decks/', true),
-        listAll(p, '/pub/loopky/subscriptions/', false),
-        listAll(p, '/pub/loopky/srs/', false),
-        hs(p, '/pub/loopky/settings.json', true).catch(function () { return null; }),
-        hs(p, '/pub/pubky.app/profile.json', true).catch(function () { return null; }),
-        hs(p, '/pub/social/v1/profile.json', true).catch(function () { return null; }),
-      ]).then(function (r) {
+      function optional(path) { return record(p, path).catch(function () { return null; }); }
+      return survey(p).then(function () {
+        return Promise.all([
+          entries(p, '/pub/loopky/decks/', true),
+          entries(p, '/pub/loopky/subscriptions/', false),
+          entries(p, '/pub/loopky/srs/', false),
+          optional('/pub/loopky/settings.json'),
+          /* The profile is read only for a name Nexus did not have. */
+          names[p] ? null : optional('/pub/pubky.app/profile.json'),
+          names[p] ? null : optional('/pub/social/v1/profile.json'),
+        ]);
+      }).then(function (r) {
         r[0].forEach(function (l) { var m = OWN_DECK_RE.exec(l); if (m && DECK_ID_RE.test(m[1])) a.decks.push(m[1]); });
         r[1].forEach(function (l) {
           var m = SUBSCRIPTION_RE.exec(l);
@@ -751,7 +851,8 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
         if (r[3]) trace(p, millis(r[3].updated_at));
         /* A migrated account's current profile is the social/v1 one. */
         var prof = r[5] || r[4];
-        if (prof && typeof prof.name === 'string' && !PUBKY_RE.test(prof.name)) a.name = prof.name.trim();
+        if (names[p]) a.name = names[p];
+        else if (prof && typeof prof.name === 'string' && !PUBKY_RE.test(prof.name)) a.name = prof.name.trim();
         a.any = a.decks.length > 0 || a.subs.length > 0 || a.srsChunks.length > 0 || a.hasSettings;
         if (a.any || selfTagged[p]) live.counts.accounts++;
         accounts[p] = a;
@@ -898,7 +999,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     /* Every tag record [p] wrote, in either folder. [names] says which folders have one. */
     function listTags(p, names) {
       return Promise.all(SOCIAL_ROOTS.map(function (root) {
-        return !names || names[root].indexOf('tags/') >= 0 ? listAll(p, root + 'tags/', false) : [];
+        return !names || names[root].indexOf('tags/') >= 0 ? entries(p, root + 'tags/', false) : [];
       })).then(function (lists) { return [].concat.apply([], lists); });
     }
 
@@ -907,7 +1008,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
        so the last one listed is the current text. */
     function listPosts(p, names) {
       return Promise.all(SOCIAL_ROOTS.map(function (root) {
-        return names[root].indexOf('posts/') >= 0 ? listAll(p, root + 'posts/', false) : [];
+        return names[root].indexOf('posts/') >= 0 ? entries(p, root + 'posts/', false) : [];
       })).then(function (lists) {
         var posts = [];
         lists.forEach(function (list) {
@@ -928,7 +1029,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       var why = {};
       function found(reason) { why[reason] = true; }
       function verdict(state) { a.pubkyApp = state; a.pubkyAppWhy = Object.keys(why); }
-      return Promise.all(SOCIAL_ROOTS.map(function (root) { return listAll(p, root, true); })).then(function (lists) {
+      return Promise.all(SOCIAL_ROOTS.map(function (root) { return entries(p, root, true); })).then(function (lists) {
         var names = {};
         var any = false;
         SOCIAL_ROOTS.forEach(function (root, i) {
@@ -942,9 +1043,9 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
         var incomplete = false;
         function missed() { incomplete = true; }
         return listTags(p, names).then(function (list) {
-          return pooled(list, 2, function (l) {
+          return pooled(list, PER_ACCOUNT, function (l) {
             if (Object.keys(why).length) return;
-            return hs(p, l.slice(l.indexOf('/pub/')), true).then(function (t) {
+            return tagRecord(p, l.slice(l.indexOf('/pub/'))).then(function (t) {
               if (!t || typeof t.uri !== 'string' || typeof t.label !== 'string') return;
               var label = t.label.trim().toLowerCase();
               var post = ownPostId(p, t.uri);
@@ -965,7 +1066,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
           return listPosts(p, names);
         }).then(function (posts) {
           var unknown = posts.filter(function (post) { return !loopkyPosts[post.id]; });
-          return pooled(unknown, 2, function (u) {
+          return pooled(unknown, PER_ACCOUNT, function (u) {
             if (Object.keys(why).length) return;
             return hs(p, u.path, true).then(function (post) {
               if (post && !isLoopkyPost(post)) found('posts');
@@ -1003,9 +1104,9 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     function selfTagDate(p) {
       var done = false;
       return listTags(p, null).then(function (list) {
-        return pooled(list, 2, function (l) {
+        return pooled(list, PER_ACCOUNT, function (l) {
           if (done) return;
-          return hs(p, l.slice(l.indexOf('/pub/')), true).then(function (t) {
+          return tagRecord(p, l.slice(l.indexOf('/pub/'))).then(function (t) {
             if (t && typeof t.uri === 'string' && isOwnProfile(p, t.uri) && typeof t.label === 'string' &&
                 t.label.trim().toLowerCase() === 'loopky-user') {
               done = true;
@@ -1041,6 +1142,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 
     step('nexus');
     return Promise.all([deckStream().then(deckTaggers), userDirectory(), announcers()])
+      .then(nexusUsers)
       .then(verifySelfTags)
       .then(homeserverPass)
       .then(manifests)
@@ -1643,6 +1745,22 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     }).catch(function () { return null; });
   }
 
+  /* Tag records read by earlier scans, by account and path; see tagRecord. */
+  var TAGS_KEY = 'tags|' + CACHE_KEY;
+  var MAX_CACHED_TAGS = 50000;
+  var tagCache = {};
+  function readTagCache() {
+    return cacheTx('readonly', function (store) { return store.get(TAGS_KEY); }).then(function (snap) {
+      if (snap && snap.v === CACHE_VERSION && snap.tags) tagCache = snap.tags;
+    }).catch(function () { /* without it the scan reads every tag again */ });
+  }
+  function writeTagCache() {
+    if (Object.keys(tagCache).length > MAX_CACHED_TAGS) tagCache = {};
+    return cacheTx('readwrite', function (store) {
+      return store.put({ v: CACHE_VERSION, tags: tagCache }, TAGS_KEY);
+    }).catch(function () { /* the next scan only reads more */ });
+  }
+
   function writeCache(data) {
     try {
       var copy = JSON.parse(JSON.stringify(data, function (key, value) { return UNCACHED_RE.test(key) ? undefined : value; }));
@@ -1749,6 +1867,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
         refreshing = false;
         cachedAt = Date.now();
         writeCache(fresh);
+        writeTagCache();
         showSnapshot(fresh);
         statusEl.textContent = 'Scanned ' + new Date().toLocaleTimeString('en', { hour: '2-digit', minute: '2-digit' }) +
           ' \u00b7 ' + took + 's \u00b7 ' + requests.toLocaleString('en') + ' requests' +
@@ -1789,7 +1908,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 
   /* No confirmation step: opening the page is the request. A cached scan is drawn at once,
      and refreshed behind it when stale; with no cache the page scans as before. */
-  (params.get('fresh') ? Promise.resolve(null) : readCache()).then(function (snap) {
+  (params.get('fresh') ? Promise.resolve(null) : readTagCache().then(readCache)).then(function (snap) {
     if (!snap) { start(false); return; }
     cachedAt = snap.savedAt;
     document.getElementById('deep').checked = !!snap.data.deep;
