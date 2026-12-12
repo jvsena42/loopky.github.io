@@ -103,7 +103,7 @@ const LAYOUT = {
   },
   'teachers': {
     hero: P('phone-deck'), icons: ['🔗', '👀', '🗣️', '🚫'],
-    sections: [P('phone-paste'), T('tablet-profile')],
+    sections: [P('phone-paste'), P('phone-profile')],
   },
   'ai-flashcards': {
     hero: { terminal: TERM_AI }, icons: ['📂', '👀', '🔒', '☁️'],

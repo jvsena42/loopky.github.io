@@ -143,7 +143,7 @@
       ],
       "sections": [
         { "h": "Build the deck your way", "p": "Type the cards, paste a list from a spreadsheet, import an Anki file, or have an AI write them.", "alt": "Pasting a list of cards into Loopky" },
-        { "h": "Your profile is your course", "p": "Your profile lists every deck you publish, so one link covers the whole term.", "alt": "A Loopky profile on a tablet" }
+        { "h": "Your profile is your course", "p": "Your profile lists every deck you publish, so one link covers the whole term.", "alt": "A Loopky profile listing its decks" }
       ],
       "faq": [
         ["Do students need an email account?", "No. They sign in with a Pubky key, or create an account in the app."],

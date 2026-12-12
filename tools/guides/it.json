@@ -143,7 +143,7 @@
       ],
       "sections": [
         { "h": "Costruisci il mazzo come vuoi", "p": "Scrivi le carte, incolla una lista da un foglio di calcolo, importa un file Anki o falle scrivere a un’IA.", "alt": "Una lista di carte incollata in Loopky" },
-        { "h": "Il tuo profilo è il tuo corso", "p": "Il tuo profilo elenca ogni mazzo che pubblichi, così un solo link copre tutto il periodo.", "alt": "Un profilo Loopky su un tablet" }
+        { "h": "Il tuo profilo è il tuo corso", "p": "Il tuo profilo elenca ogni mazzo che pubblichi, così un solo link copre tutto il periodo.", "alt": "Un profilo Loopky con l’elenco dei suoi mazzi" }
       ],
       "faq": [
         ["Gli studenti hanno bisogno di un account email?", "No. Entrano con una chiave Pubky, o creano un account nell’app."],

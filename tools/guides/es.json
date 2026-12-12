@@ -143,7 +143,7 @@
       ],
       "sections": [
         { "h": "Arma el mazo a tu manera", "p": "Escribe las tarjetas, pega una lista de una hoja de cálculo, importa un archivo de Anki o pídele a una IA que las escriba.", "alt": "Pegando una lista de tarjetas en Loopky" },
-        { "h": "Tu perfil es tu curso", "p": "Tu perfil muestra todos los mazos que publicas, así que un solo enlace cubre todo el curso.", "alt": "Un perfil de Loopky en una tableta" }
+        { "h": "Tu perfil es tu curso", "p": "Tu perfil muestra todos los mazos que publicas, así que un solo enlace cubre todo el curso.", "alt": "Un perfil de Loopky con la lista de sus mazos" }
       ],
       "faq": [
         ["¿Mis alumnos necesitan una cuenta de correo?", "No. Entran con una clave Pubky o crean una cuenta en la app."],
