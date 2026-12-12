@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/zh-hans/anki-alternative/",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -197,7 +206,7 @@
       <p class="fineprint">免费。没有广告。开源。</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-decks.webp" width="540" height="1200" alt="Loopky 的卡组库，带有「从 Anki 导入」按钮" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-decks.webp" data-ios-src="../../assets/img/guides/phone-decks-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 的卡组库，带有「从 Anki 导入」按钮" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -236,7 +245,7 @@
       <p>在平板上，Loopky 使用真正的双栏布局：今天的复习队列在卡组旁边，卡组在它的卡片旁边。现在支持 Android 平板，iOS 应用推出后支持 iPad。</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-decks.webp" width="1280" height="800" alt="平板上的 Loopky 卡组库，四列宽" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-decks.webp" data-ios-src="../../assets/img/guides/tablet-decks-ios.webp" data-ios-height="960" width="1280" height="800" alt="平板上的 Loopky 卡组库，四列宽" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -292,7 +301,7 @@
       <p>在 Anki 中把卡组导出为带媒体的 .apkg。用 Loopky 打开，选好正面和背面字段。只有一份列表？直接粘贴。</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-paste.webp" width="540" height="1200" alt="把单词列表粘贴到 Loopky，自动识别分隔符" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="把单词列表粘贴到 Loopky，自动识别分隔符" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

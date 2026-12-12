@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/zh-hans/teachers/",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -189,7 +198,7 @@
       <p class="fineprint">免费。没有广告。开源。</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-deck.webp" width="540" height="1200" alt="一个分享的卡组，显示卡片、统计和话题" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="一个分享的卡组，显示卡片、统计和话题" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -228,7 +237,7 @@
       <p>手动输入卡片，从表格粘贴列表，导入 Anki 文件，或者让 AI 来写。</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-paste.webp" width="540" height="1200" alt="把卡片列表粘贴到 Loopky" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="把卡片列表粘贴到 Loopky" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -240,7 +249,7 @@
       <p>你的个人资料会列出你发布的每个卡组，一个链接就能覆盖整个学期。</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-profile.webp" width="1280" height="800" alt="平板上的 Loopky 个人资料" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-profile.webp" data-ios-src="../../assets/img/guides/tablet-profile-ios.webp" data-ios-height="960" width="1280" height="800" alt="平板上的 Loopky 个人资料" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

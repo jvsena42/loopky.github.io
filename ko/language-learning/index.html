@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/ko/language-learning/",
       "inLanguage": "ko",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -189,7 +198,7 @@
       <p class="fineprint">무료. 광고 없음. 오픈소스.</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-study.webp" width="540" height="1200" alt="듣기와 말하기 버튼이 있는 학습 카드" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-study.webp" data-ios-src="../../assets/img/guides/phone-study-ios.webp" data-ios-height="1200" width="540" height="1200" alt="듣기와 말하기 버튼이 있는 학습 카드" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -228,7 +237,7 @@
       <p>덱의 앞면과 뒷면에 각각 언어를 정할 수 있습니다. 일본어부터 브라질 포르투갈어까지. 음성은 휴대폰의 것을 쓰고, 녹음은 저장하지 않습니다.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-answer.webp" width="540" height="1200" alt="카드를 평가하는 화면, 버튼마다 다음 복습이 표시됨" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="카드를 평가하는 화면, 버튼마다 다음 복습이 표시됨" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -240,7 +249,7 @@
       <p>메모나 스프레드시트에서 단어 목록을 붙여넣으세요. Loopky가 구분자를 찾아 카드를 만듭니다. AI에게 덱을 써 달라고 해도 됩니다.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-paste.webp" width="540" height="1200" alt="Loopky에 단어 목록을 붙여넣는 화면" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky에 단어 목록을 붙여넣는 화면" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -252,7 +261,7 @@
       <p>탐색 탭은 공개 덱을 언어와 주제별로 보여 줍니다. 팔로우하거나 복제해서 내 것으로 만드세요.</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-discover.webp" width="1280" height="800" alt="태블릿의 탐색 탭" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-discover.webp" data-ios-src="../../assets/img/guides/tablet-discover-ios.webp" data-ios-height="960" width="1280" height="800" alt="태블릿의 탐색 탭" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

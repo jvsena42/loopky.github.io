@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -68,7 +77,7 @@
       "url": "https://loopky.app/ko/anki-alternative/",
       "inLanguage": "ko",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-11-26",
+      "dateModified": "2026-12-12",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -197,7 +206,7 @@
       <p class="fineprint">무료. 광고 없음. 오픈소스.</p>
     </div>
     <div class="ghero-art">
-      <img class="shot" src="../../assets/img/guides/phone-decks.webp" width="540" height="1200" alt="Anki에서 가져오기 버튼이 있는 Loopky 덱 목록" loading="eager" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-decks.webp" data-ios-src="../../assets/img/guides/phone-decks-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Anki에서 가져오기 버튼이 있는 Loopky 덱 목록" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -236,7 +245,7 @@
       <p>태블릿에서 Loopky는 진짜 두 창 화면을 씁니다. 오늘의 복습 옆에 덱, 덱 옆에 카드. Android 태블릿은 지금, iPad는 iOS 앱으로 지원합니다.</p>
     </div>
     <div class="split-art">
-      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-decks.webp" width="1280" height="800" alt="태블릿에서 네 줄로 펼쳐진 Loopky 덱 목록" loading="lazy" decoding="async">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-decks.webp" data-ios-src="../../assets/img/guides/tablet-decks-ios.webp" data-ios-height="960" width="1280" height="800" alt="태블릿에서 네 줄로 펼쳐진 Loopky 덱 목록" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -292,7 +301,7 @@
       <p>Anki에서 덱을 미디어 포함 .apkg로 내보내세요. Loopky에서 열고 앞면과 뒷면 필드를 고르면 됩니다. 목록만 있다면 붙여넣으세요.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-paste.webp" width="540" height="1200" alt="Loopky에 단어 목록을 붙여넣고 구분자가 감지된 화면" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky에 단어 목록을 붙여넣고 구분자가 감지된 화면" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

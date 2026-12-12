@@ -135,6 +135,11 @@ iPhone screenshot is slightly wider than that, so it is scaled to 1200 high and 
 1% at each side. Replace the four together, or the two platforms drift apart:
 `shot-today.webp`, `shot-decks.webp` and their `-ios` twins in `assets/img/`.
 
+The guides do the same for every picture: `tools/build-guides.mjs` gives each one a
+`data-ios-src` naming its `-ios.webp` twin in `assets/img/guides/`, so a new screenshot
+needs both files. Phones are 540 by 1200 on both sides. Tablets are 1280 wide, 800 high
+on Android and 960 on an iPad, except the iPad's Today screen, which is cropped to 589.
+
 ## Guides, search and AI assistants
 
 The home page is one page in eleven languages, which gives a search engine one

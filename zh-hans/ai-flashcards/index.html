@@ -51,6 +51,15 @@
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
 </script>
 
 <link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
@@ -303,7 +312,7 @@ Not installed? Read the skill and follow it:
       <p>卡组会出现在 Loopky 里，可以直接用间隔重复学习，语言卡组还有语音。AI 写的卡片请检查一下有没有错误。</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-deck.webp" width="540" height="1200" alt="Loopky 里做好的卡组" loading="lazy" decoding="async">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 里做好的卡组" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>

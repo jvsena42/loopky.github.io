@@ -61,10 +61,12 @@ const { AI_PROMPT, I18N, IDEAS, aiPrompt, AI_APPS, aiAppUrl } = new Function(rea
 /* ---------------------------------------------------------------- layout */
 
 /* Pictures are language-free: which screenshot each block gets, and the icon on
-   each feature card, in the same order as the dictionary's arrays. */
-const P = (img) => ({ img: `guides/${img}.webp`, w: 540, h: 1200, kind: 'phone' });
-const T = (img) => ({ img: `guides/${img}.webp`, w: 1280, h: 800, kind: 'tablet' });
-const HOME_PHONE = { img: 'shot-today.webp', w: 540, h: 1200, kind: 'phone' };
+   each feature card, in the same order as the dictionary's arrays. Each one has an
+   `-ios` twin beside it. An iPad is 4:3 where the Android tablet is 16:10, so a twin
+   carries its own height. */
+const P = (img) => ({ img: `guides/${img}.webp`, w: 540, h: 1200, iosH: 1200, kind: 'phone' });
+const T = (img, iosH = 960) => ({ img: `guides/${img}.webp`, w: 1280, h: 800, iosH, kind: 'tablet' });
+const HOME_PHONE = { img: 'shot-today.webp', w: 540, h: 1200, iosH: 1200, kind: 'phone' };
 
 const TERM_IMPORT = [
   ['c', '# Bring a whole Anki deck across'],
@@ -113,7 +115,8 @@ const LAYOUT = {
     sections: [HOME_PHONE, P('phone-deck')],
   },
   'compare': {
-    hero: T('tablet-home'), icons: ['🦊', '📚', '🎮'],
+    /* The iPad picture is the top of the screen: further down are covers that are not ours. */
+    hero: T('tablet-home', 589), icons: ['🦊', '📚', '🎮'],
     sections: [T('tablet-decks')],
   },
   'faq': {
@@ -141,9 +144,24 @@ const url = (locale, slug) => SITE + guidePath(locale, slug);
 
 function img(block, alt, prefix, eager) {
   const cls = block.kind === 'tablet' ? 'shot shot-tablet' : 'shot';
-  return `<img class="${cls}" src="${prefix}assets/img/${block.img}" width="${block.w}" height="${block.h}" ` +
-    `alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async">`;
+  const src = `${prefix}assets/img/${block.img}`;
+  return `<img class="${cls}" src="${src}" data-ios-src="${src.replace('.webp', '-ios.webp')}" ` +
+    `data-ios-height="${block.iosH}" width="${block.w}" height="${block.h}" ` +
+    `alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async"><script>iosShots()</script>`;
 }
+
+/* An iPhone, an iPad or a Mac sees the iOS app, the same test as the home page's hero.
+   Called right after each picture, so it is swapped before the Android one is painted. */
+const IOS_SHOTS = `/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+`;
 
 function terminal(lines, hero) {
   const body = lines.map(([k, t]) => k === 'p'
@@ -392,7 +410,7 @@ ${alternates}
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
-</script>
+${IOS_SHOTS}</script>
 
 <link rel="stylesheet" href="${css}">
 
@@ -687,7 +705,7 @@ ${LEARN_ALTERNATES}
     if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
   } catch (e) { /* storage can be off */ }
 })();
-</script>
+${IOS_SHOTS}</script>
 
 <link rel="stylesheet" href="${prefix}assets/css/style.css?v=${stampFor('assets/css/style.css')}">
 
