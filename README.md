@@ -61,9 +61,18 @@ unauthenticated:
   URIs shaped `pubky://{author}/pub/loopky/decks/{id}/manifest.json`.
 - **The homeserver** serves the manifest itself over plain HTTPS. A deck's `pubky://`
   address names a homeserver and a path, and the homeserver takes the pubky in a
-  `pubky-host` header rather than in the URL. Title, card count, topics and cover all
-  live here. This is the app's `deckRepository.fetchRemote`, and the reason the page
-  can show a real card count next to a real title.
+  `pubky-host` query parameter. It takes a `pubky-host` header too, but that is a
+  custom header, so every read carrying it would need a CORS preflight first. Title,
+  card count, topics and cover all live here. This is the app's
+  `deckRepository.fetchRemote`, and the reason the page can show a real card count
+  next to a real title.
+
+That is a few hundred requests, one manifest per deck, so the walk waits until
+Discover is about to scroll into view (1200px ahead). Until then the grid shows the
+featured snapshot the page was built with, and a visitor who never reaches Discover
+sends nothing. Author names come from Nexus `POST /v0/stream/users/by_ids`, a hundred
+per request, rather than one `/v0/user` read per author. Nexus has nothing that
+returns the manifests themselves, so those stay one read each.
 
 Three details are carried over from the app because each one is load-bearing:
 

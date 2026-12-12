@@ -213,6 +213,8 @@
   var PAGE = 8;
   var decks = null;
   var failed = false;
+  /* Whether the live walk has been started; until then the snapshot is all there is. */
+  var walking = false;
   var selected = [];
   var query = '';
   var shown = PAGE;
@@ -425,6 +427,11 @@
     }
     if (decks === null) {
       status.hidden = false;
+      if (!walking && featured.length) {
+        status.textContent = tf('disc.featured', 'Featured decks');
+        showFeatured();
+        return;
+      }
       status.textContent = tf('disc.loading', 'Loading decks…');
       if (featured.length) { showFeatured(); return; }
       grid.textContent = '';
@@ -455,6 +462,7 @@
 
   function startDiscover() {
     if (!grid) return;
+    walking = true;
     renderDiscover();
 
     loadDecks().then(function (list) {
@@ -464,6 +472,21 @@
       failed = true;
       renderDiscover();
     });
+  }
+
+  /* The live walk reads every deck on the network, a few hundred requests, so it
+     waits until Discover is about to scroll into view. Until then the snapshot tiles
+     the page was built with are what Discover shows, and a visitor who never gets
+     that far costs the network nothing. A WebMCP tool call still loads at once. */
+  function startDiscoverWhenNear() {
+    var section = document.getElementById('discover');
+    if (!grid || !section || !('IntersectionObserver' in window)) { startDiscover(); return; }
+    var seen = new IntersectionObserver(function (entries) {
+      if (!entries.some(function (e) { return e.isIntersecting; })) return;
+      seen.disconnect();
+      if (decks === null && !failed) startDiscover();
+    }, { rootMargin: '1200px 0px' });
+    seen.observe(section);
   }
 
   /* The grid takes a walk that came back, whoever started it: a tool call after a
@@ -792,6 +815,6 @@
       if (wanted !== 'en') { location.replace(langDir(wanted) + location.hash); return; }
     }
     applyLang(HOME || pickLang());
-    startDiscover();
+    startDiscoverWhenNear();
   });
 })();

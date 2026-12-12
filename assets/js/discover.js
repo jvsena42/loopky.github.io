@@ -13,7 +13,7 @@
  *
  *   The homeserver  the manifest itself, over plain HTTPS. A deck's pubky:// address
  *                   names a homeserver and a path, and the homeserver takes the pubky
- *                   in a `pubky-host` header rather than in the URL. Title, card
+ *                   in a `pubky-host` query parameter (see homeserverUrl). Title, card
  *                   count, topics and cover all live here, and this fetch is what the
  *                   app calls `deckRepository.fetchRemote`.
  *
@@ -34,6 +34,15 @@ var NEXUS = 'https://nexus.pubky.app';
  * A deck hosted elsewhere fails this fetch and is left out, the same as one that was
  * deleted; if that ever stops being a rounding error, this is the line to fix. */
 var HOMESERVER = 'https://homeserver.pubky.app';
+
+/* A path on [pubky]'s homeserver. The homeserver takes the account in a `pubky-host`
+   header or, the same, in a query parameter. The header is a custom one, so every
+   fetch carrying it needs a CORS preflight first: the parameter keeps each read a
+   single request, which halves what Discover sends. */
+function homeserverUrl(pubky, path) {
+  return HOMESERVER + path + (path.indexOf('?') === -1 ? '?' : '&') +
+    'pubky-host=' + encodeURIComponent(pubky);
+}
 
 var DECK_TAG = 'loopky-deck';
 var FOLLOW_TAG = 'loopky-followed';
@@ -184,8 +193,8 @@ function deckFromManifest(pubky, id, d) {
  * caller can tell a deleted deck from a dropped connection. [signal] is optional.
  */
 function fetchDeck(pubky, id, signal) {
-  var url = HOMESERVER + '/pub/loopky/decks/' + encodeURIComponent(id) + '/manifest.json';
-  return fetch(url, { mode: 'cors', credentials: 'omit', headers: { 'pubky-host': pubky }, signal: signal })
+  var url = homeserverUrl(pubky, '/pub/loopky/decks/' + encodeURIComponent(id) + '/manifest.json');
+  return fetch(url, { mode: 'cors', credentials: 'omit', signal: signal })
     .then(function (r) {
       if (r.status === 404) return null;
       if (!r.ok) throw new Error(url + ' -> ' + r.status);
@@ -201,8 +210,8 @@ function fetchDeck(pubky, id, signal) {
  * show for it. Rejects when the chunk could not be read.
  */
 function fetchCards(pubky, id, chunk) {
-  var url = HOMESERVER + '/pub/loopky/decks/' + encodeURIComponent(id) + '/cards/' + chunk + '.json';
-  return getJson(url, { 'pubky-host': pubky }).then(function (d) {
+  var url = homeserverUrl(pubky, '/pub/loopky/decks/' + encodeURIComponent(id) + '/cards/' + chunk + '.json');
+  return getJson(url).then(function (d) {
     var cards = d && Array.isArray(d.cards) ? d.cards : [];
     return cards.map(function (c) {
       var front = c && c.front && typeof c.front.text === 'string' ? c.front.text.trim() : '';
@@ -218,8 +227,8 @@ function fetchCards(pubky, id, chunk) {
  * wants and what the indexer cannot answer.
  */
 function listDeckIds(pubky, limit) {
-  var url = HOMESERVER + '/pub/loopky/decks/?shallow=true&limit=' + (limit || 50);
-  return fetch(url, { mode: 'cors', credentials: 'omit', headers: { 'pubky-host': pubky } })
+  var url = homeserverUrl(pubky, '/pub/loopky/decks/?shallow=true&limit=' + (limit || 50));
+  return fetch(url, { mode: 'cors', credentials: 'omit' })
     .then(function (r) {
       if (r.status === 404) return [];
       if (!r.ok) throw new Error(url + ' -> ' + r.status);
@@ -252,7 +261,7 @@ function verifiedDeck(subject) {
     return Promise.resolve(null);
   }
 
-  return getJson(HOMESERVER + m[2], { 'pubky-host': pubky })
+  return getJson(homeserverUrl(pubky, m[2]))
     .then(function (d) {
       var deck = deckFromManifest(pubky, m[3], d);
       if (!deck) return null;
@@ -333,19 +342,49 @@ function walkDecks(onPartial) {
 /* ---------------- author names ---------------- */
 
 var nameCache = {};
+
+/* Users per Nexus request: the by_ids endpoint's ceiling. */
+var NAMES_PER_REQUEST = 100;
+
+/**
+ * Display names for [pubkys], [onEach] called once per author that has one. Asked of
+ * Nexus a hundred at a time rather than one request per author: a full Discover grid
+ * has close to a hundred authors.
+ */
 function resolveNames(pubkys, onEach) {
+  var ask = [];
   pubkys.forEach(function (p) {
     if (p in nameCache) { if (nameCache[p]) onEach(p, nameCache[p]); return; }
     nameCache[p] = null;
-    getJson(NEXUS + '/v0/user/' + encodeURIComponent(p))
-      .then(function (u) {
-        var name = u && u.details && u.details.name;
-        /* An unnamed pubky.app profile answers with the key itself, which is not a
-           name and does not fit in a card. */
-        if (name && !/^[a-z0-9]{52}$/.test(name)) { nameCache[p] = name; onEach(p, name); }
+    if (PUBKY_RE.test(p)) ask.push(p);
+  });
+  for (var i = 0; i < ask.length; i += NAMES_PER_REQUEST) {
+    fetch(NEXUS + '/v0/stream/users/by_ids', {
+      method: 'POST',
+      mode: 'cors',
+      credentials: 'omit',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ user_ids: ask.slice(i, i + NAMES_PER_REQUEST) }),
+    })
+      .then(function (r) {
+        if (!r.ok) throw new Error('users/by_ids -> ' + r.status);
+        return r.json();
+      })
+      .then(function (list) {
+        (Array.isArray(list) ? list : []).forEach(function (u) {
+          var d = (u && u.details) || {};
+          var name = typeof d.name === 'string' ? d.name.trim() : '';
+          /* An unnamed pubky.app profile answers with the key itself, which is not a
+             name and does not fit in a card. Only an author this call asked about is
+             taken, whatever else comes back. */
+          if (name && !PUBKY_RE.test(name) && d.id in nameCache && !nameCache[d.id]) {
+            nameCache[d.id] = name;
+            onEach(d.id, name);
+          }
+        });
       })
       .catch(function () { /* an unresolved author is just an unnamed one */ });
-  });
+  }
 }
 
 /* A pubky.app profile, or null when there is none to read. An unnamed profile

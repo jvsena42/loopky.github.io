@@ -44,10 +44,11 @@ const PAGES = [
 ];
 /* One chip of slack: a sub-pixel layout width rounds up and is not a broken page. */
 const TOLERANCE = 1;
-/* Pages per Chrome run. Each home page runs the live Discover feed at every width,
-   about 190 requests each time, and ten pages to a run came to 110 seconds of the
-   120 a run is allowed, so CI failed whenever the network was a little slow. Five
-   puts the slowest run near 65 seconds; the guides after them take one second each. */
+/* Pages per Chrome run. The deck, profile and recap pages read the network at every
+   width, and a run is allowed 120 seconds. The home pages used to run the whole live
+   Discover walk too, which by December 2026 was ~700 requests a page and tipped a
+   batch of five past the limit; the walk now waits for Discover to scroll into view,
+   which a 900px frame never does, so they measure the featured snapshot instead. */
 const BATCH = 5;
 const PORT = 8899;
 
