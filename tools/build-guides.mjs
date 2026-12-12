@@ -65,7 +65,6 @@ const { AI_PROMPT, I18N, IDEAS, aiPrompt, AI_APPS, aiAppUrl } = new Function(rea
 const P = (img) => ({ img: `guides/${img}.webp`, w: 540, h: 1200, kind: 'phone' });
 const T = (img) => ({ img: `guides/${img}.webp`, w: 1280, h: 800, kind: 'tablet' });
 const HOME_PHONE = { img: 'shot-today.webp', w: 540, h: 1200, kind: 'phone' };
-const DISCOVER_PHONE = { img: 'shot-discover.webp', w: 540, h: 1200, kind: 'phone' };
 
 const TERM_IMPORT = [
   ['c', '# Bring a whole Anki deck across'],
@@ -118,7 +117,7 @@ const LAYOUT = {
     sections: [T('tablet-decks')],
   },
   'faq': {
-    hero: DISCOVER_PHONE, icons: [],
+    hero: HOME_PHONE, icons: [],
     sections: [],
   },
 };

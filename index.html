@@ -131,7 +131,9 @@
       "image": "https://loopky.app/assets/img/og.png",
       "screenshot": [
         "https://loopky.app/assets/img/shot-today.webp",
-        "https://loopky.app/assets/img/shot-discover.webp"
+        "https://loopky.app/assets/img/shot-decks.webp",
+        "https://loopky.app/assets/img/shot-today-ios.webp",
+        "https://loopky.app/assets/img/shot-decks-ios.webp"
       ],
       "license": "https://github.com/jvsena42/loopky/blob/main/LICENSE",
       "isAccessibleForFree": true,
@@ -267,9 +269,21 @@
       <p class="fineprint" data-i18n="hero.free">Free. No ads.</p>
     </div>
     <div class="hero-art" aria-hidden="true">
-      <img class="phone phone-back" src="assets/img/shot-discover.webp" width="270" height="600" alt="" loading="eager" decoding="async">
-      <img class="phone phone-front" src="assets/img/shot-today.webp" width="270" height="600" alt="" loading="eager" decoding="async">
+      <img class="phone phone-back" src="assets/img/shot-decks.webp" data-ios-src="assets/img/shot-decks-ios.webp" width="270" height="600" alt="" loading="eager" decoding="async">
+      <img class="phone phone-front" src="assets/img/shot-today.webp" data-ios-src="assets/img/shot-today-ios.webp" width="270" height="600" alt="" loading="eager" decoding="async">
     </div>
+    <script>
+    /* An iPhone or iPad sees the iOS app. Here rather than in app.js, so the swap lands
+       before the Android pair is painted. Same device test as app.js. */
+    (function () {
+      var ua = navigator.userAgent;
+      if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
+          (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+      [].forEach.call(document.querySelectorAll('.hero-art img[data-ios-src]'), function (img) {
+        img.src = img.getAttribute('data-ios-src');
+      });
+    })();
+    </script>
   </div>
 </section>
 

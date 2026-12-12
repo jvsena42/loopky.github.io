@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "hash": "6b429d1414c5dc46",
+    "hash": "4c126238d94399da",
     "date": "2026-12-12"
   },
   "anki-alternative/index.html": {
@@ -32,8 +32,8 @@
     "date": "2026-11-26"
   },
   "faq/index.html": {
-    "hash": "d1545cbc37671dad",
-    "date": "2026-11-26"
+    "hash": "4e245697251342f4",
+    "date": "2026-12-12"
   },
   "pt-br/anki-alternative/index.html": {
     "hash": "c65d88d79ec213f4",
@@ -64,8 +64,8 @@
     "date": "2026-11-26"
   },
   "pt-br/faq/index.html": {
-    "hash": "2323ec02247d8f82",
-    "date": "2026-11-26"
+    "hash": "f4b7bc61b2b01ca7",
+    "date": "2026-12-12"
   },
   "es/anki-alternative/index.html": {
     "hash": "568b37c3e7f3ced4",
@@ -96,8 +96,8 @@
     "date": "2026-11-26"
   },
   "es/faq/index.html": {
-    "hash": "68c720b32ce70170",
-    "date": "2026-11-26"
+    "hash": "74d55dae2637a9c5",
+    "date": "2026-12-12"
   },
   "fr/anki-alternative/index.html": {
     "hash": "7e79662485ebd6ca",
@@ -128,8 +128,8 @@
     "date": "2026-11-26"
   },
   "fr/faq/index.html": {
-    "hash": "ca5b8b9dfa53fca2",
-    "date": "2026-11-26"
+    "hash": "ce6206bb02cb489c",
+    "date": "2026-12-12"
   },
   "de/anki-alternative/index.html": {
     "hash": "ccb68eb11611c81e",
@@ -160,8 +160,8 @@
     "date": "2026-11-26"
   },
   "de/faq/index.html": {
-    "hash": "c0383b52537a6e6b",
-    "date": "2026-11-26"
+    "hash": "90ec8aaad5de370a",
+    "date": "2026-12-12"
   },
   "it/anki-alternative/index.html": {
     "hash": "4caee8b879dbabc8",
@@ -192,8 +192,8 @@
     "date": "2026-11-26"
   },
   "it/faq/index.html": {
-    "hash": "9128c9f851087ae2",
-    "date": "2026-11-26"
+    "hash": "a16e9c439a2674bd",
+    "date": "2026-12-12"
   },
   "ja/anki-alternative/index.html": {
     "hash": "b7a8bdf44fdf7472",
@@ -224,8 +224,8 @@
     "date": "2026-11-26"
   },
   "ja/faq/index.html": {
-    "hash": "cb9662ee2ba7dea1",
-    "date": "2026-11-26"
+    "hash": "3bd0a78aa9e2f0a1",
+    "date": "2026-12-12"
   },
   "ko/anki-alternative/index.html": {
     "hash": "1cec102ff7fe0bce",
@@ -256,8 +256,8 @@
     "date": "2026-11-26"
   },
   "ko/faq/index.html": {
-    "hash": "a0fab7efcf9e82b3",
-    "date": "2026-11-26"
+    "hash": "df197a0ccd0a39a1",
+    "date": "2026-12-12"
   },
   "vi/anki-alternative/index.html": {
     "hash": "3525a1a4ba9a4478",
@@ -288,8 +288,8 @@
     "date": "2026-11-26"
   },
   "vi/faq/index.html": {
-    "hash": "1203165b163a1c17",
-    "date": "2026-11-26"
+    "hash": "6ba86daafbde4e18",
+    "date": "2026-12-12"
   },
   "zh-hans/anki-alternative/index.html": {
     "hash": "0323e97f4320ee11",
@@ -320,8 +320,8 @@
     "date": "2026-11-26"
   },
   "zh-hans/faq/index.html": {
-    "hash": "cfa290090fc965c9",
-    "date": "2026-11-26"
+    "hash": "0faf6b88fdd6f680",
+    "date": "2026-12-12"
   },
   "zh-hant/anki-alternative/index.html": {
     "hash": "7b47d8a500a580e4",
@@ -352,47 +352,47 @@
     "date": "2026-11-26"
   },
   "zh-hant/faq/index.html": {
-    "hash": "f367f76163891ee5",
-    "date": "2026-11-26"
+    "hash": "26a3cd3c9d0e5d62",
+    "date": "2026-12-12"
   },
   "pt-br/index.html": {
-    "hash": "b629b794b839f1c9",
+    "hash": "943d5a4b164bc6cd",
     "date": "2026-12-12"
   },
   "es/index.html": {
-    "hash": "e25bb7a0c036a35e",
+    "hash": "54f1140f93aa2216",
     "date": "2026-12-12"
   },
   "fr/index.html": {
-    "hash": "ff33f62cd948af50",
+    "hash": "7cda7dc15720c4fd",
     "date": "2026-12-12"
   },
   "de/index.html": {
-    "hash": "c21128f1d7d71327",
+    "hash": "6498f1d48690ee34",
     "date": "2026-12-12"
   },
   "it/index.html": {
-    "hash": "d09b0bd3e9fed8eb",
+    "hash": "9bf60ce8e10443c2",
     "date": "2026-12-12"
   },
   "ja/index.html": {
-    "hash": "e8f5cdf510c52570",
+    "hash": "042500c9caba992c",
     "date": "2026-12-12"
   },
   "ko/index.html": {
-    "hash": "fff148b01b89f64b",
+    "hash": "6e3f2ac129c8f9f4",
     "date": "2026-12-12"
   },
   "vi/index.html": {
-    "hash": "dc13a178aefb00e5",
+    "hash": "8faeac1f1e5af83b",
     "date": "2026-12-12"
   },
   "zh-hans/index.html": {
-    "hash": "3d0df8d406b20051",
+    "hash": "cffbc3bc0e0f9fa9",
     "date": "2026-12-12"
   },
   "zh-hant/index.html": {
-    "hash": "f88a6653560c80cb",
+    "hash": "190f39182d7a285d",
     "date": "2026-12-12"
   },
   "learn-english/index.html": {
