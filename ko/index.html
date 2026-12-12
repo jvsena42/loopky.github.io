@@ -273,12 +273,11 @@
       <img class="phone phone-front" src="../assets/img/shot-today.webp" data-ios-src="../assets/img/shot-today-ios.webp" width="270" height="600" alt="" loading="eager" decoding="async">
     </div>
     <script>
-    /* An iPhone or iPad sees the iOS app. Here rather than in app.js, so the swap lands
-       before the Android pair is painted. Same device test as app.js. */
+    /* An iPhone, an iPad or a Mac sees the iOS app. Here rather than in app.js, so the
+       swap lands before the Android pair is painted. Wider than app.js's test, which hides
+       Google Play: a Mac's owner may carry either phone, so a Mac keeps both badges. */
     (function () {
-      var ua = navigator.userAgent;
-      if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-          (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+      if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
       [].forEach.call(document.querySelectorAll('.hero-art img[data-ios-src]'), function (img) {
         img.src = img.getAttribute('data-ios-src');
       });
