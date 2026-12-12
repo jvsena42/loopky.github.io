@@ -99,7 +99,7 @@ const LAYOUT = {
   },
   'medical-students': {
     hero: T('tablet-deck'), icons: ['🖼️', '⏱️', '🤖', '👥'],
-    sections: [P('phone-answer'), T('tablet-answer')],
+    sections: [P('phone-answer-medical'), T('tablet-answer')],
   },
   'teachers': {
     hero: P('phone-deck'), icons: ['🔗', '👀', '🗣️', '🚫'],
