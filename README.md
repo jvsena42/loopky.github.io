@@ -129,8 +129,8 @@ rounding error, `HOMESERVER` in `assets/js/discover.js` is the line to fix.
 ## The hero shows the visitor's own platform
 
 The two phones in the hero are Android in the markup, and `data-ios-src` names the iOS
-picture of the same screen. A script right under them swaps the pair on an iPhone or
-iPad, before either is painted. All four files are 540 by 1200, so nothing moves. An
+picture of the same screen. A script right under them swaps the pair on an iPhone, an
+iPad or a Mac, before either is painted. A Mac still gets both store badges. All four files are 540 by 1200, so nothing moves. An
 iPhone screenshot is slightly wider than that, so it is scaled to 1200 high and loses
 1% at each side. Replace the four together, or the two platforms drift apart:
 `shot-today.webp`, `shot-decks.webp` and their `-ios` twins in `assets/img/`.
