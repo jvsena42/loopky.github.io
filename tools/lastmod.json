@@ -1,7 +1,7 @@
 {
   "index.html": {
-    "hash": "a8499d9a8de355cb",
-    "date": "2026-11-26"
+    "hash": "6b429d1414c5dc46",
+    "date": "2026-12-12"
   },
   "anki-alternative/index.html": {
     "hash": "f01812073ecec6b2",
@@ -20,8 +20,8 @@
     "date": "2026-11-26"
   },
   "ai-flashcards/index.html": {
-    "hash": "5a32350d221dea31",
-    "date": "2026-11-26"
+    "hash": "8ad9cb60abf80b2b",
+    "date": "2026-12-12"
   },
   "spaced-repetition/index.html": {
     "hash": "d9408f453c3dbc5e",
@@ -52,8 +52,8 @@
     "date": "2026-11-26"
   },
   "pt-br/ai-flashcards/index.html": {
-    "hash": "ed816719404cacd2",
-    "date": "2026-11-26"
+    "hash": "0f144631c6f30db7",
+    "date": "2026-12-12"
   },
   "pt-br/spaced-repetition/index.html": {
     "hash": "a07985b0b0180456",
@@ -84,8 +84,8 @@
     "date": "2026-11-26"
   },
   "es/ai-flashcards/index.html": {
-    "hash": "1be441d48197debc",
-    "date": "2026-11-26"
+    "hash": "70768701a42fd802",
+    "date": "2026-12-12"
   },
   "es/spaced-repetition/index.html": {
     "hash": "d445a57aa9c50836",
@@ -116,8 +116,8 @@
     "date": "2026-11-26"
   },
   "fr/ai-flashcards/index.html": {
-    "hash": "6f2a0cdc0f5f2c75",
-    "date": "2026-11-26"
+    "hash": "ca69c0461c0bd1db",
+    "date": "2026-12-12"
   },
   "fr/spaced-repetition/index.html": {
     "hash": "1aa2006d5f2229f0",
@@ -148,8 +148,8 @@
     "date": "2026-11-26"
   },
   "de/ai-flashcards/index.html": {
-    "hash": "38c1e559ef2ea1e5",
-    "date": "2026-11-26"
+    "hash": "746bd04161249124",
+    "date": "2026-12-12"
   },
   "de/spaced-repetition/index.html": {
     "hash": "495bed161040cc3e",
@@ -180,8 +180,8 @@
     "date": "2026-11-26"
   },
   "it/ai-flashcards/index.html": {
-    "hash": "deb9ca54524681b2",
-    "date": "2026-11-26"
+    "hash": "b99ac84647eedd95",
+    "date": "2026-12-12"
   },
   "it/spaced-repetition/index.html": {
     "hash": "f73cdd37f9721bc5",
@@ -212,8 +212,8 @@
     "date": "2026-11-26"
   },
   "ja/ai-flashcards/index.html": {
-    "hash": "02a3219bef3516f8",
-    "date": "2026-11-26"
+    "hash": "7498d6bbd2c7ef81",
+    "date": "2026-12-12"
   },
   "ja/spaced-repetition/index.html": {
     "hash": "f669d463f4d43c81",
@@ -244,8 +244,8 @@
     "date": "2026-11-26"
   },
   "ko/ai-flashcards/index.html": {
-    "hash": "ecab209c8c532d80",
-    "date": "2026-11-26"
+    "hash": "2d77f98bdfe1135a",
+    "date": "2026-12-12"
   },
   "ko/spaced-repetition/index.html": {
     "hash": "945eca7ae2d85b60",
@@ -276,8 +276,8 @@
     "date": "2026-11-26"
   },
   "vi/ai-flashcards/index.html": {
-    "hash": "ec3c8e470d359c07",
-    "date": "2026-11-26"
+    "hash": "067a2637e1ffb949",
+    "date": "2026-12-12"
   },
   "vi/spaced-repetition/index.html": {
     "hash": "d83c05ede80ffb73",
@@ -308,8 +308,8 @@
     "date": "2026-11-26"
   },
   "zh-hans/ai-flashcards/index.html": {
-    "hash": "203d80034c60c399",
-    "date": "2026-11-26"
+    "hash": "f15459ab02092c8d",
+    "date": "2026-12-12"
   },
   "zh-hans/spaced-repetition/index.html": {
     "hash": "b11271a056f0e385",
@@ -340,8 +340,8 @@
     "date": "2026-11-26"
   },
   "zh-hant/ai-flashcards/index.html": {
-    "hash": "a24efc0947d5519d",
-    "date": "2026-11-26"
+    "hash": "7298635f76b528cd",
+    "date": "2026-12-12"
   },
   "zh-hant/spaced-repetition/index.html": {
     "hash": "c299232a3f376bf9",
@@ -356,44 +356,44 @@
     "date": "2026-11-26"
   },
   "pt-br/index.html": {
-    "hash": "b85cce4107db2355",
-    "date": "2026-11-26"
+    "hash": "b629b794b839f1c9",
+    "date": "2026-12-12"
   },
   "es/index.html": {
-    "hash": "37e496013f9d5768",
-    "date": "2026-11-26"
+    "hash": "e25bb7a0c036a35e",
+    "date": "2026-12-12"
   },
   "fr/index.html": {
-    "hash": "19abefd31a94a883",
-    "date": "2026-11-26"
+    "hash": "ff33f62cd948af50",
+    "date": "2026-12-12"
   },
   "de/index.html": {
-    "hash": "1e95fde564ccd44c",
-    "date": "2026-11-26"
+    "hash": "c21128f1d7d71327",
+    "date": "2026-12-12"
   },
   "it/index.html": {
-    "hash": "1a1e86ee3fa9e82b",
-    "date": "2026-11-26"
+    "hash": "d09b0bd3e9fed8eb",
+    "date": "2026-12-12"
   },
   "ja/index.html": {
-    "hash": "19406627683d8abd",
-    "date": "2026-11-26"
+    "hash": "e8f5cdf510c52570",
+    "date": "2026-12-12"
   },
   "ko/index.html": {
-    "hash": "970d71c0ae5cc982",
-    "date": "2026-11-26"
+    "hash": "fff148b01b89f64b",
+    "date": "2026-12-12"
   },
   "vi/index.html": {
-    "hash": "00d0df6f54fbae83",
-    "date": "2026-11-26"
+    "hash": "dc13a178aefb00e5",
+    "date": "2026-12-12"
   },
   "zh-hans/index.html": {
-    "hash": "5239bc9f4448fa8a",
-    "date": "2026-11-26"
+    "hash": "3d0df8d406b20051",
+    "date": "2026-12-12"
   },
   "zh-hant/index.html": {
-    "hash": "1ebf5e09c31cf392",
-    "date": "2026-11-26"
+    "hash": "f88a6653560c80cb",
+    "date": "2026-12-12"
   },
   "learn-english/index.html": {
     "hash": "16af900ec5b062e5",
