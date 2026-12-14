@@ -178,7 +178,19 @@ That writes every guide page and `sitemap.xml`. `tools/check.mjs` runs the same
 build in `--check` mode and fails when the output is stale, and it fails when a
 language's JSON drifts from `en.json` (a missing key, a question too few). Adding a
 guide means a slug in `tools/guides.mjs`, a layout entry, and the text in all eleven
-files. The pages carry no script beyond the theme and the language picker. Each has
+files. The pages carry no script beyond the theme and the language picker.
+
+A question asked in some countries only gets a **local guide** instead.
+`LOCAL_GUIDES` in `tools/guides.mjs` holds groups of them: one topic, one page per
+country, each under the slug people there type, with its words in
+`tools/guides/local/{code}.json` and its layout in `LAYOUT` under the group's id. The
+pages of a group are each other's `hreflang` alternates, the picker sends a language
+with no page in the group to its home page, and the other guides of each language link
+to it. The first group is civil service exams: `/pt-br/concurso-publico/`,
+`/es/oposiciones/`, `/fr/concours-fonction-publique/`, `/it/concorsi-pubblici/`,
+`/ja/koumuin-shiken/`, `/ko/gongmuwon-siheom/`, `/vi/thi-cong-chuc/`,
+`/zh-hans/gongwuyuan-kaoshi/` and `/zh-hant/gongzhi-kaoshi/`. English and German
+have none. Each has
 its own canonical, Open Graph card and JSON-LD (`Article` or `WebPage`,
 `BreadcrumbList`, `FAQPage`).
 

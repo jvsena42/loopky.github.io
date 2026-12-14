@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>公務員試験の暗記カードを AI で作る · Loopky</title>
+<meta name="description" content="公務員試験の対策に使える無料の暗記カードアプリ。試験案内、法令、間違えた過去問を AI でカードにして、スマホやタブレットで間隔反復で復習できます。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/ja/koumuin-shiken/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/oposiciones/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/concours-fonction-publique/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/concorsi-pubblici/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/koumuin-shiken/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/gongmuwon-siheom/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/thi-cong-chuc/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/gongwuyuan-kaoshi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/gongzhi-kaoshi/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://loopky.app/ja/koumuin-shiken/">
+<meta property="og:title" content="公務員試験の暗記カードを AI で作る · Loopky">
+<meta property="og:description" content="公務員試験の対策に使える無料の暗記カードアプリ。試験案内、法令、間違えた過去問を AI でカードにして、スマホやタブレットで間隔反復で復習できます。">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="公務員試験の暗記カードを AI で作る · Loopky">
+<meta name="twitter:description" content="公務員試験の対策に使える無料の暗記カードアプリ。試験案内、法令、間違えた過去問を AI でカードにして、スマホやタブレットで間隔反復で復習できます。">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/ja/koumuin-shiken/#page",
+      "headline": "公務員試験の暗記カードを、AI で試験範囲から作る",
+      "name": "公務員試験の暗記カードを AI で作る · Loopky",
+      "description": "公務員試験の対策に使える無料の暗記カードアプリ。試験案内、法令、間違えた過去問を AI でカードにして、スマホやタブレットで間隔反復で復習できます。",
+      "url": "https://loopky.app/ja/koumuin-shiken/",
+      "inLanguage": "ja",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/ja/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "公務員試験",
+          "item": "https://loopky.app/ja/koumuin-shiken/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/ja/koumuin-shiken/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "公務員試験におすすめの暗記カードアプリは？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "どこで勉強するかによります。Anki は最も細かく設定でき、FSRS があり、パソコンでオフラインでも使えます。Loopky は無料で広告がなく、Anki のデッキを開け、AI が書いたカードを受け取れ、スマホとタブレット向けに作られています。主にスマホで復習するなら Loopky を試してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Anki を知らなくても使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "使えます。問いを見てカードをめくり、「もう一度」から「簡単」までで評価します。各ボタンにカードが戻る日が表示されます。Anki を使っている人は .apkg デッキを取り込めます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI が条文を間違えることはありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "あります。法令は改正され、AI が削除された条文を引いたり、番号を間違えたりすることがあります。勉強する前に、e-Gov 法令検索で各カードを確認してください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "タブレットで勉強できますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "できます。Android タブレットと iPad には大きな画面向けの 2 ペイン表示があり、長い学習でも快適です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "デッキは非公開ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "いいえ。Loopky のデッキは公開されます。仲間と共有しやすい反面、個人情報はカードに書かないでください。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "オフラインで使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一部は使えます。オフラインでの復習は保存されて後で送信されますが、デッキの読み込みと同期には接続が必要です。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "無料ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。広告もサブスクリプションもなく、オープンソースです。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">言語</span>
+        <select id="lang-select">
+          <option value="../../" data-lang="en">English</option>
+          <option value="../../pt-br/concurso-publico/" data-lang="pt-BR">Português</option>
+          <option value="../../es/oposiciones/" data-lang="es">Español</option>
+          <option value="../../fr/concours-fonction-publique/" data-lang="fr">Français</option>
+          <option value="../../de/" data-lang="de">Deutsch</option>
+          <option value="../../it/concorsi-pubblici/" data-lang="it">Italiano</option>
+          <option value="../../ja/koumuin-shiken/" data-lang="ja" selected>日本語</option>
+          <option value="../../ko/gongmuwon-siheom/" data-lang="ko">한국어</option>
+          <option value="../../vi/thi-cong-chuc/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/gongwuyuan-kaoshi/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/gongzhi-kaoshi/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>アプリを入手</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in ghero-wide">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">公務員試験</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">公務員試験の受験生へ</p>
+      <h1>公務員試験の暗記カードを、AI で試験範囲から作る</h1>
+      <p class="lead">試験案内、法令の条文、間違えた過去問を暗記カードにしましょう。スキマ時間はスマホで、長い学習はタブレットで復習できます。</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-ja.png" width="175" height="52" alt="Google Play で手に入れよう"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-ja.svg" width="156" height="52" alt="App Store からダウンロード"></a>
+      </div>
+      <p class="fineprint">無料。広告なし。オープンソース。</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-answer.webp" data-ios-src="../../assets/img/guides/tablet-answer-ios.webp" data-ios-height="960" width="1280" height="800" alt="タブレットでカードを評価している画面。カードの横にボタン" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat n4">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">📜</span>
+        <h2 class="h3">条文をそのまま覚える</h2>
+        <p>1 枚に条文、期限、例外をひとつ。カードは決まった日に戻ってくるので、ノートを読み返す必要はありません。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">🤖</span>
+        <h2 class="h3">AI でデッキを作る</h2>
+        <p>Claude、ChatGPT、Gemini が、試験案内、参考書の PDF、間違えた問題をカードにします。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">📱</span>
+        <h2 class="h3">スマホでもタブレットでも</h2>
+        <p>通勤中はスマホで。家ではタブレットで、大きなカードの横に評価ボタン。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-green" aria-hidden="true">👥</span>
+        <h2 class="h3">同じ試験の仲間と</h2>
+        <p>デッキのリンクを仲間に送るか、ほかの受験生のデッキを複製して自分用に。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>AI で自分専用の学習法を</h2>
+      <p>試験案内には出題範囲が書かれています。汎用のデッキではなく、あなたの試験区分、科目、苦手分野に合わせたカードを AI に頼みましょう。</p>
+      <ul class="ticks">
+        <li>試験案内を添付して、科目と出題範囲の一覧を出してもらう。</li>
+        <li>科目ごとにデッキを作る。憲法、民法、行政法、経済学、文章理解、時事など。</li>
+        <li>本番の形式に合わせた短いカードを頼む。たとえば択一式の選択肢を○×で問うカード。</li>
+        <li>過去問で間違えた問題は、その科目のデッキに新しいカードとして追加する。</li>
+        <li>勉強する前に、各カードを現行の条文で確認する。AI も間違えます。</li>
+      </ul>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky のデッキのカード一覧。1 枚にひとつの論点" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>あなたの試験に合わせたプロンプト</h2>
+      <p>これを AI エージェントに貼り付け、&lt; &gt; の中を書き換えて、試験案内の PDF を添付してください。カードを書いて一覧を見せ、デッキをスマホに公開します。ブラウザやスマホで Claude を使っているなら、設定 → コネクタで Loopky を接続して、カードを頼むだけです。</p>
+    </div>
+    <div class="split-art">
+      <div class="cli-box">
+        <div class="cli-bar">
+          <span>AI に渡すプロンプト</span>
+          <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="コピーしました">コピー</button>
+        </div>
+        <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
+
+What I want:
+&lt;国家一般職や地方上級などの試験名&gt; の対策デッキを、添付の試験案内から作ってください。&lt;科目&gt; のカード 50 枚、1 枚にひとつの論点で、表に問い、裏に短い答えと根拠の条文を括弧で。現行法だけを使い、公開する前に一覧を見せてください。
+
+Use the loopky skill from the Loopky plugin for Claude Code. It installs with:
+   /plugin marketplace add jvsena42/loopky
+   /plugin install loopky@loopky
+Not installed? Read the skill and follow it:
+   https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md
+   Its CLI installer is published with each release:
+   https://github.com/jvsena42/loopky/releases/latest/download/install.sh</code></pre>
+        <div class="cli-open">
+          <span>AIで開く</span>
+          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%3C%E5%9B%BD%E5%AE%B6%E4%B8%80%E8%88%AC%E8%81%B7%E3%82%84%E5%9C%B0%E6%96%B9%E4%B8%8A%E7%B4%9A%E3%81%AA%E3%81%A9%E3%81%AE%E8%A9%A6%E9%A8%93%E5%90%8D%3E%20%E3%81%AE%E5%AF%BE%E7%AD%96%E3%83%87%E3%83%83%E3%82%AD%E3%82%92%E3%80%81%E6%B7%BB%E4%BB%98%E3%81%AE%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%E3%81%8B%E3%82%89%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%3C%E7%A7%91%E7%9B%AE%3E%20%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%89%2050%20%E6%9E%9A%E3%80%811%20%E6%9E%9A%E3%81%AB%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%AE%E8%AB%96%E7%82%B9%E3%81%A7%E3%80%81%E8%A1%A8%E3%81%AB%E5%95%8F%E3%81%84%E3%80%81%E8%A3%8F%E3%81%AB%E7%9F%AD%E3%81%84%E7%AD%94%E3%81%88%E3%81%A8%E6%A0%B9%E6%8B%A0%E3%81%AE%E6%9D%A1%E6%96%87%E3%82%92%E6%8B%AC%E5%BC%A7%E3%81%A7%E3%80%82%E7%8F%BE%E8%A1%8C%E6%B3%95%E3%81%A0%E3%81%91%E3%82%92%E4%BD%BF%E3%81%84%E3%80%81%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%E4%B8%80%E8%A6%A7%E3%82%92%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
+          <a class="ai-app" data-ai="codex" href="https://chatgpt.com/codex" target="_blank" rel="noopener" title="Codex"><img src="../../assets/img/ai/codex.svg" alt="Codex" width="22" height="22"></a>
+          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%3C%E5%9B%BD%E5%AE%B6%E4%B8%80%E8%88%AC%E8%81%B7%E3%82%84%E5%9C%B0%E6%96%B9%E4%B8%8A%E7%B4%9A%E3%81%AA%E3%81%A9%E3%81%AE%E8%A9%A6%E9%A8%93%E5%90%8D%3E%20%E3%81%AE%E5%AF%BE%E7%AD%96%E3%83%87%E3%83%83%E3%82%AD%E3%82%92%E3%80%81%E6%B7%BB%E4%BB%98%E3%81%AE%E8%A9%A6%E9%A8%93%E6%A1%88%E5%86%85%E3%81%8B%E3%82%89%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%3C%E7%A7%91%E7%9B%AE%3E%20%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%89%2050%20%E6%9E%9A%E3%80%811%20%E6%9E%9A%E3%81%AB%E3%81%B2%E3%81%A8%E3%81%A4%E3%81%AE%E8%AB%96%E7%82%B9%E3%81%A7%E3%80%81%E8%A1%A8%E3%81%AB%E5%95%8F%E3%81%84%E3%80%81%E8%A3%8F%E3%81%AB%E7%9F%AD%E3%81%84%E7%AD%94%E3%81%88%E3%81%A8%E6%A0%B9%E6%8B%A0%E3%81%AE%E6%9D%A1%E6%96%87%E3%82%92%E6%8B%AC%E5%BC%A7%E3%81%A7%E3%80%82%E7%8F%BE%E8%A1%8C%E6%B3%95%E3%81%A0%E3%81%91%E3%82%92%E4%BD%BF%E3%81%84%E3%80%81%E5%85%AC%E9%96%8B%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%E4%B8%80%E8%A6%A7%E3%82%92%E8%A6%8B%E3%81%9B%E3%81%A6%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
+        </div>
+        <p class="cli-openhint">Claude Code と Cursor はプロンプトが入力された状態で開きます。Codex は空で開くので、コピーされたプロンプトを貼り付けてください。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>タブレットなら長時間でも疲れにくい</h2>
+      <p>長い条文や問題文は大きな画面のほうが読みやすくなります。タブレットでは 2 ペイン表示になり、大きなカードの横に評価ボタン、デッキの横にカード一覧が並びます。Android タブレットと iPad に対応しています。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-deck.webp" data-ios-src="../../assets/img/guides/tablet-deck-ios.webp" data-ios-height="960" width="1280" height="800" alt="タブレットに表示したデッキ。詳細の横にカード一覧" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Anki を使っていても、知らなくても</h2>
+      <p>Anki から来た人は、画像や穴埋めを含む .apkg デッキを取り込めます。音声と復習履歴は引き継がれません。Anki を知らない人が覚えることはひとつだけ。答えたあとに簡単だったか難しかったかを選ぶと、次にいつカードが戻るかが表示されます。AI を使わなくても、問いと答えのリストを貼り付ければカードができます。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky にカードのリストを貼り付ける画面" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>試験が近づいたら間隔を詰める</h2>
+      <p>間隔はボタンごとに固定で、1〜365 日の範囲で自分で決められます。直前期は「正解」と「簡単」を短くすれば、デッキ全体が頻繁に戻ってきます。1 日の復習数に上限はありません。</p>
+      <div class="card dtable-wrap">
+        <table class="dtable">
+          <thead><tr><th scope="col">ボタン</th><th scope="col">次の復習</th><th scope="col">変更</th></tr></thead>
+          <tbody>
+          <tr><td>もう一度</td><td>10分以内</td><td>不可</td></tr>
+          <tr><td>難しい</td><td>1日後</td><td>1〜365日</td></tr>
+          <tr><td>正解</td><td>3日後</td><td>1〜365日</td></tr>
+          <tr><td>簡単</td><td>7日後</td><td>1〜365日</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="カードを評価する画面。各ボタンに次の復習日" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>公務員試験におすすめの暗記カードアプリは？</summary>
+        <p>どこで勉強するかによります。Anki は最も細かく設定でき、FSRS があり、パソコンでオフラインでも使えます。Loopky は無料で広告がなく、Anki のデッキを開け、AI が書いたカードを受け取れ、スマホとタブレット向けに作られています。主にスマホで復習するなら Loopky を試してください。</p>
+      </details>
+      <details class="card">
+        <summary>Anki を知らなくても使えますか？</summary>
+        <p>使えます。問いを見てカードをめくり、「もう一度」から「簡単」までで評価します。各ボタンにカードが戻る日が表示されます。Anki を使っている人は .apkg デッキを取り込めます。</p>
+      </details>
+      <details class="card">
+        <summary>AI が条文を間違えることはありますか？</summary>
+        <p>あります。法令は改正され、AI が削除された条文を引いたり、番号を間違えたりすることがあります。勉強する前に、e-Gov 法令検索で各カードを確認してください。</p>
+      </details>
+      <details class="card">
+        <summary>タブレットで勉強できますか？</summary>
+        <p>できます。Android タブレットと iPad には大きな画面向けの 2 ペイン表示があり、長い学習でも快適です。</p>
+      </details>
+      <details class="card">
+        <summary>デッキは非公開ですか？</summary>
+        <p>いいえ。Loopky のデッキは公開されます。仲間と共有しやすい反面、個人情報はカードに書かないでください。</p>
+      </details>
+      <details class="card">
+        <summary>オフラインで使えますか？</summary>
+        <p>一部は使えます。オフラインでの復習は保存されて後で送信されますが、デッキの読み込みと同期には接続が必要です。</p>
+      </details>
+      <details class="card">
+        <summary>無料ですか？</summary>
+        <p>はい。広告もサブスクリプションもなく、オープンソースです。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>1日数分で十分です。</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-ja.png" width="175" height="52" alt="Google Play で手に入れよう"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-ja.svg" width="156" height="52" alt="App Store からダウンロード"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Loopky についてもっと</h2>
+    <nav class="guide-links" aria-label="Loopky についてもっと">
+      <a class="card" href="../../ja/anki-alternative/">Anki から移る人へ<span>.apkg デッキを持ち込んで、アドオンは不要に。</span></a>
+      <a class="card" href="../../ja/language-learning/">語学学習者<span>聞いて、言ってみて、ずっと覚えておく。</span></a>
+      <a class="card" href="../../ja/medical-students/">医学生<span>医学部のデッキを、画像と穴埋めごと。</span></a>
+      <a class="card" href="../../ja/teachers/">先生と勉強会<span>デッキを一度公開して、リンクを一つ送るだけ。</span></a>
+      <a class="card" href="../../ja/ai-flashcards/">AI が作る単語カード<span>Claude、ChatGPT、Gemini がデッキを書いてくれます。</span></a>
+      <a class="card" href="../../ja/spaced-repetition/">間隔反復とは？<span>しくみと、覚えやすいカードの書き方。</span></a>
+      <a class="card" href="../../ja/compare/">Loopky、Anki、Quizlet のどれ？<span>どの単語カードアプリがどの学習者に合うか。</span></a>
+      <a class="card" href="../../ja/faq/">質問と回答<span>料金、対応端末、プライバシー、Anki、サインイン。</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">ホーム</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">ソースコード</a>
+      <a href="../../learn-english/ja/">英語を学ぶ</a>
+      <a href="../../privacy/">プライバシー</a>
+      <a href="../../terms/">利用規約</a>
+      <a href="../../support/">サポート</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">Pubky の上に構築。MIT ライセンス。</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
+   and the Google Play buttons beside the App Store ones are hidden there. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+
+/* The prompt's Copy button. Without a clipboard, it selects the prompt instead. */
+(function () {
+  var btn = document.getElementById('copy-prompt');
+  var code = document.querySelector('#ai-prompt code');
+  if (!btn || !code) return;
+  var label = btn.textContent;
+  var select = function () {
+    var r = document.createRange();
+    r.selectNodeContents(code);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+  };
+  var copy = function (fallback) {
+    var done = function () {
+      btn.textContent = btn.getAttribute('data-copied');
+      setTimeout(function () { btn.textContent = label; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code.textContent).then(done, fallback);
+    } else if (fallback) {
+      fallback();
+    }
+  };
+  btn.addEventListener('click', function () { copy(select); });
+  /* An agent link copies the prompt as it opens, for the ones that open empty. */
+  document.querySelectorAll('.ai-app').forEach(function (a) {
+    a.addEventListener('click', function () { copy(null); });
+  });
+})();
+</script>
+</body>
+</html>

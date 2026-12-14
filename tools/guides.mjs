@@ -38,8 +38,39 @@ export const guidePath = (locale, slug) => (locale.dir ? locale.dir + '/' : '') 
 /* The home page in every language but English, which is index.html itself. */
 export const HOME_FILES = LOCALES.filter((l) => l.dir).map((l) => l.dir + '/index.html');
 
-/* Every guide file, English first. */
-export const GUIDE_FILES = LOCALES.flatMap((l) => SLUGS.map((s) => guidePath(l, s) + 'index.html'));
+/* Guides that only some languages have, because the question is asked only in some
+   countries. Each group is one topic; each of its pages is written for one country,
+   under the slug people there would type, from tools/guides/local/{code}.json. The
+   pages of a group are each other's hreflang alternates, and a language with no page
+   in the group is sent to its home page. Civil service exams are a field of their own
+   in Brazil, Spain, France, Italy, Japan, Korea, Vietnam, mainland China and Taiwan;
+   not in Germany, where public servants are mostly hired through training schemes. */
+export const LOCAL_GUIDES = [
+  {
+    id: 'civil-service', published: '2026-12-14',
+    pages: [
+      { code: 'pt-BR', slug: 'concurso-publico' },
+      { code: 'es', slug: 'oposiciones' },
+      { code: 'fr', slug: 'concours-fonction-publique' },
+      { code: 'it', slug: 'concorsi-pubblici' },
+      { code: 'ja', slug: 'koumuin-shiken' },
+      { code: 'ko', slug: 'gongmuwon-siheom' },
+      { code: 'vi', slug: 'thi-cong-chuc' },
+      { code: 'zh-Hans', slug: 'gongwuyuan-kaoshi' },
+      { code: 'zh-Hant', slug: 'gongzhi-kaoshi' },
+    ],
+  },
+];
+export const localeOf = (code) => LOCALES.find((l) => l.code === code);
+/* Every local page, with its group beside it. */
+export const LOCAL_PAGES = LOCAL_GUIDES.flatMap((g) => g.pages.map((p) => ({ ...p, group: g })));
+export const LOCAL_FILES = LOCAL_PAGES.map((g) => guidePath(localeOf(g.code), g.slug) + 'index.html');
+
+/* Every guide file, English first, then the local ones. */
+export const GUIDE_FILES = [
+  ...LOCALES.flatMap((l) => SLUGS.map((s) => guidePath(l, s) + 'index.html')),
+  ...LOCAL_FILES,
+];
 
 /* The privacy policy, the terms and the support page: English only, one page each,
    built by tools/legal.mjs from the Markdown in tools/legal/. */

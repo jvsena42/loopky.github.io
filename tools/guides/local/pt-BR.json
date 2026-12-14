@@ -1,0 +1,94 @@
+{
+  "concurso-publico": {
+    "title": "Flashcards para concurso público, com IA e repetição espaçada · Loopky",
+    "desc": "App de flashcards grátis para estudar para concurso público. Transforme o edital, a lei seca e as questões que você errou em cartas com IA, e revise com repetição espaçada no celular ou no tablet.",
+    "crumb": "Concurso público",
+    "card": "Concurso público",
+    "blurb": "Edital, lei seca e questões erradas viram cartas.",
+    "eyebrow": "Para concurseiros",
+    "h1": "Flashcards para concurso público, feitos com IA a partir do seu edital",
+    "lead": "Transforme o edital, a lei seca e as questões que você errou em flashcards. Revise no celular nos intervalos do dia e no tablet quando a sessão for longa.",
+    "heroAlt": "Dando nota a uma carta num tablet, com os botões ao lado da carta",
+    "features": [
+      {
+        "t": "Lei seca na memória",
+        "d": "Um artigo, um prazo ou uma exceção por carta. Cada carta volta no dia marcado, sem você precisar reler o caderno."
+      },
+      {
+        "t": "Baralhos montados com IA",
+        "d": "Claude, ChatGPT ou Gemini transformam o edital, PDFs, resumos e questões erradas em cartas."
+      },
+      {
+        "t": "No celular e no tablet",
+        "d": "Revise no ônibus ou na fila pelo celular. Em casa, estude no tablet com a carta grande e os botões ao lado."
+      },
+      {
+        "t": "Estude com quem presta o mesmo concurso",
+        "d": "Mande o link do baralho para os colegas, ou clone o baralho de outro concurseiro e deixe do seu jeito."
+      }
+    ],
+    "promptH": "O prompt para o seu edital",
+    "promptP": "Cole isto num agente de IA, troque o que está entre < > e anexe o edital em PDF. Ele escreve as cartas, mostra a lista e publica o baralho no seu celular. Usa o Claude no navegador ou no celular? Conecte o Loopky em Configurações → Conectores e é só pedir as cartas.",
+    "promptAsk": "Um baralho para o concurso de <CARGO> do <ÓRGÃO>, banca <BANCA>, a partir do edital em anexo. 50 cartas de <DISCIPLINA>, uma ideia por carta: a pergunta na frente e a resposta curta no verso, com o artigo da lei entre parênteses. Use só a lei vigente e me mostre a lista antes de publicar.",
+    "sections": [
+      {
+        "h": "Um método de estudo personalizado com IA",
+        "p": "O edital diz exatamente o que cai. Em vez de baralhos genéricos, peça à IA cartas sobre o seu cargo, a sua banca e os seus pontos fracos.",
+        "alt": "As cartas de um baralho no Loopky, uma ideia em cada",
+        "points": [
+          "Anexe o edital e peça a lista de disciplinas e tópicos do conteúdo programático.",
+          "Crie um baralho por disciplina: Português, Direito Constitucional, Administrativo, Informática, Raciocínio Lógico e a legislação do cargo.",
+          "Peça cartas curtas no estilo da sua banca, como certo ou errado para o Cebraspe.",
+          "Cada questão que você errar vira uma carta nova no baralho da disciplina.",
+          "Confira cada carta no texto atual da lei antes de estudar. A IA também erra."
+        ]
+      },
+      {
+        "h": "No tablet, sessões longas sem cansar",
+        "p": "Artigos de lei e enunciados longos ficam mais confortáveis numa tela grande. No tablet, o Loopky usa layouts de dois painéis: a carta grande com os botões de nota ao lado, e cada baralho ao lado da lista de cartas. Funciona em tablets Android e no iPad.",
+        "alt": "Um baralho num tablet, com os detalhes ao lado da lista de cartas"
+      },
+      {
+        "h": "Já usa o Anki? Nunca usou? Tanto faz",
+        "p": "Quem vem do Anki importa os baralhos .apkg com imagens e cloze; áudio e histórico de revisões não vêm. Quem nunca usou só precisa saber uma coisa: depois de cada resposta você diz se foi fácil ou difícil, e o app mostra quando a carta volta. Sem IA, cole uma lista de perguntas e respostas e o Loopky monta as cartas.",
+        "alt": "Colando uma lista de cartas no Loopky"
+      },
+      {
+        "h": "Prova chegando? Aperte os intervalos",
+        "p": "Os intervalos são fixos por botão e você define cada um, de 1 a 365 dias. Na reta final, encurte Bom e Fácil e o baralho inteiro volta mais vezes. Não há limite de revisões por dia.",
+        "alt": "Dando nota a uma carta, cada botão mostrando a próxima revisão",
+        "table": "intervals"
+      }
+    ],
+    "faq": [
+      [
+        "Qual o melhor app de flashcards para concurso público?",
+        "Depende de onde você estuda. O Anki é o mais configurável, tem o agendamento FSRS e funciona offline no computador. O Loopky é grátis e sem anúncios, abre baralhos do Anki, recebe cartas escritas por IA e foi feito para celular e tablet. Se você revisa mais no celular, experimente o Loopky."
+      ],
+      [
+        "Preciso conhecer o Anki para usar o Loopky?",
+        "Não. Você vê a pergunta, vira a carta e dá uma nota de De novo a Fácil. Cada botão mostra quando a carta volta. Quem já usa o Anki pode importar os baralhos .apkg."
+      ],
+      [
+        "A IA pode errar o texto da lei?",
+        "Pode. Leis mudam, e a IA pode citar um artigo revogado ou trocar um número. Confira cada carta no texto oficial da lei, no site do Planalto, antes de estudar."
+      ],
+      [
+        "Dá para estudar no tablet?",
+        "Sim. Tablets Android e o iPad têm layouts de dois painéis feitos para telas grandes, mais confortáveis para sessões longas de lei seca."
+      ],
+      [
+        "Meus baralhos são privados?",
+        "Não. Os baralhos no Loopky são públicos. Isso facilita dividir com colegas, mas não coloque dados pessoais nas cartas."
+      ],
+      [
+        "Funciona sem internet?",
+        "Em parte. Revisões feitas offline ficam guardadas e são enviadas depois, mas carregar e sincronizar os baralhos precisa de conexão."
+      ],
+      [
+        "É grátis?",
+        "Sim. Sem anúncios, sem assinatura e com código aberto."
+      ]
+    ]
+  }
+}

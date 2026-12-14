@@ -1,0 +1,94 @@
+{
+  "thi-cong-chuc": {
+    "title": "Thẻ ghi nhớ ôn thi công chức, làm bằng AI · Loopky",
+    "desc": "Ứng dụng flashcard miễn phí để ôn thi công chức. Biến thông báo tuyển dụng, văn bản luật và câu trắc nghiệm làm sai thành thẻ bằng AI, rồi ôn bằng lặp lại ngắt quãng trên điện thoại hoặc máy tính bảng.",
+    "crumb": "Thi công chức",
+    "card": "Thi công chức",
+    "blurb": "Văn bản luật và câu làm sai thành thẻ.",
+    "eyebrow": "Cho người ôn thi công chức",
+    "h1": "Thẻ ghi nhớ ôn thi công chức, làm bằng AI theo đúng nội dung thi",
+    "lead": "Biến thông báo tuyển dụng, điều luật và câu trắc nghiệm làm sai thành flashcard. Ôn trên điện thoại lúc rảnh và trên máy tính bảng khi học lâu.",
+    "heroAlt": "Chấm điểm một thẻ trên máy tính bảng, các nút nằm cạnh thẻ",
+    "features": [
+      {
+        "t": "Thuộc từng điều luật",
+        "d": "Mỗi thẻ một điều, một thời hạn hoặc một ngoại lệ. Thẻ quay lại đúng ngày đã định, không cần đọc lại vở."
+      },
+      {
+        "t": "Bộ thẻ làm bằng AI",
+        "d": "Claude, ChatGPT hoặc Gemini biến thông báo tuyển dụng, tài liệu PDF và câu làm sai thành thẻ."
+      },
+      {
+        "t": "Trên điện thoại và máy tính bảng",
+        "d": "Ôn trên xe buýt bằng điện thoại. Ở nhà, học trên máy tính bảng với thẻ lớn và các nút bên cạnh."
+      },
+      {
+        "t": "Học cùng người thi cùng kỳ",
+        "d": "Gửi đường liên kết bộ thẻ cho bạn học, hoặc sao chép bộ thẻ của người khác và sửa theo ý mình."
+      }
+    ],
+    "promptH": "Prompt cho kỳ thi của bạn",
+    "promptP": "Dán đoạn này vào một tác tử AI, thay phần trong < > và đính kèm thông báo tuyển dụng dạng PDF. Nó viết thẻ, cho bạn xem danh sách rồi đăng bộ thẻ lên điện thoại. Bạn dùng Claude trên trình duyệt hoặc điện thoại? Kết nối Loopky trong Cài đặt → Connectors rồi chỉ cần xin thẻ.",
+    "promptAsk": "Một bộ thẻ ôn thi công chức <VỊ TRÍ> tại <CƠ QUAN>, dựa trên thông báo tuyển dụng đính kèm. 50 thẻ môn <MÔN>, mỗi thẻ một ý: câu hỏi ở mặt trước, câu trả lời ngắn ở mặt sau, kèm điều luật trong ngoặc. Chỉ dùng văn bản còn hiệu lực và cho tôi xem danh sách trước khi đăng.",
+    "sections": [
+      {
+        "h": "Cách học riêng cho bạn, với AI",
+        "p": "Thông báo tuyển dụng nói rõ thi những gì. Thay vì bộ thẻ chung chung, hãy nhờ AI viết thẻ theo vị trí, môn thi và điểm yếu của bạn.",
+        "alt": "Các thẻ của một bộ thẻ trong Loopky, mỗi thẻ một ý",
+        "points": [
+          "Đính kèm thông báo tuyển dụng và xin danh sách môn thi cùng nội dung ôn tập.",
+          "Mỗi môn một bộ thẻ: kiến thức chung, Luật Cán bộ, công chức, tin học, ngoại ngữ và chuyên môn của vị trí.",
+          "Nhờ viết thẻ ngắn theo dạng đề thi, ví dụ câu trắc nghiệm đúng hay sai.",
+          "Mỗi câu làm sai khi luyện đề thành một thẻ mới.",
+          "Đối chiếu từng thẻ với văn bản luật còn hiệu lực trước khi học. AI cũng sai."
+        ]
+      },
+      {
+        "h": "Trên máy tính bảng, học lâu không mỏi",
+        "p": "Điều luật dài và câu hỏi dài dễ đọc hơn trên màn hình lớn. Trên máy tính bảng, Loopky dùng bố cục hai khung: thẻ lớn với các nút chấm điểm bên cạnh, và mỗi bộ thẻ cạnh danh sách thẻ của nó. Có trên máy tính bảng Android và iPad.",
+        "alt": "Một bộ thẻ trên máy tính bảng, thông tin nằm cạnh danh sách thẻ"
+      },
+      {
+        "h": "Đã dùng Anki? Chưa từng dùng? Đều được",
+        "p": "Nếu bạn đến từ Anki, hãy nhập các bộ thẻ .apkg có hình ảnh và điền chỗ trống; âm thanh và lịch sử ôn tập không sang được. Nếu chưa từng dùng, bạn chỉ cần biết một điều: sau mỗi câu trả lời, bạn chọn dễ hay khó, và ứng dụng cho biết khi nào thẻ quay lại. Không dùng AI thì dán một danh sách câu hỏi và câu trả lời, Loopky sẽ tạo thẻ.",
+        "alt": "Dán danh sách thẻ vào Loopky"
+      },
+      {
+        "h": "Sắp thi? Rút ngắn khoảng cách",
+        "p": "Khoảng cách cố định theo từng nút và bạn tự đặt, từ 1 đến 365 ngày. Giai đoạn nước rút, rút ngắn Tốt và Dễ để cả bộ thẻ quay lại thường hơn. Không giới hạn số lượt ôn mỗi ngày.",
+        "alt": "Chấm điểm một thẻ, mỗi nút hiện ngày ôn tiếp theo",
+        "table": "intervals"
+      }
+    ],
+    "faq": [
+      [
+        "Ứng dụng flashcard nào tốt nhất để ôn thi công chức?",
+        "Tùy bạn học ở đâu. Anki tùy chỉnh được nhiều nhất, có FSRS và chạy offline trên máy tính. Loopky miễn phí, không quảng cáo, mở được bộ thẻ Anki, nhận thẻ do AI viết và được làm cho điện thoại và máy tính bảng. Nếu bạn ôn chủ yếu trên điện thoại, hãy thử Loopky."
+      ],
+      [
+        "Có cần biết Anki để dùng Loopky không?",
+        "Không. Bạn xem câu hỏi, lật thẻ và chấm từ Lại đến Dễ. Mỗi nút cho biết khi nào thẻ quay lại. Nếu đang dùng Anki, bạn có thể nhập bộ thẻ .apkg."
+      ],
+      [
+        "AI có thể viết sai nội dung luật không?",
+        "Có. Luật được sửa đổi, và AI có thể dẫn một điều đã hết hiệu lực hoặc nhầm số. Hãy đối chiếu từng thẻ với văn bản chính thức trên Cơ sở dữ liệu quốc gia về văn bản pháp luật trước khi học."
+      ],
+      [
+        "Có học trên máy tính bảng được không?",
+        "Được. Máy tính bảng Android và iPad có bố cục hai khung dành cho màn hình lớn, dễ chịu hơn khi học lâu."
+      ],
+      [
+        "Bộ thẻ của tôi có riêng tư không?",
+        "Không. Bộ thẻ trên Loopky là công khai. Như vậy dễ chia sẻ với bạn học, nhưng đừng ghi thông tin cá nhân lên thẻ."
+      ],
+      [
+        "Có dùng offline được không?",
+        "Một phần. Lượt ôn offline được lưu lại và gửi sau, nhưng cần kết nối để tải và đồng bộ bộ thẻ."
+      ],
+      [
+        "Có miễn phí không?",
+        "Có. Không quảng cáo, không thuê bao và mã nguồn mở."
+      ]
+    ]
+  }
+}
