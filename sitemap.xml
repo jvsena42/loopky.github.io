@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://loopky.app/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -136,7 +136,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -193,7 +193,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://loopky.app/anki-alternative/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -288,7 +288,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/anki-alternative/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -421,7 +421,7 @@
   </url>
   <url>
     <loc>https://loopky.app/language-learning/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -497,7 +497,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/language-learning/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -630,7 +630,7 @@
   </url>
   <url>
     <loc>https://loopky.app/medical-students/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -706,7 +706,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/medical-students/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -838,8 +838,217 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/medical-students/"/>
   </url>
   <url>
+    <loc>https://loopky.app/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/pt-br/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/es/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/fr/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/de/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/it/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/ja/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/ko/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/vi/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/zh-hans/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/zh-hant/law-students/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/law-students/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/law-students/"/>
+  </url>
+  <url>
     <loc>https://loopky.app/teachers/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -915,7 +1124,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/teachers/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1048,7 +1257,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ai-flashcards/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1124,7 +1333,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/ai-flashcards/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1257,7 +1466,7 @@
   </url>
   <url>
     <loc>https://loopky.app/spaced-repetition/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1333,7 +1542,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/spaced-repetition/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1466,7 +1675,7 @@
   </url>
   <url>
     <loc>https://loopky.app/compare/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1542,7 +1751,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/compare/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1675,7 +1884,7 @@
   </url>
   <url>
     <loc>https://loopky.app/faq/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -1751,7 +1960,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/faq/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>

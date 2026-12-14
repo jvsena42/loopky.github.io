@@ -125,6 +125,35 @@
         ["Có miễn phí không?", "Có. Không quảng cáo và không thuê bao."]
       ]
     },
+    "law-students": {
+      "title": "Thẻ ghi nhớ cho sinh viên luật và kỳ thi luật sư · Loopky",
+      "desc": "Thẻ ghi nhớ miễn phí với lặp lại ngắt quãng cho sinh viên luật và người ôn thi luật sư. AI biến điều luật, án lệ và ghi chép thành thẻ để ôn trên điện thoại hoặc máy tính bảng.",
+      "crumb": "Sinh viên luật",
+      "card": "Sinh viên luật",
+      "blurb": "Điều luật, án lệ và thi luật sư, với AI.",
+      "eyebrow": "Cho sinh viên luật và người ôn thi luật sư",
+      "h1": "Thẻ ghi nhớ ngành luật, do AI viết",
+      "lead": "Biến điều luật, án lệ và ghi chép của bạn thành thẻ bằng AI, ôn trên điện thoại hoặc máy tính bảng, và bước vào phòng thi nhớ từng điều khoản.",
+      "heroAlt": "",
+      "features": [
+        { "t": "Điều luật, án lệ, khái niệm", "d": "Mỗi thẻ một quy tắc: điều khoản, điều kiện, ngoại lệ, án lệ và nội dung chính." },
+        { "t": "Phương pháp học với AI", "d": "AI đọc giáo trình, bộ luật hoặc ghi chép của bạn rồi viết thẻ. Bạn kiểm tra trước khi đăng." },
+        { "t": "Gõ câu trả lời", "d": "Chế độ Gõ buộc bạn tự viết lại quy định, không chỉ nhận ra nó." },
+        { "t": "Chế độ máy tính bảng", "d": "Trên máy tính bảng, màn hình hai ngăn đặt thẻ cạnh các nút chấm điểm và bộ thẻ cạnh danh sách thẻ." }
+      ],
+      "sections": [
+        { "h": "Phương pháp học với AI cho kỳ thi luật", "p": "Để AI viết, để lặp lại ngắt quãng giúp bạn nhớ. Năm bước, từ đề cương đến ngày thi:", "points": ["Đưa tài liệu cho AI: giáo trình, một bộ luật dạng PDF, án lệ hoặc ghi chép của bạn.", "Yêu cầu mỗi thẻ một quy tắc: điều khoản, điều kiện, thời hạn, ngoại lệ và án lệ.", "Đọc từng thẻ trong danh sách AI cho bạn xem và đối chiếu với văn bản luật trước khi đăng.", "Học vài phút mỗi ngày. Gõ câu trả lời cho các điều luật bạn phải thuộc lòng.", "Biến các câu bạn làm sai trong đề thi thử thành thẻ mới."], "link": "Cách thẻ ghi nhớ do AI tạo hoạt động", "alt": "Tạo bộ thẻ trong Loopky, lựa chọn đầu tiên là nhờ AI" },
+        { "h": "Đếm ngược từ ngày thi", "p": "Mỗi nút cho biết khi nào thẻ quay lại. Vài tuần trước kỳ thi, rút ngắn Tốt và Dễ là cả bộ thẻ được ôn dày hơn.", "table": "intervals", "alt": "Chấm điểm một thẻ, mỗi nút hiện lần ôn tiếp theo" },
+        { "h": "Chế độ máy tính bảng cho những buổi học dài", "p": "Loopky không phải ứng dụng điện thoại bị kéo giãn. Trên máy tính bảng Android hoặc iPad, ứng dụng chuyển sang màn hình hai ngăn với thanh điều hướng, và các nút chấm điểm nằm ngay cạnh thẻ.", "points": ["Hàng ôn hôm nay cạnh các bộ thẻ", "Thông tin bộ thẻ cạnh toàn bộ danh sách thẻ", "Thư viện bốn cột"], "alt": "Chấm điểm một thẻ trên máy tính bảng, các nút nằm cạnh thẻ" }
+      ],
+      "faq": [
+        ["AI có tạo thẻ từ bộ luật và ghi chép của tôi được không?", "Có. Đưa cho Claude, ChatGPT hoặc Gemini một tệp PDF, ghi chép hoặc văn bản luật, AI sẽ viết và đăng bộ thẻ. Hãy đối chiếu từng thẻ với văn bản chính thức: AI có thể sai và luật thay đổi."],
+        ["Dùng cho kỳ thi nào?", "Mọi kỳ thi cần ghi nhớ: thi học phần ngành luật, lớp đào tạo nghề luật sư ở Học viện Tư pháp, kỳ kiểm tra kết quả tập sự hành nghề luật sư và các kỳ thi công chức."],
+        ["Tôi dùng được bộ thẻ Anki ngành luật không?", "Được. Xuất ra .apkg kèm phương tiện. Văn bản, hình ảnh và thẻ điền chỗ trống được giữ; âm thanh và lịch sử ôn tập thì không."],
+        ["Bộ thẻ của tôi có riêng tư không?", "Không. Bộ thẻ trên Loopky là công khai. Đừng bao giờ ghi thông tin khách hàng hay hồ sơ mật lên thẻ."],
+        ["Có miễn phí không?", "Có. Không quảng cáo, không thuê bao."]
+      ]
+    },
     "teachers": {
       "title": "Thẻ ghi nhớ cho giáo viên, gia sư và nhóm học · Loopky",
       "desc": "Làm bộ thẻ một lần và chia sẻ với cả lớp bằng một link. Học sinh theo dõi hoặc sao chép và học bằng lặp lại ngắt quãng. Miễn phí, không quảng cáo, không theo dõi.",

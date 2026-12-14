@@ -125,6 +125,35 @@
         ["È gratis?", "Sì. Senza pubblicità e senza abbonamento."]
       ]
     },
+    "law-students": {
+      "title": "Flashcard per Giurisprudenza e l’esame di avvocato · Loopky",
+      "desc": "Flashcard gratis con ripetizione spaziata per Giurisprudenza, l’esame di avvocato e il concorso in magistratura. L’IA trasforma codici, massime e appunti in carte per telefono o tablet.",
+      "crumb": "Studenti di Giurisprudenza",
+      "card": "Giurisprudenza ed esame di avvocato",
+      "blurb": "Articoli, massime ed esame di avvocato, con l’IA.",
+      "eyebrow": "Per Giurisprudenza e l’esame di avvocato",
+      "h1": "Flashcard di diritto per l’esame di avvocato, scritte dall’IA",
+      "lead": "Trasforma codici, massime e appunti in carte con l’IA, ripassale sul telefono o sul tablet e arriva all’esame conoscendo ogni articolo.",
+      "heroAlt": "",
+      "features": [
+        { "t": "Articoli, massime e istituti", "d": "Una regola per carta: l’articolo, il termine, l’eccezione, la massima della Cassazione e il principio di diritto." },
+        { "t": "Un metodo di studio con l’IA", "d": "L’IA legge gli appunti, il codice o il manuale e scrive le carte. Tu le controlli prima che vengano pubblicate." },
+        { "t": "Scrivi la risposta", "d": "La modalità Scrivi ti fa ricordare l’articolo, non solo riconoscerlo, come all’orale." },
+        { "t": "Modalità tablet", "d": "Sul tablet, schermate a due pannelli mettono la carta accanto ai pulsanti di voto e un mazzo accanto alla sua lista di carte." }
+      ],
+      "sections": [
+        { "h": "Un metodo di studio con l’IA per l’esame di avvocato", "p": "Lascia scrivere l’IA e ricordare alla ripetizione spaziata. Cinque passi, dal programma al giorno dell’esame:", "points": ["Dai la fonte all’IA: gli appunti, un codice in PDF, le massime o il programma d’esame.", "Chiedi una regola per carta: l’articolo, il termine, l’eccezione, la sentenza e il principio di diritto.", "Leggi ogni carta nella lista che ti mostra e verificala sul codice prima di pubblicarla.", "Studia pochi minuti al giorno. Scrivi la risposta per gli articoli da ripetere a memoria.", "Trasforma in carte nuove le domande sbagliate nelle simulazioni d’esame."], "link": "Come funzionano le flashcard create con l’IA", "alt": "Creare un mazzo in Loopky, con l’IA come prima opzione" },
+        { "h": "Conta all’indietro dal giorno dell’esame", "p": "Ogni pulsante mostra quando torna la carta. Qualche settimana prima, accorcia Bene e Facile e tutto il mazzo si stringe.", "table": "intervals", "alt": "Voto a una carta, ogni pulsante mostra il prossimo ripasso" },
+        { "h": "Modalità tablet per le lunghe giornate di studio", "p": "Loopky non è un’app per telefono allargata. Su un tablet Android o un iPad passa a schermate a due pannelli con una barra di navigazione, e i pulsanti di voto stanno accanto alla carta.", "points": ["La coda di oggi accanto ai tuoi mazzi", "I dettagli di un mazzo accanto a tutte le sue carte", "Una libreria su quattro colonne"], "alt": "Voto a una carta sul tablet, con i pulsanti accanto alla carta" }
+      ],
+      "faq": [
+        ["L’IA può creare flashcard dai miei appunti e dai codici?", "Sì. Dai a Claude, ChatGPT o Gemini un PDF, gli appunti o un codice: scrive e pubblica il mazzo. Verifica ogni carta sul testo di legge: l’IA sbaglia e le norme cambiano."],
+        ["Per quali esami?", "Per tutti quelli che premiano la memoria: gli esami di Giurisprudenza, l’esame di abilitazione alla professione forense, il concorso in magistratura e i concorsi pubblici."],
+        ["Posso usare i miei mazzi Anki di diritto?", "Sì. Esportali come .apkg con i media. Testo, immagini e cloze arrivano; audio e cronologia dei ripassi no."],
+        ["I miei mazzi sono privati?", "No. I mazzi su Loopky sono pubblici. Non mettere mai dati dei clienti o atti riservati su una carta."],
+        ["È gratis?", "Sì. Niente pubblicità e nessun abbonamento."]
+      ]
+    },
     "teachers": {
       "title": "Flashcard per insegnanti, tutor e gruppi di studio · Loopky",
       "desc": "Crea un mazzo di flashcard una volta e condividilo con la classe con un solo link. Gli studenti lo seguono o lo clonano. Gratis, senza pubblicità, senza tracciamento.",

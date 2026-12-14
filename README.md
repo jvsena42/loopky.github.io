@@ -155,7 +155,8 @@ on Android and 960 on an iPad, except the iPad's Today screen, which is cropped 
 The home page is one page in eleven languages, which gives a search engine one
 page to rank for everything. The guides give it one page per question people
 actually type: *Anki alternative*, *flashcards for language learning*,
-*flashcards for medical students*, *flashcards for teachers*, *AI flashcard
+*flashcards for medical students*, *flashcards for law students* (with each
+country's exam named: OAB, CRFPA, Staatsexamen, 司法試験 …), *flashcards for teachers*, *AI flashcard
 maker*, *what is spaced repetition*, and a FAQ. The home page links to all of
 them from its **Made for how you learn** section.
 

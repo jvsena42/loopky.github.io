@@ -125,6 +125,35 @@
         ["Is it free?", "Yes. No ads and no subscription."]
       ]
     },
+    "law-students": {
+      "title": "Flashcards for law students and the bar exam · Loopky",
+      "desc": "Free spaced repetition flashcards for law school and the bar exam. Let AI turn statutes, cases and outlines into cards, then study on your phone or tablet.",
+      "crumb": "Law students",
+      "card": "Law students and bar prep",
+      "blurb": "Statutes, cases and the bar exam, with AI.",
+      "eyebrow": "For law students and bar prep",
+      "h1": "Law school and bar exam flashcards, written by AI",
+      "lead": "Turn statutes, case briefs and your outlines into cards with AI, review them on your phone or tablet, and walk into the bar exam knowing every element.",
+      "heroAlt": "",
+      "features": [
+        { "t": "Rules, elements and cases", "d": "One rule per card: the elements of a tort, a holding, a statute and its exceptions." },
+        { "t": "An AI study method", "d": "Your AI reads the outline or the statute and writes the cards. You check them before they are published." },
+        { "t": "Type the answer", "d": "Type mode makes you write the rule out, not just recognise it, the way the essays ask." },
+        { "t": "Tablet mode", "d": "On a tablet, two-pane layouts put the card beside the grade buttons and a deck beside its card list." }
+      ],
+      "sections": [
+        { "h": "An AI study method for the bar exam", "p": "Let AI do the writing and spaced repetition do the remembering. Five steps, from the outline to exam day:", "points": ["Give your AI the source: your outline, a statute as a PDF, case briefs or the bar exam's subject list.", "Ask for one rule per card: the element, the exception, the case and its holding.", "Read every card in the list it shows you and check it against the primary source before it is published.", "Study a few minutes a day. Type the answer for the rules you must write out on the MEE.", "Turn the MBE practice questions you miss into new cards."], "link": "How AI flashcards work", "alt": "Creating a deck in Loopky, with Ask your AI as the first option" },
+        { "h": "Count back from exam day", "p": "Every button shows when the card comes back. A few weeks out, shorten Good and Easy and the whole deck tightens before the bar.", "table": "intervals", "alt": "Grading a card, each button showing its next review" },
+        { "h": "Tablet mode for long study days", "p": "Loopky is not a stretched phone app. On an Android tablet or an iPad it switches to two-pane layouts with a navigation rail, and the grade buttons sit right beside the card.", "points": ["Today's queue beside your decks", "A deck's details beside its full card list", "A library four columns wide"], "alt": "Grading a card on a tablet, the buttons beside the card" }
+      ],
+      "faq": [
+        ["Can AI make flashcards from my outlines and statutes?", "Yes. Give Claude, ChatGPT or Gemini a PDF, your notes or a statute and it writes and publishes the deck. Check every card against the primary source: AI makes mistakes, and the law changes."],
+        ["Which exams is it for?", "Any exam that rewards recall: law school finals, the MBE and MEE of the Uniform Bar Exam, state bar exams, the NextGen bar, and the SQE in England and Wales."],
+        ["Can I use my Anki law decks?", "Yes. Export them as .apkg with media. Text, images and cloze come across; audio and review history do not."],
+        ["Are my decks private?", "No. Decks on Loopky are public. Never put client information or anything confidential on a card."],
+        ["Is it free?", "Yes. No ads and no subscription."]
+      ]
+    },
     "teachers": {
       "title": "Flashcards for teachers, tutors and study groups · Loopky",
       "desc": "Make a flashcard deck once and share it with your class through one link. Students follow it or clone it and study with spaced repetition. Free, no ads, no tracking.",

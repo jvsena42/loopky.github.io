@@ -87,6 +87,15 @@ const TERM_AI = [
   ['c', '# Open Loopky on your phone and start studying'],
 ];
 
+const TERM_LAW = [
+  ['c', '# Your AI turns the outline into cards'],
+  ['p', 'loopky deck create --title "Contracts: formation" \\'],
+  ['', '    --from-file cards.tsv --dry-run --json'],
+  ['p', 'loopky deck create --title "Contracts: formation" \\'],
+  ['', '    --tag law --from-file cards.tsv'],
+  ['c', '# Study it on your phone or tablet'],
+];
+
 const LAYOUT = {
   'anki-alternative': {
     hero: P('phone-decks'), icons: ['📥', '🧩', '🔗', '💻'],
@@ -100,6 +109,12 @@ const LAYOUT = {
   'medical-students': {
     hero: T('tablet-deck'), icons: ['🖼️', '⏱️', '🤖', '👥'],
     sections: [P('phone-answer-medical'), T('tablet-answer')],
+  },
+  'law-students': {
+    /* No law deck in the screenshots yet, so the hero is the command an AI runs. The
+       link is relative, so it stays in the page's language. */
+    hero: { terminal: TERM_LAW }, icons: ['⚖️', '🤖', '⌨️', '📱'],
+    sections: [{ ...P('phone-decks'), link: '../ai-flashcards/' }, P('phone-answer'), T('tablet-answer')],
   },
   'teachers': {
     hero: P('phone-deck'), icons: ['🔗', '👀', '🗣️', '🚫'],
