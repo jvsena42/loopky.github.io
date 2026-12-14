@@ -38,8 +38,21 @@ export const guidePath = (locale, slug) => (locale.dir ? locale.dir + '/' : '') 
 /* The home page in every language but English, which is index.html itself. */
 export const HOME_FILES = LOCALES.filter((l) => l.dir).map((l) => l.dir + '/index.html');
 
-/* Every guide file, English first. */
-export const GUIDE_FILES = LOCALES.flatMap((l) => SLUGS.map((s) => guidePath(l, s) + 'index.html'));
+/* Guides for one country's readers, in their language only: a question people ask
+   there and nowhere else, such as Brazil's concurso público. Each is built from
+   tools/guides/local/{code}.json and links to the other guides of its language, but
+   has no translations, so its hreflang names its own language alone. */
+export const LOCAL_GUIDES = [
+  { slug: 'concurso-publico', code: 'pt-BR', published: '2026-12-14' },
+];
+export const localeOf = (code) => LOCALES.find((l) => l.code === code);
+export const LOCAL_FILES = LOCAL_GUIDES.map((g) => guidePath(localeOf(g.code), g.slug) + 'index.html');
+
+/* Every guide file, English first, then the local ones. */
+export const GUIDE_FILES = [
+  ...LOCALES.flatMap((l) => SLUGS.map((s) => guidePath(l, s) + 'index.html')),
+  ...LOCAL_FILES,
+];
 
 /* The privacy policy, the terms and the support page: English only, one page each,
    built by tools/legal.mjs from the Markdown in tools/legal/. */

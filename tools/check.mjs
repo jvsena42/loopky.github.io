@@ -10,7 +10,7 @@
 import { readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { stamp, PAGES, GUIDES, ALL_PAGES } from './stamp-assets.mjs';
-import { SLUGS, LOCALES, HOME_FILES, LEGAL, LEGAL_FILES } from './guides.mjs';
+import { SLUGS, LOCALES, HOME_FILES, LEGAL, LEGAL_FILES, LOCAL_GUIDES, LOCAL_FILES, localeOf } from './guides.mjs';
 import { DECKS_FILE, LANGS, learnFiles, builtLangs } from './learn-english.mjs';
 
 const problems = [];
@@ -351,7 +351,9 @@ for (const [page, src] of Object.entries({ ...guides, ...legal })) {
   if (/noindex/.test(src)) fail(`${page} is a guide and must not carry noindex`);
   if (!/<title>[^<]{10,}<\/title>/.test(src)) fail(`${page} has no real <title>`);
   if (!/<meta name="description" content="[^"]{20,}">/.test(src)) fail(`${page} has no meta description`);
-  for (const l of page in legal ? [] : LOCALES) {
+  /* A local guide has one language, so it names that one; the others name all eleven. */
+  const local = LOCAL_GUIDES[LOCAL_FILES.indexOf(page)];
+  for (const l of page in legal ? [] : local ? [localeOf(local.code)] : LOCALES) {
     if (!src.includes(`hreflang="${l.code}"`)) fail(`${page} has no hreflang for "${l.code}"`);
   }
   if ((src.match(/<h1[\s>]/g) ?? []).length !== 1) fail(`${page} should have exactly one <h1>`);
@@ -428,6 +430,11 @@ if (canonical) {
   for (const slug of SLUGS) {
     if (!read('llms.txt').includes(canonical + slug + '/')) {
       fail(`llms.txt does not list the guide ${slug}`);
+    }
+  }
+  for (const file of LOCAL_FILES) {
+    if (!read('llms.txt').includes(canonical + file.replace('index.html', ''))) {
+      fail(`llms.txt does not list the local guide ${file}`);
     }
   }
 }

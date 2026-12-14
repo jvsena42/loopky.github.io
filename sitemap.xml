@@ -231,7 +231,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/anki-alternative/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -440,7 +440,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/language-learning/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -649,7 +649,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/medical-students/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -858,7 +858,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/teachers/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1067,7 +1067,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/ai-flashcards/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1276,7 +1276,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/spaced-repetition/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1485,7 +1485,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/compare/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1694,7 +1694,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/faq/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -1881,6 +1881,14 @@
     <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/faq/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/faq/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/pt-br/concurso-publico/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/concurso-publico/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/</loc>

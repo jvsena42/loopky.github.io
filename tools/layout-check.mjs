@@ -17,7 +17,7 @@ import { spawn, spawnSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { GUIDES } from './stamp-assets.mjs';
-import { LEGAL_FILES } from './guides.mjs';
+import { LEGAL_FILES, LOCAL_FILES } from './guides.mjs';
 
 const WIDTHS = [390, 600, 900, 1440];
 
@@ -36,6 +36,8 @@ const PAGES = [
      Japanese (no spaces to wrap at) and German (long compounds). */
   ...GUIDES.filter((g) => !/^(?:[a-z-]+\/){2}/.test(g) || /^(?:ja|de)\//.test(g))
     .map((g) => g.replace('index.html', '')),
+  /* The local guides, which have no English version to stand in for them. */
+  ...LOCAL_FILES.map((g) => g.replace('index.html', '')),
   /* The learn-English hub, a right-to-left page, and the longest titles: Oromo's
      and Igbo's run past sixty characters. */
   'learn-english/', 'learn-english/ar/', 'learn-english/om/', 'learn-english/ig/', 'learn-english/am/',
