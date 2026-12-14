@@ -126,29 +126,29 @@
       ]
     },
     "law-students": {
-      "title": "Flashcards para oposiciones y estudiantes de Derecho · Loopky",
-      "desc": "Flashcards gratis con repetición espaciada para Derecho, oposiciones y el examen de acceso a la abogacía. La IA convierte leyes y apuntes en tarjetas para el móvil o la tablet.",
+      "title": "Flashcards para estudiantes de Derecho y el acceso a la abogacía · Loopky",
+      "desc": "Flashcards gratis con repetición espaciada para el grado en Derecho y el examen de acceso a la abogacía. La IA convierte leyes, sentencias y apuntes en tarjetas para el móvil o la tablet.",
       "crumb": "Estudiantes de Derecho",
-      "card": "Derecho y oposiciones",
-      "blurb": "Artículos, jurisprudencia y oposiciones, con IA.",
-      "eyebrow": "Para Derecho y oposiciones",
-      "h1": "Flashcards de Derecho y oposiciones, hechas con IA",
+      "card": "Derecho y acceso a la abogacía",
+      "blurb": "Artículos, jurisprudencia y abogacía, con IA.",
+      "eyebrow": "Para Derecho y el acceso a la abogacía",
+      "h1": "Flashcards de Derecho para el acceso a la abogacía, hechas con IA",
       "lead": "Convierte el temario, los artículos y tus apuntes en tarjetas con IA, repásalas en el móvil o la tablet y llega al examen sabiéndote cada artículo.",
       "heroAlt": "",
       "features": [
         { "t": "Artículos, plazos y jurisprudencia", "d": "Una regla por tarjeta: el artículo, el plazo, la excepción, la sentencia y su doctrina." },
         { "t": "Un método de estudio con IA", "d": "La IA lee el temario, la ley o tus apuntes y escribe las tarjetas. Tú las revisas antes de publicarlas." },
-        { "t": "Escribe la respuesta", "d": "El modo Escribir te obliga a recordar el artículo, no solo a reconocerlo, como cuando cantas el tema." },
+        { "t": "Escribe la respuesta", "d": "El modo Escribir te obliga a recordar el artículo, no solo a reconocerlo, como en el examen." },
         { "t": "Modo tablet", "d": "En la tablet, pantallas de dos paneles ponen la tarjeta junto a los botones de nota y el mazo junto a su lista de tarjetas." }
       ],
       "sections": [
-        { "h": "Un método de estudio con IA para las oposiciones", "p": "Deja que la IA escriba y que la repetición espaciada se encargue de recordar. Cinco pasos, del temario al día del examen:", "points": ["Dale la fuente a la IA: el temario de la oposición, una ley del BOE en PDF, sentencias o tus apuntes.", "Pide una regla por tarjeta: el artículo, el plazo, la excepción y la doctrina del Tribunal Supremo.", "Lee cada tarjeta en la lista que te muestra y compárala con el texto legal antes de publicarla.", "Estudia unos minutos al día. Escribe la respuesta de los artículos que tienes que saber de memoria.", "Convierte en tarjetas nuevas las preguntas que fallas en los test y los simulacros."], "link": "Cómo funcionan las flashcards hechas con IA", "alt": "Creando un mazo en Loopky, con la opción de pedírselo a la IA en primer lugar" },
+        { "h": "Un método de estudio con IA para el examen de acceso", "p": "Deja que la IA escriba y que la repetición espaciada se encargue de recordar. Cinco pasos, del temario al día del examen:", "points": ["Dale la fuente a la IA: tus apuntes, una ley del BOE en PDF, sentencias o el programa del examen de acceso.", "Pide una regla por tarjeta: el artículo, el plazo, la excepción y la doctrina del Tribunal Supremo.", "Lee cada tarjeta en la lista que te muestra y compárala con el texto legal antes de publicarla.", "Estudia unos minutos al día. Escribe la respuesta de los artículos que tienes que saber de memoria.", "Convierte en tarjetas nuevas las preguntas que fallas en los test y los simulacros."], "link": "Cómo funcionan las flashcards hechas con IA", "alt": "Creando un mazo en Loopky, con la opción de pedírselo a la IA en primer lugar" },
         { "h": "Cuenta hacia atrás desde el examen", "p": "Cada botón muestra cuándo vuelve la tarjeta. Unas semanas antes, acorta Bien y Fácil y todo el mazo se aprieta.", "table": "intervals", "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso" },
         { "h": "Modo tablet para las jornadas largas", "p": "Loopky no es una app de móvil estirada. En una tablet Android o un iPad cambia a pantallas de dos paneles con barra de navegación, y los botones de nota quedan justo al lado de la tarjeta.", "points": ["La cola de hoy junto a tus mazos", "Los detalles de un mazo junto a todas sus tarjetas", "Una biblioteca a cuatro columnas"], "alt": "Calificando una tarjeta en la tablet, con los botones al lado" }
       ],
       "faq": [
         ["¿Puede la IA crear flashcards de leyes y apuntes?", "Sí. Dale a Claude, ChatGPT o Gemini un PDF, tus apuntes o una ley y escribe y publica el mazo. Comprueba cada tarjeta con el texto oficial: la IA se equivoca y las leyes cambian."],
-        ["¿Para qué exámenes sirve?", "Para cualquiera que premie la memoria: los exámenes del grado en Derecho, el examen de acceso a la abogacía y la procura, las oposiciones a judicatura y fiscalía, notarías o la Administración, y los exámenes de Derecho en Latinoamérica."],
+        ["¿Para qué exámenes sirve?", "Para cualquiera que premie la memoria: los exámenes del grado en Derecho, el examen de acceso a la abogacía y la procura, las oposiciones a judicatura, fiscalía y notarías, y los exámenes de Derecho en Latinoamérica."],
         ["¿Puedo usar mis mazos de Anki de Derecho?", "Sí. Expórtalos como .apkg con multimedia. Texto, imágenes y cloze se conservan; el audio y el historial de repasos no."],
         ["¿Mis mazos son privados?", "No. Los mazos en Loopky son públicos. Nunca pongas datos de clientes ni nada confidencial en una tarjeta."],
         ["¿Es gratis?", "Sí. Sin anuncios y sin suscripción."]

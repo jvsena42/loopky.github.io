@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>公職考試、國家考試記憶卡，用 AI 製作 · Loopky</title>
+<meta name="description" content="免費的記憶卡 App，準備高普考、地方特考等公職考試。用 AI 把考試簡章、法條和寫錯的考古題變成卡片，在手機或平板上用間隔重複複習。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/zh-hant/gongzhi-kaoshi/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/oposiciones/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/concours-fonction-publique/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/concorsi-pubblici/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/koumuin-shiken/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/gongmuwon-siheom/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/thi-cong-chuc/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/gongwuyuan-kaoshi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/gongzhi-kaoshi/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://loopky.app/zh-hant/gongzhi-kaoshi/">
+<meta property="og:title" content="公職考試、國家考試記憶卡，用 AI 製作 · Loopky">
+<meta property="og:description" content="免費的記憶卡 App，準備高普考、地方特考等公職考試。用 AI 把考試簡章、法條和寫錯的考古題變成卡片，在手機或平板上用間隔重複複習。">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky，一款免費的間隔重複記憶卡應用程式">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="公職考試、國家考試記憶卡，用 AI 製作 · Loopky">
+<meta name="twitter:description" content="免費的記憶卡 App，準備高普考、地方特考等公職考試。用 AI 把考試簡章、法條和寫錯的考古題變成卡片，在手機或平板上用間隔重複複習。">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky，一款免費的間隔重複記憶卡應用程式">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/zh-hant/gongzhi-kaoshi/#page",
+      "headline": "公職考試記憶卡，依考試科目用 AI 製作",
+      "name": "公職考試、國家考試記憶卡，用 AI 製作 · Loopky",
+      "description": "免費的記憶卡 App，準備高普考、地方特考等公職考試。用 AI 把考試簡章、法條和寫錯的考古題變成卡片，在手機或平板上用間隔重複複習。",
+      "url": "https://loopky.app/zh-hant/gongzhi-kaoshi/",
+      "inLanguage": "zh-Hant",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/zh-hant/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "公職考試",
+          "item": "https://loopky.app/zh-hant/gongzhi-kaoshi/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/zh-hant/gongzhi-kaoshi/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "準備公職考試用哪個記憶卡 App 好？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "看你在哪裡讀書。Anki 可調整的最多，有 FSRS，在電腦上能離線使用。Loopky 免費、沒有廣告，能開啟 Anki 牌組，能接收 AI 寫的卡片，專為手機和平板設計。如果你主要用手機複習，試試 Loopky。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不會用 Anki 也能用 Loopky 嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。看問題、翻卡片，然後從重來到簡單評分。每個按鈕都會顯示卡片什麼時候回來。已經在用 Anki 的話，可以匯入 .apkg 牌組。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI 會寫錯法條嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "會。法規會修正，AI 可能引用已刪除的條文或寫錯條號。讀之前，請到全國法規資料庫核對每張卡片。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能在平板上讀書嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。Android 平板和 iPad 有為大螢幕設計的雙欄版面，長時間讀書更舒服。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "我的牌組是私人的嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不是。Loopky 上的牌組是公開的。方便和讀書會夥伴分享，但不要把個人資料寫進卡片。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能離線使用嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "部分可以。離線複習會先儲存，之後再上傳，但載入和同步牌組需要連線。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "免費嗎？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "是的。沒有廣告，沒有訂閱，而且開源。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳至內容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">語言</span>
+        <select id="lang-select">
+          <option value="../../" data-lang="en">English</option>
+          <option value="../../pt-br/concurso-publico/" data-lang="pt-BR">Português</option>
+          <option value="../../es/oposiciones/" data-lang="es">Español</option>
+          <option value="../../fr/concours-fonction-publique/" data-lang="fr">Français</option>
+          <option value="../../de/" data-lang="de">Deutsch</option>
+          <option value="../../it/concorsi-pubblici/" data-lang="it">Italiano</option>
+          <option value="../../ja/koumuin-shiken/" data-lang="ja">日本語</option>
+          <option value="../../ko/gongmuwon-siheom/" data-lang="ko">한국어</option>
+          <option value="../../vi/thi-cong-chuc/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/gongwuyuan-kaoshi/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/gongzhi-kaoshi/" data-lang="zh-Hant" selected>繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>取得應用程式</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in ghero-wide">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">公職考試</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">寫給準備國考的你</p>
+      <h1>公職考試記憶卡，依考試科目用 AI 製作</h1>
+      <p class="lead">把考試簡章、法條和寫錯的考古題變成記憶卡。零碎時間用手機，長時間讀書用平板。</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hant.png" width="175" height="52" alt="立即下載 Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-zh-Hant.svg" width="156" height="52" alt="App Store 下載"></a>
+      </div>
+      <p class="fineprint">免費。沒有廣告。開源。</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-answer.webp" data-ios-src="../../assets/img/guides/tablet-answer-ios.webp" data-ios-height="960" width="1280" height="800" alt="在平板上替卡片評分，按鈕在卡片旁邊" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat n4">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">📜</span>
+        <h2 class="h3">法條一字不漏</h2>
+        <p>每張卡片一個條文、一個期限或一個例外。卡片會在排定的日子回來，不必一直翻筆記。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">🤖</span>
+        <h2 class="h3">用 AI 做牌組</h2>
+        <p>Claude、ChatGPT 或 Gemini 能把考試簡章、講義 PDF 和錯題變成卡片。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">📱</span>
+        <h2 class="h3">手機平板都能用</h2>
+        <p>通勤時用手機複習。在家用平板，大卡片旁邊就是評分按鈕。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-green" aria-hidden="true">👥</span>
+        <h2 class="h3">和考同一類科的人一起讀</h2>
+        <p>把牌組連結傳給讀書會的夥伴，或複製別人的牌組，改成自己的。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>用 AI 量身打造你的讀書方法</h2>
+      <p>考試簡章寫明了考哪些科目。不用通用牌組，請 AI 依你的類科、科目和弱點來寫卡片。</p>
+      <ul class="ticks">
+        <li>附上考試簡章，請 AI 列出應試科目和命題大綱。</li>
+        <li>每個科目一副牌組：國文、法學知識與英文、行政法、行政學、憲法。</li>
+        <li>依題型要短卡片，例如用是非題來考選擇題的選項。</li>
+        <li>寫考古題時寫錯的每一題，都變成那個科目的新卡片。</li>
+        <li>讀之前，把每張卡片和現行法條核對一遍。AI 也會出錯。</li>
+      </ul>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 裡一副牌組的卡片，每張一個重點" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>為你的考試準備的提示詞</h2>
+      <p>把這段貼給一個 AI 代理，替換 &lt; &gt; 裡的內容，再附上考試簡章 PDF。它會寫卡片、給你看清單，然後把牌組發布到你的手機。在網頁或手機上用 Claude？在 設定 → 連接器 裡連接 Loopky，直接請它做卡片就好。</p>
+    </div>
+    <div class="split-art">
+      <div class="cli-box">
+        <div class="cli-bar">
+          <span>給 AI 的提示詞</span>
+          <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="已複製">複製</button>
+        </div>
+        <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
+
+What I want:
+根據附件的考試簡章，為 &lt;高考三級或普考&gt; 的 &lt;類科&gt; 做一副牌組。&lt;科目&gt; 的卡片 50 張，每張一個重點：正面是問題，背面是簡短答案，並在括號裡註明法條。只用現行有效的法規，發布前先給我看清單。
+
+Use the loopky skill from the Loopky plugin for Claude Code. It installs with:
+   /plugin marketplace add jvsena42/loopky
+   /plugin install loopky@loopky
+Not installed? Read the skill and follow it:
+   https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md
+   Its CLI installer is published with each release:
+   https://github.com/jvsena42/loopky/releases/latest/download/install.sh</code></pre>
+        <div class="cli-open">
+          <span>在 AI 中開啟</span>
+          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%E6%A0%B9%E6%93%9A%E9%99%84%E4%BB%B6%E7%9A%84%E8%80%83%E8%A9%A6%E7%B0%A1%E7%AB%A0%EF%BC%8C%E7%82%BA%20%3C%E9%AB%98%E8%80%83%E4%B8%89%E7%B4%9A%E6%88%96%E6%99%AE%E8%80%83%3E%20%E7%9A%84%20%3C%E9%A1%9E%E7%A7%91%3E%20%E5%81%9A%E4%B8%80%E5%89%AF%E7%89%8C%E7%B5%84%E3%80%82%3C%E7%A7%91%E7%9B%AE%3E%20%E7%9A%84%E5%8D%A1%E7%89%87%2050%20%E5%BC%B5%EF%BC%8C%E6%AF%8F%E5%BC%B5%E4%B8%80%E5%80%8B%E9%87%8D%E9%BB%9E%EF%BC%9A%E6%AD%A3%E9%9D%A2%E6%98%AF%E5%95%8F%E9%A1%8C%EF%BC%8C%E8%83%8C%E9%9D%A2%E6%98%AF%E7%B0%A1%E7%9F%AD%E7%AD%94%E6%A1%88%EF%BC%8C%E4%B8%A6%E5%9C%A8%E6%8B%AC%E8%99%9F%E8%A3%A1%E8%A8%BB%E6%98%8E%E6%B3%95%E6%A2%9D%E3%80%82%E5%8F%AA%E7%94%A8%E7%8F%BE%E8%A1%8C%E6%9C%89%E6%95%88%E7%9A%84%E6%B3%95%E8%A6%8F%EF%BC%8C%E7%99%BC%E5%B8%83%E5%89%8D%E5%85%88%E7%B5%A6%E6%88%91%E7%9C%8B%E6%B8%85%E5%96%AE%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
+          <a class="ai-app" data-ai="codex" href="https://chatgpt.com/codex" target="_blank" rel="noopener" title="Codex"><img src="../../assets/img/ai/codex.svg" alt="Codex" width="22" height="22"></a>
+          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%E6%A0%B9%E6%93%9A%E9%99%84%E4%BB%B6%E7%9A%84%E8%80%83%E8%A9%A6%E7%B0%A1%E7%AB%A0%EF%BC%8C%E7%82%BA%20%3C%E9%AB%98%E8%80%83%E4%B8%89%E7%B4%9A%E6%88%96%E6%99%AE%E8%80%83%3E%20%E7%9A%84%20%3C%E9%A1%9E%E7%A7%91%3E%20%E5%81%9A%E4%B8%80%E5%89%AF%E7%89%8C%E7%B5%84%E3%80%82%3C%E7%A7%91%E7%9B%AE%3E%20%E7%9A%84%E5%8D%A1%E7%89%87%2050%20%E5%BC%B5%EF%BC%8C%E6%AF%8F%E5%BC%B5%E4%B8%80%E5%80%8B%E9%87%8D%E9%BB%9E%EF%BC%9A%E6%AD%A3%E9%9D%A2%E6%98%AF%E5%95%8F%E9%A1%8C%EF%BC%8C%E8%83%8C%E9%9D%A2%E6%98%AF%E7%B0%A1%E7%9F%AD%E7%AD%94%E6%A1%88%EF%BC%8C%E4%B8%A6%E5%9C%A8%E6%8B%AC%E8%99%9F%E8%A3%A1%E8%A8%BB%E6%98%8E%E6%B3%95%E6%A2%9D%E3%80%82%E5%8F%AA%E7%94%A8%E7%8F%BE%E8%A1%8C%E6%9C%89%E6%95%88%E7%9A%84%E6%B3%95%E8%A6%8F%EF%BC%8C%E7%99%BC%E5%B8%83%E5%89%8D%E5%85%88%E7%B5%A6%E6%88%91%E7%9C%8B%E6%B8%85%E5%96%AE%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
+        </div>
+        <p class="cli-openhint">Claude Code 和 Cursor 開啟時已填好提示詞。Codex 開啟時是空的：提示詞已複製，貼上即可。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>用平板，長時間讀書也不累</h2>
+      <p>長條文和長題幹在大螢幕上比較好讀。在平板上，Loopky 使用雙欄版面：大卡片旁邊是評分按鈕，牌組旁邊是卡片清單。支援 Android 平板和 iPad。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-deck.webp" data-ios-src="../../assets/img/guides/tablet-deck-ios.webp" data-ios-height="960" width="1280" height="800" alt="平板上的一副牌組，詳細資訊在卡片清單旁邊" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>用過 Anki 也好，沒用過也行</h2>
+      <p>從 Anki 過來的話，可以匯入含圖片和克漏字的 .apkg 牌組；音訊和複習紀錄不會帶過來。沒用過也只需要知道一件事：每次回答後選擇簡單還是困難，App 會顯示卡片什麼時候回來。不用 AI 的話，貼上一份問答清單，Loopky 就會產生卡片。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="把卡片清單貼到 Loopky" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>考試快到了？把間隔縮短</h2>
+      <p>每個按鈕的間隔是固定的，由你自己設定，從 1 到 365 天。衝刺期把良好和簡單縮短，整副牌組就會更常回來。每天的複習數量沒有上限。</p>
+      <div class="card dtable-wrap">
+        <table class="dtable">
+          <thead><tr><th scope="col">按鈕</th><th scope="col">下次複習</th><th scope="col">可否調整</th></tr></thead>
+          <tbody>
+          <tr><td>重來</td><td>10 分鐘以內</td><td>否</td></tr>
+          <tr><td>困難</td><td>1 天</td><td>1 到 365 天</td></tr>
+          <tr><td>良好</td><td>3 天</td><td>1 到 365 天</td></tr>
+          <tr><td>簡單</td><td>7 天</td><td>1 到 365 天</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="替卡片評分，每個按鈕顯示下次複習的時間" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>常見問題</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>準備公職考試用哪個記憶卡 App 好？</summary>
+        <p>看你在哪裡讀書。Anki 可調整的最多，有 FSRS，在電腦上能離線使用。Loopky 免費、沒有廣告，能開啟 Anki 牌組，能接收 AI 寫的卡片，專為手機和平板設計。如果你主要用手機複習，試試 Loopky。</p>
+      </details>
+      <details class="card">
+        <summary>不會用 Anki 也能用 Loopky 嗎？</summary>
+        <p>能。看問題、翻卡片，然後從重來到簡單評分。每個按鈕都會顯示卡片什麼時候回來。已經在用 Anki 的話，可以匯入 .apkg 牌組。</p>
+      </details>
+      <details class="card">
+        <summary>AI 會寫錯法條嗎？</summary>
+        <p>會。法規會修正，AI 可能引用已刪除的條文或寫錯條號。讀之前，請到全國法規資料庫核對每張卡片。</p>
+      </details>
+      <details class="card">
+        <summary>能在平板上讀書嗎？</summary>
+        <p>能。Android 平板和 iPad 有為大螢幕設計的雙欄版面，長時間讀書更舒服。</p>
+      </details>
+      <details class="card">
+        <summary>我的牌組是私人的嗎？</summary>
+        <p>不是。Loopky 上的牌組是公開的。方便和讀書會夥伴分享，但不要把個人資料寫進卡片。</p>
+      </details>
+      <details class="card">
+        <summary>能離線使用嗎？</summary>
+        <p>部分可以。離線複習會先儲存，之後再上傳，但載入和同步牌組需要連線。</p>
+      </details>
+      <details class="card">
+        <summary>免費嗎？</summary>
+        <p>是的。沒有廣告，沒有訂閱，而且開源。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>每天幾分鐘就夠了。</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hant.png" width="175" height="52" alt="立即下載 Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-zh-Hant.svg" width="156" height="52" alt="App Store 下載"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>更多關於 Loopky</h2>
+    <nav class="guide-links" aria-label="更多關於 Loopky">
+      <a class="card" href="../../zh-hant/anki-alternative/">從 Anki 轉過來<span>帶上你的 .apkg 牌組，不再需要外掛。</span></a>
+      <a class="card" href="../../zh-hant/language-learning/">語言學習者<span>聽每個詞，跟著說，牢牢記住。</span></a>
+      <a class="card" href="../../zh-hant/medical-students/">醫學生<span>你的醫學院牌組，圖片和克漏字都在。</span></a>
+      <a class="card" href="../../zh-hant/law-students/">法律系與律師考試<span>法條、實務見解和國考，用 AI 做卡。</span></a>
+      <a class="card" href="../../zh-hant/teachers/">老師和讀書會<span>發布一次牌組，傳一個連結。</span></a>
+      <a class="card" href="../../zh-hant/ai-flashcards/">AI 製作的記憶卡<span>讓 Claude、ChatGPT 或 Gemini 替你寫牌組。</span></a>
+      <a class="card" href="../../zh-hant/spaced-repetition/">什麼是間隔重複？<span>原理是什麼，以及如何寫出記得住的卡片。</span></a>
+      <a class="card" href="../../zh-hant/compare/">Loopky、Anki 還是 Quizlet？<span>哪個記憶卡應用程式適合哪類學習者。</span></a>
+      <a class="card" href="../../zh-hant/faq/">問題與解答<span>價格、平台、隱私、Anki 和登入。</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">首頁</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">原始碼</a>
+      <a href="../../learn-english/">學英語</a>
+      <a href="../../privacy/">隱私</a>
+      <a href="../../terms/">條款</a>
+      <a href="../../support/">支援</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">基於 Pubky 打造。MIT 授權。</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
+   and the Google Play buttons beside the App Store ones are hidden there. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+
+/* The prompt's Copy button. Without a clipboard, it selects the prompt instead. */
+(function () {
+  var btn = document.getElementById('copy-prompt');
+  var code = document.querySelector('#ai-prompt code');
+  if (!btn || !code) return;
+  var label = btn.textContent;
+  var select = function () {
+    var r = document.createRange();
+    r.selectNodeContents(code);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+  };
+  var copy = function (fallback) {
+    var done = function () {
+      btn.textContent = btn.getAttribute('data-copied');
+      setTimeout(function () { btn.textContent = label; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code.textContent).then(done, fallback);
+    } else if (fallback) {
+      fallback();
+    }
+  };
+  btn.addEventListener('click', function () { copy(select); });
+  /* An agent link copies the prompt as it opens, for the ones that open empty. */
+  document.querySelectorAll('.ai-app').forEach(function (a) {
+    a.addEventListener('click', function () { copy(null); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+{
+  "concours-fonction-publique": {
+    "title": "Flashcards pour les concours de la fonction publique, avec l’IA · Loopky",
+    "desc": "Application de flashcards gratuite pour préparer les concours de la fonction publique. Transformez le programme, les textes de loi et les QCM ratés en cartes avec l’IA, et révisez-les en répétition espacée sur téléphone ou tablette.",
+    "crumb": "Concours de la fonction publique",
+    "card": "Concours de la fonction publique",
+    "blurb": "Programme, textes de loi et QCM ratés, en cartes.",
+    "eyebrow": "Pour les candidats aux concours",
+    "h1": "Flashcards pour les concours de la fonction publique, créées par l’IA à partir de votre programme",
+    "lead": "Transformez le programme, les textes de loi et les questions de QCM ratées en flashcards. Révisez sur le téléphone dans les temps morts et sur la tablette pour les longues séances.",
+    "heroAlt": "Une carte notée sur une tablette, les boutons à côté de la carte",
+    "features": [
+      {
+        "t": "Les textes, mot pour mot",
+        "d": "Un article, un délai ou une exception par carte. Chaque carte revient au jour prévu, sans relire vos fiches."
+      },
+      {
+        "t": "Des paquets créés par l’IA",
+        "d": "Claude, ChatGPT ou Gemini transforment l’arrêté d’ouverture, le programme, vos PDF et vos QCM ratés en cartes."
+      },
+      {
+        "t": "Sur téléphone et tablette",
+        "d": "Révisez dans le métro avec le téléphone. Chez vous, travaillez sur la tablette, la carte en grand et les boutons à côté."
+      },
+      {
+        "t": "Révisez avec ceux qui passent le même concours",
+        "d": "Envoyez le lien du paquet à vos camarades, ou clonez le paquet d’un autre candidat et adaptez-le."
+      }
+    ],
+    "promptH": "Le prompt pour votre concours",
+    "promptP": "Collez ceci dans un agent d’IA, remplacez ce qui est entre < > et joignez le programme en PDF. Il écrit les cartes, vous montre la liste et publie le paquet sur votre téléphone. Vous utilisez Claude dans le navigateur ou sur mobile ? Connectez Loopky dans Paramètres → Connecteurs et demandez simplement les cartes.",
+    "promptAsk": "Un paquet pour le concours de <CONCOURS> (catégorie <A, B OU C>), à partir du programme joint. 50 cartes de <MATIÈRE>, une idée par carte : la question au recto, la réponse courte au verso, avec l’article de loi entre parenthèses. N’utilise que les textes en vigueur et montre-moi la liste avant de publier.",
+    "sections": [
+      {
+        "h": "Une méthode de révision personnalisée avec l’IA",
+        "p": "Le programme dit exactement ce qui tombe. Plutôt que des paquets génériques, demandez à l’IA des cartes sur votre concours, vos épreuves et vos points faibles.",
+        "alt": "Les cartes d’un paquet dans Loopky, une idée par carte",
+        "points": [
+          "Joignez le programme et demandez la liste des matières et des thèmes, épreuve par épreuve.",
+          "Créez un paquet par matière : droit public, finances publiques, culture générale, institutions de l’Union européenne.",
+          "Demandez des cartes courtes au format de vos épreuves, comme les QCM des concours de catégorie C.",
+          "Chaque question ratée à l’entraînement devient une nouvelle carte.",
+          "Vérifiez chaque carte sur le texte en vigueur avant de la réviser. L’IA se trompe aussi."
+        ]
+      },
+      {
+        "h": "Sur tablette, de longues séances sans fatigue",
+        "p": "Les articles de loi et les énoncés longs se lisent mieux sur grand écran. Sur tablette, Loopky affiche deux volets : la carte en grand avec les boutons de notation à côté, et chaque paquet à côté de sa liste de cartes. Sur les tablettes Android et sur l’iPad.",
+        "alt": "Un paquet sur une tablette, ses informations à côté de la liste des cartes"
+      },
+      {
+        "h": "Vous utilisez Anki ? Jamais essayé ? Peu importe",
+        "p": "Si vous venez d’Anki, importez vos paquets .apkg avec images et textes à trous ; l’audio et l’historique de révision ne suivent pas. Si vous ne l’avez jamais utilisé, une seule chose à savoir : après chaque réponse, vous dites si c’était facile ou difficile, et l’appli montre quand la carte reviendra. Sans IA, collez une liste de questions et réponses et Loopky crée les cartes.",
+        "alt": "Une liste de cartes collée dans Loopky"
+      },
+      {
+        "h": "L’épreuve approche ? Resserrez les intervalles",
+        "p": "Les intervalles sont fixes pour chaque bouton et vous choisissez chacun, de 1 à 365 jours. Dans la dernière ligne droite, raccourcissez Bien et Facile et tout le paquet revient plus souvent. Aucune limite de révisions par jour.",
+        "alt": "Une carte notée, chaque bouton indiquant la prochaine révision",
+        "table": "intervals"
+      }
+    ],
+    "faq": [
+      [
+        "Quelle est la meilleure application de flashcards pour les concours ?",
+        "Cela dépend d’où vous révisez. Anki est le plus paramétrable, a l’algorithme FSRS et fonctionne hors ligne sur ordinateur. Loopky est gratuit et sans pub, ouvre les paquets Anki, reçoit des cartes écrites par l’IA et est conçu pour le téléphone et la tablette. Si vous révisez surtout sur téléphone, essayez Loopky."
+      ],
+      [
+        "Faut-il connaître Anki pour utiliser Loopky ?",
+        "Non. Vous lisez la question, retournez la carte et la notez de Encore à Facile. Chaque bouton indique quand la carte revient. Si vous utilisez déjà Anki, importez vos paquets .apkg."
+      ],
+      [
+        "L’IA peut-elle se tromper sur un texte de loi ?",
+        "Oui. Les textes changent, et l’IA peut citer un article abrogé ou se tromper de numéro. Vérifiez chaque carte sur Légifrance avant de la réviser."
+      ],
+      [
+        "Peut-on réviser sur tablette ?",
+        "Oui. Les tablettes Android et l’iPad ont des affichages à deux volets conçus pour les grands écrans, plus confortables pour les longues séances."
+      ],
+      [
+        "Mes paquets sont-ils privés ?",
+        "Non. Les paquets sur Loopky sont publics. C’est pratique pour les partager, mais ne mettez pas de données personnelles dans les cartes."
+      ],
+      [
+        "Ça marche hors ligne ?",
+        "En partie. Les révisions faites hors ligne sont gardées et envoyées plus tard, mais il faut une connexion pour charger et synchroniser les paquets."
+      ],
+      [
+        "C’est gratuit ?",
+        "Oui. Sans pub, sans abonnement et open source."
+      ]
+    ]
+  }
+}

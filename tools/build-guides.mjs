@@ -20,7 +20,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
-import { SLUGS, LOCALES, LEGAL, guidePath, hreflangs } from './guides.mjs';
+import { SLUGS, LOCALES, LEGAL, LOCAL_PAGES, guidePath, hreflangs, localeOf } from './guides.mjs';
 import { legalPage, legalLastmod } from './legal.mjs';
 import { stampFor } from './stamp-assets.mjs';
 import { AUTHOR, DECKS_FILE, HUB, learnPath, decksFor, builtLangs } from './learn-english.mjs';
@@ -138,6 +138,13 @@ const LAYOUT = {
     hero: HOME_PHONE, icons: [],
     sections: [],
   },
+  /* Civil service exams, one page per country (LOCAL_GUIDES). The prompt follows the
+     method it puts to work. */
+  'civil-service': {
+    hero: T('tablet-answer'), icons: ['📜', '🤖', '📱', '👥'],
+    sections: [P('phone-deck'), T('tablet-deck'), P('phone-paste'), P('phone-answer')],
+    prompt: true, promptAfter: 0,
+  },
 };
 
 const ICO_TINTS = ['ico-orange', 'ico-purple', 'ico-blue', 'ico-green', 'ico-pink', 'ico-amber'];
@@ -154,6 +161,21 @@ const dicts = Object.fromEntries(LOCALES.map((l) => {
 
 /* A language whose file is missing is left out rather than built half English. */
 export const BUILT = LOCALES.filter((l) => dicts[l.code]);
+
+/* The local guides' words, tools/guides/local/{code}.json, keyed by slug. They sit
+   apart from the eleven dictionaries, which have to match one another key for key. */
+const localDicts = Object.fromEntries(LOCALES.map((l) => {
+  const file = `tools/guides/local/${l.code}.json`;
+  return [l.code, existsSync(new URL(file, root)) ? JSON.parse(read(file)) : {}];
+}));
+const LOCAL = LOCAL_PAGES.filter((g) => localDicts[g.code][g.slug] && dicts[g.code]);
+const localFor = (locale, slug) => LOCAL.find((g) => g.code === locale.code && g.slug === slug);
+/* The pages of a local guide's group that are built, one per language. */
+const siblings = (g) => LOCAL.filter((x) => x.group === g.group);
+/* The guides a language has: the shared ones, then its own. */
+const slugsOf = (locale) => [...SLUGS, ...LOCAL.filter((g) => g.code === locale.code).map((g) => g.slug)];
+const words = (locale, slug) => localFor(locale, slug)
+  ? localDicts[locale.code][slug] : dicts[locale.code].pages[slug];
 
 const url = (locale, slug) => SITE + guidePath(locale, slug);
 
@@ -238,23 +260,34 @@ function page(locale, slug) {
   const d = dicts[locale.code];
   const en = dicts.en;
   const ui = d.ui;
-  const p = d.pages[slug];
+  const local = localFor(locale, slug);
+  const p = words(locale, slug);
   /* The home page's words for the prompt box, so both boxes read the same. */
   const tr = (key) => I18N[locale.code]?.[key] ?? I18N.en[key];
-  const L = LAYOUT[slug];
+  const L = LAYOUT[localFor(locale, slug)?.group.id ?? slug];
   const prefix = locale.dir ? '../../' : '../';
   /* One level up is this language's home page: /pt-br/ from /pt-br/{slug}/. */
   const home = '../';
   const self = url(locale, slug);
   const css = `${prefix}assets/css/style.css?v=${stampFor('assets/css/style.css')}`;
 
-  const alternates = [
-    ...BUILT.flatMap((l) => hreflangs(l).map((h) => `<link rel="alternate" hreflang="${h}" href="${url(l, slug)}">`)),
-    `<link rel="alternate" hreflang="x-default" href="${url(LOCALES[0], slug)}">`,
-  ].join('\n');
+  /* A local guide's alternates are the other pages of its group, and the picker sends
+     a language with none to that language's home page. */
+  const alternates = local
+    ? siblings(local).flatMap((g) => hreflangs(localeOf(g.code))
+      .map((h) => `<link rel="alternate" hreflang="${h}" href="${url(localeOf(g.code), g.slug)}">`)).join('\n')
+    : [
+      ...BUILT.flatMap((l) => hreflangs(l).map((h) => `<link rel="alternate" hreflang="${h}" href="${url(l, slug)}">`)),
+      `<link rel="alternate" hreflang="x-default" href="${url(LOCALES[0], slug)}">`,
+    ].join('\n');
 
+  const target = (l) => {
+    if (!local) return guidePath(l, slug);
+    const twin = siblings(local).find((g) => g.code === l.code);
+    return twin ? guidePath(l, twin.slug) : (l.dir ? l.dir + '/' : '');
+  };
   const options = BUILT.map((l) =>
-    `<option value="${prefix}${guidePath(l, slug)}" data-lang="${l.code}"${l === locale ? ' selected' : ''}>${esc(l.name)}</option>`)
+    `<option value="${prefix}${target(l)}" data-lang="${l.code}"${l === locale ? ' selected' : ''}>${esc(l.name)}</option>`)
     .join('\n          ');
 
   const graph = [
@@ -263,7 +296,7 @@ function page(locale, slug) {
       '@id': self + '#page',
       headline: p.h1, name: p.title, description: p.desc, url: self,
       inLanguage: locale.code,
-      datePublished: '2026-09-26', dateModified: DATE_TOKEN,
+      datePublished: local?.group.published ?? '2026-09-26', dateModified: DATE_TOKEN,
       image: SITE + 'assets/img/og.png',
       author: { '@type': 'Person', name: 'João Victor Sena', url: 'https://github.com/jvsena42' },
       publisher: { '@id': SITE + '#org' },
@@ -305,8 +338,9 @@ ${p.features.map((f, i) => `      <article class="card feat">
 </section>`);
   }
 
-  if (L.prompt) {
-    blocks.push(`<section class="${open()}">
+  /* The prompt box: the plain prompt, or one carrying this page's own request. */
+  const promptText = p.promptAsk ? aiPrompt(p.promptAsk) : AI_PROMPT;
+  const promptBlock = () => `<section class="${open()}">
   <div class="wrap split">
     <div class="split-copy">
       <h2>${esc(p.promptH)}</h2>
@@ -318,17 +352,17 @@ ${p.features.map((f, i) => `      <article class="card feat">
           <span>${esc(tr('cli.promptlabel'))}</span>
           <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="${esc(tr('cli.copied'))}">${esc(tr('cli.copy'))}</button>
         </div>
-        <pre id="ai-prompt"><code>${esc(AI_PROMPT)}</code></pre>
+        <pre id="ai-prompt"><code>${esc(promptText)}</code></pre>
         <div class="cli-open">
           <span>${esc(tr('cli.open'))}</span>
-${AI_APPS.map(([id, name]) => `          <a class="ai-app" data-ai="${id}" href="${esc(aiAppUrl(id, AI_PROMPT))}" target="_blank" rel="noopener" title="${esc(name)}"><img src="${prefix}assets/img/ai/${id}.svg" alt="${esc(name)}" width="22" height="22"></a>`).join('\n')}
+${AI_APPS.map(([id, name]) => `          <a class="ai-app" data-ai="${id}" href="${esc(aiAppUrl(id, promptText))}" target="_blank" rel="noopener" title="${esc(name)}"><img src="${prefix}assets/img/ai/${id}.svg" alt="${esc(name)}" width="22" height="22"></a>`).join('\n')}
         </div>
         <p class="cli-openhint">${esc(tr('cli.openhint'))}</p>
       </div>
     </div>
   </div>
-</section>`);
-  }
+</section>`;
+  if (L.prompt && L.promptAfter === undefined) blocks.push(promptBlock());
 
   (p.sections ?? []).forEach((s, i) => {
     const art = L.sections[i] ?? {};
@@ -349,6 +383,7 @@ ${AI_APPS.map(([id, name]) => `          <a class="ai-app" data-ai="${id}" href=
 </section>`);
 
     if (p.table && L.tableAfter === i) blocks.push(tableBlock());
+    if (L.prompt && L.promptAfter === i) blocks.push(promptBlock());
   });
   function tableBlock() {
     return `<section class="${open()}">
@@ -380,8 +415,8 @@ ${p.faq.map(([q, a], i) => `      <details class="card"${i === 0 ? ' open' : ''}
   const heroArt = L.hero.terminal ? terminal(L.hero.terminal, true) : img(L.hero, p.heroAlt, prefix, true);
   const wide = L.hero.kind === 'tablet' || L.hero.terminal;
 
-  const others = SLUGS.filter((s) => s !== slug).map((s) =>
-    `      <a class="card" href="${prefix}${guidePath(locale, s)}">${esc(d.pages[s].card)}<span>${esc(d.pages[s].blurb)}</span></a>`)
+  const others = slugsOf(locale).filter((s) => s !== slug).map((s) =>
+    `      <a class="card" href="${prefix}${guidePath(locale, s)}">${esc(words(locale, s).card)}<span>${esc(words(locale, s).blurb)}</span></a>`)
     .join('\n');
 
   return `<!doctype html>
@@ -931,6 +966,13 @@ ${alts}
     return BUILT.map((l) => entry(url(l, slug), alts, 'monthly', l.code === 'en' ? '0.8' : '0.7',
       lastmodOf(guidePath(l, slug) + 'index.html')));
   });
+  /* Each names the pages of its own group. */
+  const local = LOCAL.map((g) => {
+    const l = localeOf(g.code);
+    const alts = siblings(g).flatMap((x) => hreflangs(localeOf(x.code))
+      .map((h) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${url(localeOf(x.code), x.slug)}"/>`)).join('\n');
+    return entry(url(l, g.slug), alts, 'monthly', '0.7', lastmodOf(guidePath(l, g.slug) + 'index.html'));
+  });
   /* English only, so each is its own single alternate. */
   const legal = LEGAL.map((slug) => {
     const loc = SITE + slug + '/';
@@ -944,7 +986,7 @@ ${alts}
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[...homes, ...guides, ...learn, ...legal].join('\n')}
+${[...homes, ...guides, ...local, ...learn, ...legal].join('\n')}
 </urlset>
 `;
 }
@@ -954,6 +996,7 @@ ${[...homes, ...guides, ...learn, ...legal].join('\n')}
 export function build() {
   const pages = new Map();
   for (const l of BUILT) for (const s of SLUGS) pages.set(guidePath(l, s) + 'index.html', page(l, s));
+  for (const g of LOCAL) pages.set(guidePath(localeOf(g.code), g.slug) + 'index.html', page(localeOf(g.code), g.slug));
   for (const l of LOCALES.filter((x) => x.dir)) pages.set(l.dir + '/index.html', homePage(l));
   pages.set(HUB + 'index.html', learnHub());
   for (const l of LEARN) pages.set(learnPath(l) + 'index.html', learnPage(l));
@@ -994,5 +1037,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   }
   const missing = LOCALES.filter((l) => !dicts[l.code]).map((l) => l.code);
   console.log(`${check ? 'Checked' : 'Built'} ${BUILT.length} languages × ${SLUGS.length} guides` +
-    (missing.length ? ` (no dictionary yet: ${missing.join(', ')})` : '') + '.');
+    (missing.length ? ` (no dictionary yet: ${missing.join(', ')})` : '') +
+    (LOCAL.length ? `, plus ${LOCAL.length} local` : '') + '.');
 }

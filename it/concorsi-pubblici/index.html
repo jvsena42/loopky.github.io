@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flashcard per concorsi pubblici, con IA e ripetizione dilazionata · Loopky</title>
+<meta name="description" content="App di flashcard gratuita per preparare i concorsi pubblici. Trasforma il bando, le norme e i quiz sbagliati in carte con l’IA, e ripassale con la ripetizione dilazionata su telefono o tablet.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/it/concorsi-pubblici/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/concurso-publico/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/oposiciones/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/concours-fonction-publique/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/concorsi-pubblici/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/koumuin-shiken/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/gongmuwon-siheom/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/thi-cong-chuc/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/gongwuyuan-kaoshi/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/gongzhi-kaoshi/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://loopky.app/it/concorsi-pubblici/">
+<meta property="og:title" content="Flashcard per concorsi pubblici, con IA e ripetizione dilazionata · Loopky">
+<meta property="og:description" content="App di flashcard gratuita per preparare i concorsi pubblici. Trasforma il bando, le norme e i quiz sbagliati in carte con l’IA, e ripassale con la ripetizione dilazionata su telefono o tablet.">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Flashcard per concorsi pubblici, con IA e ripetizione dilazionata · Loopky">
+<meta name="twitter:description" content="App di flashcard gratuita per preparare i concorsi pubblici. Trasforma il bando, le norme e i quiz sbagliati in carte con l’IA, e ripassale con la ripetizione dilazionata su telefono o tablet.">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/it/concorsi-pubblici/#page",
+      "headline": "Flashcard per concorsi pubblici, create con l’IA a partire dal bando",
+      "name": "Flashcard per concorsi pubblici, con IA e ripetizione dilazionata · Loopky",
+      "description": "App di flashcard gratuita per preparare i concorsi pubblici. Trasforma il bando, le norme e i quiz sbagliati in carte con l’IA, e ripassale con la ripetizione dilazionata su telefono o tablet.",
+      "url": "https://loopky.app/it/concorsi-pubblici/",
+      "inLanguage": "it",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Concorsi pubblici",
+          "item": "https://loopky.app/it/concorsi-pubblici/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/it/concorsi-pubblici/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual è la migliore app di flashcard per i concorsi pubblici?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dipende da dove studi. Anki è la più configurabile, ha l’algoritmo FSRS e funziona offline sul computer. Loopky è gratis e senza pubblicità, apre i mazzi di Anki, riceve carte scritte dall’IA ed è fatta per telefono e tablet. Se ripassi soprattutto sul telefono, prova Loopky."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo conoscere Anki per usare Loopky?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Leggi la domanda, giri la carta e la valuti da Ancora a Facile. Ogni pulsante mostra quando la carta torna. Se usi già Anki, puoi importare i mazzi .apkg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "L’IA può sbagliare il testo di una legge?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Le norme cambiano, e l’IA può citare un articolo abrogato o sbagliare un numero. Controlla ogni carta su Normattiva prima di studiarla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Si può studiare sul tablet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. I tablet Android e l’iPad hanno layout a due pannelli pensati per gli schermi grandi, più comodi per le sessioni lunghe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "I miei mazzi sono privati?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. I mazzi su Loopky sono pubblici. È comodo per condividerli, ma non mettere dati personali sulle carte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funziona offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In parte. I ripassi offline vengono salvati e inviati dopo, ma per caricare e sincronizzare i mazzi serve una connessione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "È gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Senza pubblicità, senza abbonamento e open source."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">Lingua</span>
+        <select id="lang-select">
+          <option value="../../" data-lang="en">English</option>
+          <option value="../../pt-br/concurso-publico/" data-lang="pt-BR">Português</option>
+          <option value="../../es/oposiciones/" data-lang="es">Español</option>
+          <option value="../../fr/concours-fonction-publique/" data-lang="fr">Français</option>
+          <option value="../../de/" data-lang="de">Deutsch</option>
+          <option value="../../it/concorsi-pubblici/" data-lang="it" selected>Italiano</option>
+          <option value="../../ja/koumuin-shiken/" data-lang="ja">日本語</option>
+          <option value="../../ko/gongmuwon-siheom/" data-lang="ko">한국어</option>
+          <option value="../../vi/thi-cong-chuc/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/gongwuyuan-kaoshi/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/gongzhi-kaoshi/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>Scarica l’app</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in ghero-wide">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">Concorsi pubblici</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Per chi prepara un concorso</p>
+      <h1>Flashcard per concorsi pubblici, create con l’IA a partire dal bando</h1>
+      <p class="lead">Trasforma il bando, il testo delle norme e i quiz che sbagli in flashcard. Ripassa sul telefono nei momenti liberi e sul tablet quando la sessione è lunga.</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-it.png" width="175" height="52" alt="Disponibile su Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-it.svg" width="156" height="52" alt="Scarica su App Store"></a>
+      </div>
+      <p class="fineprint">Gratis. Senza pubblicità. Open source.</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-answer.webp" data-ios-src="../../assets/img/guides/tablet-answer-ios.webp" data-ios-height="960" width="1280" height="800" alt="Valutando una carta su un tablet, con i pulsanti accanto alla carta" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat n4">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">📜</span>
+        <h2 class="h3">Le norme, alla lettera</h2>
+        <p>Un articolo, un termine o un’eccezione per carta. Ogni carta torna nel giorno previsto, senza rileggere gli appunti.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">🤖</span>
+        <h2 class="h3">Mazzi creati con l’IA</h2>
+        <p>Claude, ChatGPT o Gemini trasformano il bando, i PDF delle materie e i quiz sbagliati in carte.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">📱</span>
+        <h2 class="h3">Su telefono e tablet</h2>
+        <p>Ripassa in treno o in coda con il telefono. A casa, studia sul tablet con la carta grande e i pulsanti accanto.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-green" aria-hidden="true">👥</span>
+        <h2 class="h3">Studia con chi prepara lo stesso concorso</h2>
+        <p>Manda il link del mazzo ai colleghi, o clona il mazzo di un altro candidato e adattalo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Un metodo di studio personalizzato con l’IA</h2>
+      <p>Il bando dice esattamente cosa chiedono. Invece di mazzi generici, chiedi all’IA carte sul tuo profilo, sulle tue prove e sui tuoi punti deboli.</p>
+      <ul class="ticks">
+        <li>Allega il bando e chiedi l’elenco delle materie e degli argomenti, prova per prova.</li>
+        <li>Crea un mazzo per materia: diritto costituzionale, diritto amministrativo, legge 241/1990, informatica, inglese e logica.</li>
+        <li>Chiedi carte brevi nello stile delle prove, come i quiz a risposta multipla delle preselettive.</li>
+        <li>Ogni quiz che sbagli in simulazione diventa una nuova carta.</li>
+        <li>Controlla ogni carta sul testo vigente della norma prima di studiarla. Anche l’IA sbaglia.</li>
+      </ul>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Le carte di un mazzo in Loopky, un’idea per carta" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Il prompt per il tuo bando</h2>
+      <p>Incollalo in un agente di IA, sostituisci ciò che è tra &lt; &gt; e allega il bando in PDF. Scrive le carte, ti mostra l’elenco e pubblica il mazzo sul tuo telefono. Usi Claude nel browser o sul telefono? Collega Loopky in Impostazioni → Connettori e chiedi le carte.</p>
+    </div>
+    <div class="split-art">
+      <div class="cli-box">
+        <div class="cli-bar">
+          <span>Prompt per la tua IA</span>
+          <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="Copiato">Copia</button>
+        </div>
+        <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
+
+What I want:
+Un mazzo per il concorso &lt;PROFILO&gt; presso &lt;ENTE&gt;, a partire dal bando allegato. 50 carte di &lt;MATERIA&gt;, un’idea per carta: la domanda davanti e la risposta breve dietro, con l’articolo di legge tra parentesi. Usa solo le norme vigenti e mostrami l’elenco prima di pubblicare.
+
+Use the loopky skill from the Loopky plugin for Claude Code. It installs with:
+   /plugin marketplace add jvsena42/loopky
+   /plugin install loopky@loopky
+Not installed? Read the skill and follow it:
+   https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md
+   Its CLI installer is published with each release:
+   https://github.com/jvsena42/loopky/releases/latest/download/install.sh</code></pre>
+        <div class="cli-open">
+          <span>Apri in</span>
+          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0AUn%20mazzo%20per%20il%20concorso%20%3CPROFILO%3E%20presso%20%3CENTE%3E%2C%20a%20partire%20dal%20bando%20allegato.%2050%20carte%20di%20%3CMATERIA%3E%2C%20un%E2%80%99idea%20per%20carta%3A%20la%20domanda%20davanti%20e%20la%20risposta%20breve%20dietro%2C%20con%20l%E2%80%99articolo%20di%20legge%20tra%20parentesi.%20Usa%20solo%20le%20norme%20vigenti%20e%20mostrami%20l%E2%80%99elenco%20prima%20di%20pubblicare.%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
+          <a class="ai-app" data-ai="codex" href="https://chatgpt.com/codex" target="_blank" rel="noopener" title="Codex"><img src="../../assets/img/ai/codex.svg" alt="Codex" width="22" height="22"></a>
+          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0AUn%20mazzo%20per%20il%20concorso%20%3CPROFILO%3E%20presso%20%3CENTE%3E%2C%20a%20partire%20dal%20bando%20allegato.%2050%20carte%20di%20%3CMATERIA%3E%2C%20un%E2%80%99idea%20per%20carta%3A%20la%20domanda%20davanti%20e%20la%20risposta%20breve%20dietro%2C%20con%20l%E2%80%99articolo%20di%20legge%20tra%20parentesi.%20Usa%20solo%20le%20norme%20vigenti%20e%20mostrami%20l%E2%80%99elenco%20prima%20di%20pubblicare.%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
+        </div>
+        <p class="cli-openhint">Claude Code e Cursor si aprono con il prompt già inserito. Codex si apre vuoto: il prompt viene copiato, basta incollarlo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>Sul tablet, sessioni lunghe senza stancarti</h2>
+      <p>Articoli di legge e domande lunghe si leggono meglio su uno schermo grande. Sul tablet, Loopky usa layout a due pannelli: la carta grande con i pulsanti di valutazione accanto, e ogni mazzo accanto all’elenco delle carte. Su tablet Android e su iPad.</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/tablet-deck.webp" data-ios-src="../../assets/img/guides/tablet-deck-ios.webp" data-ios-height="960" width="1280" height="800" alt="Un mazzo su un tablet, con i dettagli accanto all’elenco delle carte" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Usi già Anki? Mai usato? Non importa</h2>
+      <p>Se arrivi da Anki, importa i mazzi .apkg con immagini e cloze; audio e cronologia dei ripassi non arrivano. Se non l’hai mai usato, basta sapere una cosa: dopo ogni risposta dici se era facile o difficile, e l’app mostra quando la carta torna. Senza IA, incolla un elenco di domande e risposte e Loopky crea le carte.</p>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-paste.webp" data-ios-src="../../assets/img/guides/phone-paste-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Una lista di carte incollata in Loopky" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>La prova si avvicina? Stringi gli intervalli</h2>
+      <p>Gli intervalli sono fissi per pulsante e li scegli tu, da 1 a 365 giorni. Nelle ultime settimane, accorcia Bene e Facile e tutto il mazzo torna più spesso. Non c’è un limite di ripassi al giorno.</p>
+      <div class="card dtable-wrap">
+        <table class="dtable">
+          <thead><tr><th scope="col">Pulsante</th><th scope="col">Prossimo ripasso</th><th scope="col">Si può impostare</th></tr></thead>
+          <tbody>
+          <tr><td>Ancora</td><td>Meno di 10 minuti</td><td>No</td></tr>
+          <tr><td>Difficile</td><td>1 giorno</td><td>Da 1 a 365 giorni</td></tr>
+          <tr><td>Bene</td><td>3 giorni</td><td>Da 1 a 365 giorni</td></tr>
+          <tr><td>Facile</td><td>7 giorni</td><td>Da 1 a 365 giorni</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Valutando una carta, ogni pulsante mostra il prossimo ripasso" loading="lazy" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>Domande</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>Qual è la migliore app di flashcard per i concorsi pubblici?</summary>
+        <p>Dipende da dove studi. Anki è la più configurabile, ha l’algoritmo FSRS e funziona offline sul computer. Loopky è gratis e senza pubblicità, apre i mazzi di Anki, riceve carte scritte dall’IA ed è fatta per telefono e tablet. Se ripassi soprattutto sul telefono, prova Loopky.</p>
+      </details>
+      <details class="card">
+        <summary>Devo conoscere Anki per usare Loopky?</summary>
+        <p>No. Leggi la domanda, giri la carta e la valuti da Ancora a Facile. Ogni pulsante mostra quando la carta torna. Se usi già Anki, puoi importare i mazzi .apkg.</p>
+      </details>
+      <details class="card">
+        <summary>L’IA può sbagliare il testo di una legge?</summary>
+        <p>Sì. Le norme cambiano, e l’IA può citare un articolo abrogato o sbagliare un numero. Controlla ogni carta su Normattiva prima di studiarla.</p>
+      </details>
+      <details class="card">
+        <summary>Si può studiare sul tablet?</summary>
+        <p>Sì. I tablet Android e l’iPad hanno layout a due pannelli pensati per gli schermi grandi, più comodi per le sessioni lunghe.</p>
+      </details>
+      <details class="card">
+        <summary>I miei mazzi sono privati?</summary>
+        <p>No. I mazzi su Loopky sono pubblici. È comodo per condividerli, ma non mettere dati personali sulle carte.</p>
+      </details>
+      <details class="card">
+        <summary>Funziona offline?</summary>
+        <p>In parte. I ripassi offline vengono salvati e inviati dopo, ma per caricare e sincronizzare i mazzi serve una connessione.</p>
+      </details>
+      <details class="card">
+        <summary>È gratis?</summary>
+        <p>Sì. Senza pubblicità, senza abbonamento e open source.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>Bastano pochi minuti al giorno.</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-it.png" width="175" height="52" alt="Disponibile su Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-it.svg" width="156" height="52" alt="Scarica su App Store"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Altro su Loopky</h2>
+    <nav class="guide-links" aria-label="Altro su Loopky">
+      <a class="card" href="../../it/anki-alternative/">Se arrivi da Anki<span>Porta i tuoi mazzi .apkg e dimentica gli add-on.</span></a>
+      <a class="card" href="../../it/language-learning/">Chi studia le lingue<span>Ascolta ogni parola, ripetila, tienila per sempre.</span></a>
+      <a class="card" href="../../it/medical-students/">Studenti di medicina<span>I tuoi mazzi di medicina, con immagini e cloze.</span></a>
+      <a class="card" href="../../it/law-students/">Giurisprudenza ed esame di avvocato<span>Articoli, massime ed esame di avvocato, con l’IA.</span></a>
+      <a class="card" href="../../it/teachers/">Insegnanti e gruppi di studio<span>Pubblica un mazzo una volta e invia un solo link.</span></a>
+      <a class="card" href="../../it/ai-flashcards/">Flashcard create con l’IA<span>Claude, ChatGPT o Gemini scrivono il mazzo per te.</span></a>
+      <a class="card" href="../../it/spaced-repetition/">Cos’è la ripetizione dilazionata?<span>Come funziona, e come scrivere carte che restano.</span></a>
+      <a class="card" href="../../it/compare/">Loopky, Anki o Quizlet?<span>Quale app di flashcard per quale studente.</span></a>
+      <a class="card" href="../../it/faq/">Domande e risposte<span>Prezzo, piattaforme, privacy, Anki e accesso.</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">Home</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">Codice sorgente</a>
+      <a href="../../learn-english/">Impara l’inglese</a>
+      <a href="../../privacy/">Privacy</a>
+      <a href="../../terms/">Termini</a>
+      <a href="../../support/">Assistenza</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">Costruita su Pubky. Licenza MIT.</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
+   and the Google Play buttons beside the App Store ones are hidden there. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+
+/* The prompt's Copy button. Without a clipboard, it selects the prompt instead. */
+(function () {
+  var btn = document.getElementById('copy-prompt');
+  var code = document.querySelector('#ai-prompt code');
+  if (!btn || !code) return;
+  var label = btn.textContent;
+  var select = function () {
+    var r = document.createRange();
+    r.selectNodeContents(code);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+  };
+  var copy = function (fallback) {
+    var done = function () {
+      btn.textContent = btn.getAttribute('data-copied');
+      setTimeout(function () { btn.textContent = label; }, 1800);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code.textContent).then(done, fallback);
+    } else if (fallback) {
+      fallback();
+    }
+  };
+  btn.addEventListener('click', function () { copy(select); });
+  /* An agent link copies the prompt as it opens, for the ones that open empty. */
+  document.querySelectorAll('.ai-app').forEach(function (a) {
+    a.addEventListener('click', function () { copy(null); });
+  });
+})();
+</script>
+</body>
+</html>
