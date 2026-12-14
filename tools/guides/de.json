@@ -276,6 +276,35 @@
         ]
       ]
     },
+    "law-students": {
+      "title": "Karteikarten für Jura und das Staatsexamen · Loopky",
+      "desc": "Kostenlose Karteikarten mit Spaced Repetition für das Jurastudium und das Staatsexamen. Die KI macht aus Definitionen, Schemata und Paragraphen Karten fürs Handy oder Tablet.",
+      "crumb": "Jurastudium",
+      "card": "Jura und Staatsexamen",
+      "blurb": "Definitionen, Schemata und Examen, mit KI.",
+      "eyebrow": "Für Jurastudium und Staatsexamen",
+      "h1": "Jura-Karteikarten fürs Staatsexamen, von der KI geschrieben",
+      "lead": "Mach mit KI aus Definitionen, Prüfungsschemata und deinen Skripten Karteikarten, wiederhole sie auf Handy oder Tablet und geh mit jeder Definition im Kopf ins Examen.",
+      "heroAlt": "",
+      "features": [
+        { "t": "Definitionen und Schemata", "d": "Eine Regel pro Karte: die Definition, das Tatbestandsmerkmal, der Streitstand, die BGH-Entscheidung." },
+        { "t": "Eine Lernmethode mit KI", "d": "Die KI liest dein Skript, das Gesetz oder deine Mitschrift und schreibt die Karten. Du prüfst sie, bevor sie veröffentlicht werden." },
+        { "t": "Antwort tippen", "d": "Im Modus Tippen schreibst du die Definition aus, statt sie nur wiederzuerkennen, wie später in der Klausur." },
+        { "t": "Tablet-Modus", "d": "Auf dem Tablet zeigen zweispaltige Ansichten die Karte neben den Bewertungsbuttons und einen Stapel neben seiner Kartenliste." }
+      ],
+      "sections": [
+        { "h": "Eine Lernmethode mit KI fürs Examen", "p": "Lass die KI schreiben und Spaced Repetition das Behalten übernehmen. Fünf Schritte, vom Stoffplan bis zum Examen:", "points": ["Gib der KI die Quelle: dein Skript, ein Gesetz als PDF, Urteile oder den Stoffplan deines Repetitoriums.", "Bitte um eine Regel pro Karte: Definition, Tatbestandsmerkmal, Ausnahme, Entscheidung und Kernaussage.", "Lies jede Karte in der Liste, die sie dir zeigt, und prüfe sie am Gesetzestext, bevor sie veröffentlicht wird.", "Lern ein paar Minuten am Tag. Tippe die Definitionen, die du in der Klausur auswendig brauchst.", "Mach aus den Fragen, die du in Probeklausuren falsch hattest, neue Karten."], "link": "So funktionieren Karteikarten von der KI", "alt": "Einen Stapel in Loopky anlegen, mit der KI als erster Option" },
+        { "h": "Vom Examenstermin aus rückwärts planen", "p": "Jeder Button zeigt, wann die Karte wiederkommt. Ein paar Wochen vor den Klausuren verkürzt du Gut und Einfach, und der ganze Stapel zieht an.", "table": "intervals", "alt": "Eine Karte wird bewertet, jeder Button zeigt die nächste Wiederholung" },
+        { "h": "Tablet-Modus für lange Lerntage", "p": "Loopky ist keine gestreckte Handy-App. Auf einem Android-Tablet oder iPad wechselt es zu zweispaltigen Ansichten mit Navigationsleiste, und die Bewertungsbuttons stehen direkt neben der Karte.", "points": ["Die Warteschlange von heute neben deinen Stapeln", "Die Details eines Stapels neben allen seinen Karten", "Eine Bibliothek in vier Spalten"], "alt": "Eine Karte auf dem Tablet bewerten, die Buttons neben der Karte" }
+      ],
+      "faq": [
+        ["Kann die KI Karteikarten aus meinen Skripten und Gesetzen machen?", "Ja. Gib Claude, ChatGPT oder Gemini ein PDF, deine Notizen oder ein Gesetz, und es schreibt und veröffentlicht den Stapel. Prüf jede Karte am Gesetzestext: Die KI macht Fehler, und Gesetze ändern sich."],
+        ["Für welche Prüfungen?", "Für alle, die Wissen abfragen: Klausuren im Jurastudium, die Schwerpunktprüfung, das Erste und das Zweite Staatsexamen und die Jura-Prüfungen in Österreich und der Schweiz."],
+        ["Kann ich meine Jura-Stapel aus Anki nutzen?", "Ja. Exportiere sie als .apkg mit Medien. Text, Bilder und Lückentext kommen mit; Audio und Lernverlauf nicht."],
+        ["Sind meine Stapel privat?", "Nein. Stapel auf Loopky sind öffentlich. Schreib nie Mandantendaten oder Vertrauliches auf eine Karte."],
+        ["Ist es kostenlos?", "Ja. Keine Werbung und kein Abo."]
+      ]
+    },
     "teachers": {
       "title": "Karteikarten für Lehrkräfte, Nachhilfe und Lerngruppen · Loopky",
       "desc": "Bau einen Karteikarten-Stapel einmal und teile ihn mit einem Link mit deiner Klasse. Schüler folgen ihm oder klonen ihn. Kostenlos, ohne Werbung, ohne Tracking.",

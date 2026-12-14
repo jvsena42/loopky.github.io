@@ -125,6 +125,35 @@
         ["É grátis?", "Sim. Sem anúncios e sem assinatura."]
       ]
     },
+    "law-students": {
+      "title": "Flashcards para OAB e estudantes de Direito · Loopky",
+      "desc": "Flashcards grátis com repetição espaçada para o Exame de Ordem e a faculdade de Direito. A IA transforma lei seca, súmulas e resumos em cartas para o celular ou tablet.",
+      "crumb": "Estudantes de Direito",
+      "card": "Direito e OAB",
+      "blurb": "Lei seca, súmulas e Exame de Ordem, com IA.",
+      "eyebrow": "Para a OAB e a faculdade de Direito",
+      "h1": "Flashcards para passar na OAB, feitos por IA",
+      "lead": "Transforme lei seca, súmulas e seus resumos em cartas com IA, revise no celular ou no tablet e chegue à prova da OAB sabendo cada artigo.",
+      "heroAlt": "",
+      "features": [
+        { "t": "Lei seca, súmulas e jurisprudência", "d": "Uma regra por carta: o artigo, o prazo, a exceção, a súmula e o entendimento do STF e do STJ." },
+        { "t": "Um método de estudo com IA", "d": "A IA lê o edital, o Vade Mecum ou o seu resumo e escreve as cartas. Você confere antes de publicar." },
+        { "t": "Digite a resposta", "d": "O modo Digitar faz você escrever a resposta, não só reconhecê-la, como na peça da 2ª fase." },
+        { "t": "Modo tablet", "d": "No tablet, telas em dois painéis põem a carta ao lado dos botões de nota e o baralho ao lado da lista de cartas." }
+      ],
+      "sections": [
+        { "h": "Um método de estudo com IA para a OAB", "p": "Deixe a IA escrever e a repetição espaçada fazer você lembrar. Cinco passos, do edital ao dia da prova:", "points": ["Dê a fonte à IA: o edital do Exame de Ordem, um código em PDF, súmulas ou o seu resumo.", "Peça uma regra por carta: o artigo, o prazo, a exceção, a súmula e o que ela diz.", "Leia cada carta na lista que ela mostra e confira com a lei seca antes de publicar.", "Estude alguns minutos por dia. Digite a resposta dos prazos e artigos que caem na prova.", "Transforme as questões que você erra nas provas anteriores da FGV em cartas novas."], "link": "Como funcionam os flashcards feitos por IA", "alt": "Criando um baralho no Loopky, com a opção de pedir à IA em primeiro lugar" },
+        { "h": "Conte de trás para frente a partir da prova", "p": "Cada botão mostra quando a carta volta. Semanas antes da 1ª fase, encurte Bom e Fácil e o baralho inteiro fica mais apertado.", "table": "intervals", "alt": "Dando nota a uma carta, cada botão mostrando a próxima revisão" },
+        { "h": "Modo tablet para longas horas de estudo", "p": "O Loopky não é um app de celular esticado. No tablet Android ou no iPad, ele usa telas em dois painéis com barra de navegação, e os botões de nota ficam bem ao lado da carta.", "points": ["A fila de hoje ao lado dos seus baralhos", "Os detalhes de um baralho ao lado da lista completa de cartas", "Uma biblioteca com quatro colunas"], "alt": "Dando nota a uma carta num tablet, com os botões ao lado da carta" }
+      ],
+      "faq": [
+        ["A IA pode criar flashcards da lei seca e dos meus resumos?", "Sim. Dê ao Claude, ChatGPT ou Gemini um PDF, suas anotações ou um código e ele escreve e publica o baralho. Confira cada carta com a lei: a IA erra e a legislação muda."],
+        ["Serve para quais provas?", "Para qualquer prova que cobre memória: a 1ª e a 2ª fase do Exame de Ordem da OAB, as provas da faculdade de Direito e os concursos públicos da área jurídica."],
+        ["Posso usar meus baralhos do Anki de Direito?", "Sim. Exporte como .apkg com mídia. Texto, imagens e cloze vêm junto; áudio e histórico de revisões, não."],
+        ["Meus baralhos são privados?", "Não. Os baralhos no Loopky são públicos. Nunca coloque dados de clientes ou de processos sigilosos numa carta."],
+        ["É grátis?", "Sim. Sem anúncios e sem assinatura."]
+      ]
+    },
     "teachers": {
       "title": "Flashcards para professores e grupos de estudo · Loopky",
       "desc": "Crie um baralho de flashcards uma vez e compartilhe com a turma por um link. Os alunos seguem ou clonam e estudam com repetição espaçada. Grátis, sem anúncios nem rastreio.",

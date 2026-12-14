@@ -1,399 +1,443 @@
 {
   "index.html": {
-    "hash": "aa3e8effdcc652e2",
-    "date": "2026-12-12"
+    "hash": "c773d59d4e02cdb1",
+    "date": "2026-12-14"
   },
   "anki-alternative/index.html": {
-    "hash": "da1bf1d4dfec6b9d",
-    "date": "2026-12-12"
+    "hash": "e0d0e1f0f7fbf8f4",
+    "date": "2026-12-14"
   },
   "language-learning/index.html": {
-    "hash": "018a8e6284b8624b",
-    "date": "2026-12-12"
+    "hash": "229d41e8dcac6920",
+    "date": "2026-12-14"
   },
   "medical-students/index.html": {
-    "hash": "5696228762104bec",
-    "date": "2026-12-12"
+    "hash": "9ca335c3e93f5fe5",
+    "date": "2026-12-14"
+  },
+  "law-students/index.html": {
+    "hash": "247f9793a9de69f0",
+    "date": "2026-12-14"
   },
   "teachers/index.html": {
-    "hash": "067fbb629bae2b24",
-    "date": "2026-12-12"
+    "hash": "5d76d4f8e49ef4cb",
+    "date": "2026-12-14"
   },
   "ai-flashcards/index.html": {
-    "hash": "3ef341281b3db0f4",
-    "date": "2026-12-12"
+    "hash": "a35745907459a34c",
+    "date": "2026-12-14"
   },
   "spaced-repetition/index.html": {
-    "hash": "79b23a2dfe904207",
-    "date": "2026-12-12"
+    "hash": "1cbed6821de490e3",
+    "date": "2026-12-14"
   },
   "compare/index.html": {
-    "hash": "b87ef0833a482cfe",
-    "date": "2026-12-12"
+    "hash": "79af16880c350c21",
+    "date": "2026-12-14"
   },
   "faq/index.html": {
-    "hash": "d72d269b07e1e165",
-    "date": "2026-12-12"
+    "hash": "ef3c543e43bbf675",
+    "date": "2026-12-14"
   },
   "pt-br/anki-alternative/index.html": {
-    "hash": "a14e7e1b3f857038",
-    "date": "2026-12-12"
+    "hash": "8481e46f7fb90b00",
+    "date": "2026-12-14"
   },
   "pt-br/language-learning/index.html": {
-    "hash": "d5dfa3aa1feb6860",
-    "date": "2026-12-12"
+    "hash": "0e5a7c1dcb95ff74",
+    "date": "2026-12-14"
   },
   "pt-br/medical-students/index.html": {
-    "hash": "cba173334a3d674c",
-    "date": "2026-12-12"
+    "hash": "42478f26471c548e",
+    "date": "2026-12-14"
+  },
+  "pt-br/law-students/index.html": {
+    "hash": "c17c63ccb9d4ef08",
+    "date": "2026-12-14"
   },
   "pt-br/teachers/index.html": {
-    "hash": "3544c48d4cdffdb4",
-    "date": "2026-12-12"
+    "hash": "33364767524ca75a",
+    "date": "2026-12-14"
   },
   "pt-br/ai-flashcards/index.html": {
-    "hash": "fb02353a282c2f57",
-    "date": "2026-12-12"
+    "hash": "1b14c0f300120180",
+    "date": "2026-12-14"
   },
   "pt-br/spaced-repetition/index.html": {
-    "hash": "0b39d667e1ad190b",
-    "date": "2026-12-12"
+    "hash": "387e4b08f2028944",
+    "date": "2026-12-14"
   },
   "pt-br/compare/index.html": {
-    "hash": "35454ae9290a3e64",
-    "date": "2026-12-12"
+    "hash": "46e451dc09d2bc6c",
+    "date": "2026-12-14"
   },
   "pt-br/faq/index.html": {
-    "hash": "262644de7bc3ed8b",
-    "date": "2026-12-12"
+    "hash": "ed48209882eae317",
+    "date": "2026-12-14"
   },
   "es/anki-alternative/index.html": {
-    "hash": "e1ead6c1635e99d6",
-    "date": "2026-12-12"
+    "hash": "cf531dbef817a416",
+    "date": "2026-12-14"
   },
   "es/language-learning/index.html": {
-    "hash": "335af3fb3794c689",
-    "date": "2026-12-12"
+    "hash": "8d72bd73b8b5affc",
+    "date": "2026-12-14"
   },
   "es/medical-students/index.html": {
-    "hash": "e16729e74d638ba0",
-    "date": "2026-12-12"
+    "hash": "6f9c6c3565d19b1c",
+    "date": "2026-12-14"
+  },
+  "es/law-students/index.html": {
+    "hash": "694e6b1ceba0a96f",
+    "date": "2026-12-14"
   },
   "es/teachers/index.html": {
-    "hash": "2c60b6a1b01b6b7f",
-    "date": "2026-12-12"
+    "hash": "7f3d64ee6baf1eb8",
+    "date": "2026-12-14"
   },
   "es/ai-flashcards/index.html": {
-    "hash": "2de1c9bdc0b92c55",
-    "date": "2026-12-12"
+    "hash": "7adee57856209b80",
+    "date": "2026-12-14"
   },
   "es/spaced-repetition/index.html": {
-    "hash": "27eeeffc00b6ee23",
-    "date": "2026-12-12"
+    "hash": "e7d8aa0f0ca29ed9",
+    "date": "2026-12-14"
   },
   "es/compare/index.html": {
-    "hash": "604f0965334f5d59",
-    "date": "2026-12-12"
+    "hash": "32d3fba2b5b98648",
+    "date": "2026-12-14"
   },
   "es/faq/index.html": {
-    "hash": "3f23f288509daf50",
-    "date": "2026-12-12"
+    "hash": "3526ad40b9766045",
+    "date": "2026-12-14"
   },
   "fr/anki-alternative/index.html": {
-    "hash": "372ac365bdd2ab28",
-    "date": "2026-12-12"
+    "hash": "84f601ad7c2697af",
+    "date": "2026-12-14"
   },
   "fr/language-learning/index.html": {
-    "hash": "8bea1ae49b08f4d9",
-    "date": "2026-12-12"
+    "hash": "127e010766b246d8",
+    "date": "2026-12-14"
   },
   "fr/medical-students/index.html": {
-    "hash": "670329837d584611",
-    "date": "2026-12-12"
+    "hash": "42d6d342f8a97cf7",
+    "date": "2026-12-14"
+  },
+  "fr/law-students/index.html": {
+    "hash": "502d77ffbc245bd3",
+    "date": "2026-12-14"
   },
   "fr/teachers/index.html": {
-    "hash": "80db9bcfa5831c6e",
-    "date": "2026-12-12"
+    "hash": "0bdc026b62835307",
+    "date": "2026-12-14"
   },
   "fr/ai-flashcards/index.html": {
-    "hash": "4fa939b250b1469d",
-    "date": "2026-12-12"
+    "hash": "84d9eedfe1ceaaad",
+    "date": "2026-12-14"
   },
   "fr/spaced-repetition/index.html": {
-    "hash": "b35fe2f4eeef2c39",
-    "date": "2026-12-12"
+    "hash": "6a1024191e718bd0",
+    "date": "2026-12-14"
   },
   "fr/compare/index.html": {
-    "hash": "68033ded2bd4944c",
-    "date": "2026-12-12"
+    "hash": "b295b870fae5e084",
+    "date": "2026-12-14"
   },
   "fr/faq/index.html": {
-    "hash": "52d77c753ef79332",
-    "date": "2026-12-12"
+    "hash": "8738401070b8d69a",
+    "date": "2026-12-14"
   },
   "de/anki-alternative/index.html": {
-    "hash": "8e9b33e27dad940b",
-    "date": "2026-12-12"
+    "hash": "f4ec62fefae8c9f9",
+    "date": "2026-12-14"
   },
   "de/language-learning/index.html": {
-    "hash": "bf5772b44a00d9f9",
-    "date": "2026-12-12"
+    "hash": "532b1ccc4dd40eec",
+    "date": "2026-12-14"
   },
   "de/medical-students/index.html": {
-    "hash": "67dedf73e06892b4",
-    "date": "2026-12-12"
+    "hash": "7083d9b2b4cd100e",
+    "date": "2026-12-14"
+  },
+  "de/law-students/index.html": {
+    "hash": "bb6d325f28329ab6",
+    "date": "2026-12-14"
   },
   "de/teachers/index.html": {
-    "hash": "3ed5306509271f08",
-    "date": "2026-12-12"
+    "hash": "e430519c17fda6ad",
+    "date": "2026-12-14"
   },
   "de/ai-flashcards/index.html": {
-    "hash": "04dab5b4f62b923a",
-    "date": "2026-12-12"
+    "hash": "e71b05d0e4d86592",
+    "date": "2026-12-14"
   },
   "de/spaced-repetition/index.html": {
-    "hash": "580360ee32d07ac0",
-    "date": "2026-12-12"
+    "hash": "888eab9d6a25a6de",
+    "date": "2026-12-14"
   },
   "de/compare/index.html": {
-    "hash": "a17a27f780cb3295",
-    "date": "2026-12-12"
+    "hash": "831380f493989592",
+    "date": "2026-12-14"
   },
   "de/faq/index.html": {
-    "hash": "862ada29a9b46cdc",
-    "date": "2026-12-12"
+    "hash": "74416e3df41273d9",
+    "date": "2026-12-14"
   },
   "it/anki-alternative/index.html": {
-    "hash": "7bb286e858b0f122",
-    "date": "2026-12-12"
+    "hash": "cfc1581bcbdcd211",
+    "date": "2026-12-14"
   },
   "it/language-learning/index.html": {
-    "hash": "83c2828a942dcb21",
-    "date": "2026-12-12"
+    "hash": "0046bc5d172d843a",
+    "date": "2026-12-14"
   },
   "it/medical-students/index.html": {
-    "hash": "927269c5c7225129",
-    "date": "2026-12-12"
+    "hash": "ff98c74932d20144",
+    "date": "2026-12-14"
+  },
+  "it/law-students/index.html": {
+    "hash": "3cba9a2226db630a",
+    "date": "2026-12-14"
   },
   "it/teachers/index.html": {
-    "hash": "b411f0fd50140a6b",
-    "date": "2026-12-12"
+    "hash": "e1fa010bfad8aa2a",
+    "date": "2026-12-14"
   },
   "it/ai-flashcards/index.html": {
-    "hash": "f64a81802874eaf4",
-    "date": "2026-12-12"
+    "hash": "1cc19fce46bed617",
+    "date": "2026-12-14"
   },
   "it/spaced-repetition/index.html": {
-    "hash": "a939f348da27aadd",
-    "date": "2026-12-12"
+    "hash": "736a3f64282ef616",
+    "date": "2026-12-14"
   },
   "it/compare/index.html": {
-    "hash": "9de65cc98e72f3df",
-    "date": "2026-12-12"
+    "hash": "09876f839229bde6",
+    "date": "2026-12-14"
   },
   "it/faq/index.html": {
-    "hash": "2559ffa474dea5a4",
-    "date": "2026-12-12"
+    "hash": "8d6170790ba7e27b",
+    "date": "2026-12-14"
   },
   "ja/anki-alternative/index.html": {
-    "hash": "b90bf635f3aa5b4e",
-    "date": "2026-12-12"
+    "hash": "7f0164681700b55d",
+    "date": "2026-12-14"
   },
   "ja/language-learning/index.html": {
-    "hash": "e54bfe2d598a0d8e",
-    "date": "2026-12-12"
+    "hash": "6637f1567b8c565d",
+    "date": "2026-12-14"
   },
   "ja/medical-students/index.html": {
-    "hash": "82f053a01dc8e7ec",
-    "date": "2026-12-12"
+    "hash": "52bbd8374ebae73e",
+    "date": "2026-12-14"
+  },
+  "ja/law-students/index.html": {
+    "hash": "1237e81293af693e",
+    "date": "2026-12-14"
   },
   "ja/teachers/index.html": {
-    "hash": "03649db9641c6148",
-    "date": "2026-12-12"
+    "hash": "c0bd9e74363730df",
+    "date": "2026-12-14"
   },
   "ja/ai-flashcards/index.html": {
-    "hash": "a89e1ebe49c8e0d2",
-    "date": "2026-12-12"
+    "hash": "ea64f7f9b6c9c06e",
+    "date": "2026-12-14"
   },
   "ja/spaced-repetition/index.html": {
-    "hash": "1b7cadb3ec2510e9",
-    "date": "2026-12-12"
+    "hash": "ab92e878a4c2c3b5",
+    "date": "2026-12-14"
   },
   "ja/compare/index.html": {
-    "hash": "22ffbd4d3ac061f9",
-    "date": "2026-12-12"
+    "hash": "0ebb02d01ef52bb6",
+    "date": "2026-12-14"
   },
   "ja/faq/index.html": {
-    "hash": "c82f1a56cd4b6ebb",
-    "date": "2026-12-12"
+    "hash": "bd7dcadce2e4fec9",
+    "date": "2026-12-14"
   },
   "ko/anki-alternative/index.html": {
-    "hash": "08affaa69ce9b227",
-    "date": "2026-12-12"
+    "hash": "590af58148eb1d27",
+    "date": "2026-12-14"
   },
   "ko/language-learning/index.html": {
-    "hash": "01ae4437a77e5bd0",
-    "date": "2026-12-12"
+    "hash": "b030d05591c1791f",
+    "date": "2026-12-14"
   },
   "ko/medical-students/index.html": {
-    "hash": "8a637997e72ad303",
-    "date": "2026-12-12"
+    "hash": "693acd8e3afab71c",
+    "date": "2026-12-14"
+  },
+  "ko/law-students/index.html": {
+    "hash": "635cbd31cbc63e78",
+    "date": "2026-12-14"
   },
   "ko/teachers/index.html": {
-    "hash": "aab6d5bd80e8ca7a",
-    "date": "2026-12-12"
+    "hash": "e2f233699ba3bbed",
+    "date": "2026-12-14"
   },
   "ko/ai-flashcards/index.html": {
-    "hash": "115a70a8e6defad2",
-    "date": "2026-12-12"
+    "hash": "6bb5d20bc33d54bc",
+    "date": "2026-12-14"
   },
   "ko/spaced-repetition/index.html": {
-    "hash": "a81e9ebd87ff4465",
-    "date": "2026-12-12"
+    "hash": "bb3ad56c1565dc12",
+    "date": "2026-12-14"
   },
   "ko/compare/index.html": {
-    "hash": "02a4b396ac4a50d6",
-    "date": "2026-12-12"
+    "hash": "0417a5a01b17cb00",
+    "date": "2026-12-14"
   },
   "ko/faq/index.html": {
-    "hash": "2fa065a63aeb690b",
-    "date": "2026-12-12"
+    "hash": "ce3e4590da78e0a2",
+    "date": "2026-12-14"
   },
   "vi/anki-alternative/index.html": {
-    "hash": "1394ae93419ddfe4",
-    "date": "2026-12-12"
+    "hash": "8ecc005df0f9b817",
+    "date": "2026-12-14"
   },
   "vi/language-learning/index.html": {
-    "hash": "c5d27a048cfc66e4",
-    "date": "2026-12-12"
+    "hash": "fe99e344f3441623",
+    "date": "2026-12-14"
   },
   "vi/medical-students/index.html": {
-    "hash": "8aff1f36174ca7b3",
-    "date": "2026-12-12"
+    "hash": "22af84c70de10539",
+    "date": "2026-12-14"
+  },
+  "vi/law-students/index.html": {
+    "hash": "54591e1a118fc163",
+    "date": "2026-12-14"
   },
   "vi/teachers/index.html": {
-    "hash": "ec14dd52ac340393",
-    "date": "2026-12-12"
+    "hash": "6c928a2b86cd17ff",
+    "date": "2026-12-14"
   },
   "vi/ai-flashcards/index.html": {
-    "hash": "bf3b81653971aff3",
-    "date": "2026-12-12"
+    "hash": "393ddaba87a24c53",
+    "date": "2026-12-14"
   },
   "vi/spaced-repetition/index.html": {
-    "hash": "01baf08682aca71f",
-    "date": "2026-12-12"
+    "hash": "591342a81d460979",
+    "date": "2026-12-14"
   },
   "vi/compare/index.html": {
-    "hash": "08bdbefe9ed99663",
-    "date": "2026-12-12"
+    "hash": "5d8bd2c7b4c64f75",
+    "date": "2026-12-14"
   },
   "vi/faq/index.html": {
-    "hash": "762cd0affa5172f0",
-    "date": "2026-12-12"
+    "hash": "d2d6c758f62a817e",
+    "date": "2026-12-14"
   },
   "zh-hans/anki-alternative/index.html": {
-    "hash": "a3ac49ce967e0f98",
-    "date": "2026-12-12"
+    "hash": "a485416ad2e6f7cc",
+    "date": "2026-12-14"
   },
   "zh-hans/language-learning/index.html": {
-    "hash": "02bca3a74dad7f88",
-    "date": "2026-12-12"
+    "hash": "57c12a59e0033bde",
+    "date": "2026-12-14"
   },
   "zh-hans/medical-students/index.html": {
-    "hash": "7aa61e04f49f350e",
-    "date": "2026-12-12"
+    "hash": "348f23a47a8682c4",
+    "date": "2026-12-14"
+  },
+  "zh-hans/law-students/index.html": {
+    "hash": "4b36c99496dc37df",
+    "date": "2026-12-14"
   },
   "zh-hans/teachers/index.html": {
-    "hash": "284c443713b77bcc",
-    "date": "2026-12-12"
+    "hash": "4e18f90744a24e3d",
+    "date": "2026-12-14"
   },
   "zh-hans/ai-flashcards/index.html": {
-    "hash": "71d67c86671be0d0",
-    "date": "2026-12-12"
+    "hash": "1655063e8b964819",
+    "date": "2026-12-14"
   },
   "zh-hans/spaced-repetition/index.html": {
-    "hash": "da3f790cbb2f9fb0",
-    "date": "2026-12-12"
+    "hash": "c972c76d1d9942cd",
+    "date": "2026-12-14"
   },
   "zh-hans/compare/index.html": {
-    "hash": "861106883dd9bb9c",
-    "date": "2026-12-12"
+    "hash": "1875372f4391955d",
+    "date": "2026-12-14"
   },
   "zh-hans/faq/index.html": {
-    "hash": "e4593c7551bb3b22",
-    "date": "2026-12-12"
+    "hash": "33e78f0178a483ee",
+    "date": "2026-12-14"
   },
   "zh-hant/anki-alternative/index.html": {
-    "hash": "9acbe4e9df2fc402",
-    "date": "2026-12-12"
+    "hash": "af1b0f8350b0539e",
+    "date": "2026-12-14"
   },
   "zh-hant/language-learning/index.html": {
-    "hash": "c8ed603bc46fc903",
-    "date": "2026-12-12"
+    "hash": "d8a58185b73db92b",
+    "date": "2026-12-14"
   },
   "zh-hant/medical-students/index.html": {
-    "hash": "9e225d91057310ae",
-    "date": "2026-12-12"
+    "hash": "84783f15fc72781f",
+    "date": "2026-12-14"
+  },
+  "zh-hant/law-students/index.html": {
+    "hash": "d08092aead35ec8d",
+    "date": "2026-12-14"
   },
   "zh-hant/teachers/index.html": {
-    "hash": "739de7fb850ad701",
-    "date": "2026-12-12"
+    "hash": "0f9bf143a022e6f3",
+    "date": "2026-12-14"
   },
   "zh-hant/ai-flashcards/index.html": {
-    "hash": "b7a4c9d96d89adeb",
-    "date": "2026-12-12"
+    "hash": "924ee117314e0b01",
+    "date": "2026-12-14"
   },
   "zh-hant/spaced-repetition/index.html": {
-    "hash": "051daf0934b2de4d",
-    "date": "2026-12-12"
+    "hash": "0d0f8aff9d870dc9",
+    "date": "2026-12-14"
   },
   "zh-hant/compare/index.html": {
-    "hash": "49781d65f2295e01",
-    "date": "2026-12-12"
+    "hash": "b899c5299552d1ea",
+    "date": "2026-12-14"
   },
   "zh-hant/faq/index.html": {
-    "hash": "ad1951e88c11680e",
-    "date": "2026-12-12"
+    "hash": "bd677cf5f5e8a865",
+    "date": "2026-12-14"
   },
   "pt-br/index.html": {
-    "hash": "75dd49f50608f5c7",
-    "date": "2026-12-12"
+    "hash": "d384bfb1827a612a",
+    "date": "2026-12-14"
   },
   "es/index.html": {
-    "hash": "559e37a28e1514cc",
-    "date": "2026-12-12"
+    "hash": "64c40c845ecf0139",
+    "date": "2026-12-14"
   },
   "fr/index.html": {
-    "hash": "c59a776702848fbd",
-    "date": "2026-12-12"
+    "hash": "7b6b833d66310176",
+    "date": "2026-12-14"
   },
   "de/index.html": {
-    "hash": "c4a85d65256e82a5",
-    "date": "2026-12-12"
+    "hash": "0645faeb5b60c210",
+    "date": "2026-12-14"
   },
   "it/index.html": {
-    "hash": "c74320faa39814ce",
-    "date": "2026-12-12"
+    "hash": "6c91ea1bf569cc7e",
+    "date": "2026-12-14"
   },
   "ja/index.html": {
-    "hash": "3ab28fbacf735f4b",
-    "date": "2026-12-12"
+    "hash": "f4cdfb3f1ee0d982",
+    "date": "2026-12-14"
   },
   "ko/index.html": {
-    "hash": "b4b1d3309b6475b5",
-    "date": "2026-12-12"
+    "hash": "f8f4838dfe7abcce",
+    "date": "2026-12-14"
   },
   "vi/index.html": {
-    "hash": "11b10cd665a40622",
-    "date": "2026-12-12"
+    "hash": "0d9864dcfd042a55",
+    "date": "2026-12-14"
   },
   "zh-hans/index.html": {
-    "hash": "5fdd23efaaf0977e",
-    "date": "2026-12-12"
+    "hash": "628841ef1515b339",
+    "date": "2026-12-14"
   },
   "zh-hant/index.html": {
-    "hash": "ab84b7176b31d134",
-    "date": "2026-12-12"
+    "hash": "6b4f0be925bd7341",
+    "date": "2026-12-14"
   },
   "learn-english/index.html": {
     "hash": "293257c03f025122",

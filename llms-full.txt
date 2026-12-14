@@ -213,6 +213,49 @@ No. Decks on Loopky are public and can be discovered by others. Do not put patie
 No. Loopky is free, with no ads and no subscription.
 
 
+## Law school and bar exam flashcards, written by AI
+
+Source: https://loopky.app/law-students/
+
+Law exams reward recall: elements, exceptions, deadlines, holdings and the exact wording of a statute. Loopky lets an AI agent write those cards from your own material and schedules them with spaced repetition on your phone or tablet.
+
+### An AI study method
+
+1. **Give your AI the source**: your outline, a statute or code as a PDF, case briefs, or the exam's subject list.
+2. **Ask for one rule per card**: the element, the exception, the deadline, the case and its holding.
+3. **Read every card before it is published.** The agent runs a dry run and shows the list first. Check each card against the primary source: AI makes mistakes, and the law changes.
+4. **Study a few minutes a day.** Use Type mode for rules you must write out word for word on an essay exam, and reverse cards to practise both directions (article number to rule, rule to article).
+5. **Turn missed practice questions into new cards.**
+
+The agent works through the Loopky connector for Claude, the Claude Code and Codex plugin, or the command line tool. [How it works](https://loopky.app/ai-flashcards/).
+
+### Count back from exam day
+
+Intervals are fixed per button (Hard, Good and Easy default to 1, 3 and 7 days, each settable from 1 to 365). A few weeks before the exam, shorten Good and Easy and the whole deck comes back more often. There is no daily review cap.
+
+### Tablet mode
+
+On an Android tablet or an iPad, Loopky switches to two-pane layouts with a navigation rail: today's queue beside your decks, a deck's details beside its full card list, a library four columns wide, and the grade buttons beside the card while you study.
+
+### Exams by country
+
+Each language version of the page names the exams its readers sit: law school finals, the MBE and MEE of the Uniform Bar Exam, state bar exams, the NextGen bar and the SQE (English); the OAB Exame de Ordem and concursos públicos (Portuguese, Brazil); the examen de acceso a la abogacía and oposiciones to judicatura, fiscalía and notarías (Spanish, Spain); the CRFPA and the ENM entrance exam (French); the Erstes and Zweites Staatsexamen (German); the esame di avvocato and concorso in magistratura (Italian); 予備試験 and 司法試験 (Japanese); 변호사시험 (Korean); the lawyer training and apprenticeship exams of the Học viện Tư pháp (Vietnamese); 法考, the national unified legal professional qualification exam (Simplified Chinese); and 司律 一試 and 二試, Taiwan's lawyer and judicial officer exams (Traditional Chinese).
+
+### Questions
+
+**Can AI make flashcards from my outlines and statutes?**
+Yes. Give Claude, ChatGPT or Gemini a PDF, your notes or a statute and it writes and publishes the deck. Check every card against the primary source.
+
+**Can I use my Anki law decks?**
+Yes. Export them as .apkg with media. Text, images and cloze come across; audio, LaTeX and review history do not.
+
+**Are my decks private?**
+No. Decks on Loopky are public. Never put client information or anything confidential on a card.
+
+**Is it free?**
+Yes. No ads and no subscription.
+
+
 ## Make a deck once, share it with the whole class
 
 Source: https://loopky.app/teachers/
