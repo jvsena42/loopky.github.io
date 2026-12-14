@@ -172,7 +172,7 @@
       ],
       "sections": [
         { "h": "Làm bộ thẻ theo cách của bạn", "p": "Gõ từng thẻ, dán danh sách từ bảng tính, nhập tệp Anki, hoặc nhờ AI viết.", "alt": "Dán danh sách thẻ vào Loopky" },
-        { "h": "Hồ sơ của bạn là khóa học của bạn", "p": "Hồ sơ liệt kê mọi bộ thẻ bạn đăng, nên một link là đủ cho cả học kỳ.", "alt": "Hồ sơ Loopky trên máy tính bảng" }
+        { "h": "Hồ sơ của bạn là khóa học của bạn", "p": "Hồ sơ liệt kê mọi bộ thẻ bạn đăng, nên một link là đủ cho cả học kỳ.", "alt": "Hồ sơ Loopky với danh sách các bộ thẻ" }
       ],
       "faq": [
         ["Học sinh có cần tài khoản email không?", "Không. Các em đăng nhập bằng khóa Pubky, hoặc tạo tài khoản trong ứng dụng."],
