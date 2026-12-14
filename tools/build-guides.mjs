@@ -20,7 +20,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createHash } from 'node:crypto';
-import { SLUGS, LOCALES, LEGAL, LOCAL_GUIDES, guidePath, hreflangs, localeOf } from './guides.mjs';
+import { SLUGS, LOCALES, LEGAL, LOCAL_PAGES, guidePath, hreflangs, localeOf } from './guides.mjs';
 import { legalPage, legalLastmod } from './legal.mjs';
 import { stampFor } from './stamp-assets.mjs';
 import { AUTHOR, DECKS_FILE, HUB, learnPath, decksFor, builtLangs } from './learn-english.mjs';
@@ -123,8 +123,9 @@ const LAYOUT = {
     hero: HOME_PHONE, icons: [],
     sections: [],
   },
-  /* Local, Portuguese only. The prompt follows the method it puts to work. */
-  'concurso-publico': {
+  /* Civil service exams, one page per country (LOCAL_GUIDES). The prompt follows the
+     method it puts to work. */
+  'civil-service': {
     hero: T('tablet-answer'), icons: ['📜', '🤖', '📱', '👥'],
     sections: [P('phone-deck'), T('tablet-deck'), P('phone-paste'), P('phone-answer')],
     prompt: true, promptAfter: 0,
@@ -152,8 +153,10 @@ const localDicts = Object.fromEntries(LOCALES.map((l) => {
   const file = `tools/guides/local/${l.code}.json`;
   return [l.code, existsSync(new URL(file, root)) ? JSON.parse(read(file)) : {}];
 }));
-const LOCAL = LOCAL_GUIDES.filter((g) => localDicts[g.code][g.slug] && dicts[g.code]);
+const LOCAL = LOCAL_PAGES.filter((g) => localDicts[g.code][g.slug] && dicts[g.code]);
 const localFor = (locale, slug) => LOCAL.find((g) => g.code === locale.code && g.slug === slug);
+/* The pages of a local guide's group that are built, one per language. */
+const siblings = (g) => LOCAL.filter((x) => x.group === g.group);
 /* The guides a language has: the shared ones, then its own. */
 const slugsOf = (locale) => [...SLUGS, ...LOCAL.filter((g) => g.code === locale.code).map((g) => g.slug)];
 const words = (locale, slug) => localFor(locale, slug)
@@ -246,23 +249,28 @@ function page(locale, slug) {
   const p = words(locale, slug);
   /* The home page's words for the prompt box, so both boxes read the same. */
   const tr = (key) => I18N[locale.code]?.[key] ?? I18N.en[key];
-  const L = LAYOUT[slug];
+  const L = LAYOUT[localFor(locale, slug)?.group.id ?? slug];
   const prefix = locale.dir ? '../../' : '../';
   /* One level up is this language's home page: /pt-br/ from /pt-br/{slug}/. */
   const home = '../';
   const self = url(locale, slug);
   const css = `${prefix}assets/css/style.css?v=${stampFor('assets/css/style.css')}`;
 
-  /* A local guide has no translations: it names its own language alone, and the
-     picker sends any other language to that language's home page. */
+  /* A local guide's alternates are the other pages of its group, and the picker sends
+     a language with none to that language's home page. */
   const alternates = local
-    ? hreflangs(locale).map((h) => `<link rel="alternate" hreflang="${h}" href="${self}">`).join('\n')
+    ? siblings(local).flatMap((g) => hreflangs(localeOf(g.code))
+      .map((h) => `<link rel="alternate" hreflang="${h}" href="${url(localeOf(g.code), g.slug)}">`)).join('\n')
     : [
       ...BUILT.flatMap((l) => hreflangs(l).map((h) => `<link rel="alternate" hreflang="${h}" href="${url(l, slug)}">`)),
       `<link rel="alternate" hreflang="x-default" href="${url(LOCALES[0], slug)}">`,
     ].join('\n');
 
-  const target = (l) => local && l !== locale ? (l.dir ? l.dir + '/' : '') : guidePath(l, slug);
+  const target = (l) => {
+    if (!local) return guidePath(l, slug);
+    const twin = siblings(local).find((g) => g.code === l.code);
+    return twin ? guidePath(l, twin.slug) : (l.dir ? l.dir + '/' : '');
+  };
   const options = BUILT.map((l) =>
     `<option value="${prefix}${target(l)}" data-lang="${l.code}"${l === locale ? ' selected' : ''}>${esc(l.name)}</option>`)
     .join('\n          ');
@@ -273,7 +281,7 @@ function page(locale, slug) {
       '@id': self + '#page',
       headline: p.h1, name: p.title, description: p.desc, url: self,
       inLanguage: locale.code,
-      datePublished: local?.published ?? '2026-09-26', dateModified: DATE_TOKEN,
+      datePublished: local?.group.published ?? '2026-09-26', dateModified: DATE_TOKEN,
       image: SITE + 'assets/img/og.png',
       author: { '@type': 'Person', name: 'João Victor Sena', url: 'https://github.com/jvsena42' },
       publisher: { '@id': SITE + '#org' },
@@ -943,10 +951,11 @@ ${alts}
     return BUILT.map((l) => entry(url(l, slug), alts, 'monthly', l.code === 'en' ? '0.8' : '0.7',
       lastmodOf(guidePath(l, slug) + 'index.html')));
   });
-  /* One language each, so each names its own language alone. */
+  /* Each names the pages of its own group. */
   const local = LOCAL.map((g) => {
     const l = localeOf(g.code);
-    const alts = hreflangs(l).map((h) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${url(l, g.slug)}"/>`).join('\n');
+    const alts = siblings(g).flatMap((x) => hreflangs(localeOf(x.code))
+      .map((h) => `    <xhtml:link rel="alternate" hreflang="${h}" href="${url(localeOf(x.code), x.slug)}"/>`)).join('\n');
     return entry(url(l, g.slug), alts, 'monthly', '0.7', lastmodOf(guidePath(l, g.slug) + 'index.html'));
   });
   /* English only, so each is its own single alternate. */

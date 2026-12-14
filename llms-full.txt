@@ -213,11 +213,11 @@ No. Decks on Loopky are public and can be discovered by others. Do not put patie
 No. Loopky is free, with no ads and no subscription.
 
 
-## Flashcards for Brazil's civil service exams (concurso público)
+## Flashcards for civil service exams
 
-Source: https://loopky.app/pt-br/concurso-publico/ (in Portuguese only)
+Sources, one page per country in its own language: https://loopky.app/pt-br/concurso-publico/ (Brazil, concurso público), https://loopky.app/es/oposiciones/ (Spain, oposiciones), https://loopky.app/fr/concours-fonction-publique/ (France), https://loopky.app/it/concorsi-pubblici/ (Italy), https://loopky.app/ja/koumuin-shiken/ (Japan, 公務員試験), https://loopky.app/ko/gongmuwon-siheom/ (Korea, 공무원 시험), https://loopky.app/vi/thi-cong-chuc/ (Vietnam, thi công chức), https://loopky.app/zh-hans/gongwuyuan-kaoshi/ (mainland China, 公务员考试) and https://loopky.app/zh-hant/gongzhi-kaoshi/ (Taiwan, 公職考試).
 
-Brazilians preparing for a concurso público memorise statute text (lei seca), deadlines, exceptions and the rules of each subject in the exam notice (edital). **Loopky** turns that material into flashcards with spaced repetition, written by AI or by hand, and studied on the phone in short gaps and on a tablet for long sessions.
+The pages share one method and differ in the subjects, the question formats and the official source for the law. The Brazilian one is described here. Brazilians preparing for a concurso público memorise statute text (lei seca), deadlines, exceptions and the rules of each subject in the exam notice (edital). **Loopky** turns that material into flashcards with spaced repetition, written by AI or by hand, and studied on the phone in short gaps and on a tablet for long sessions.
 
 ### A study method built with AI
 
@@ -225,9 +225,9 @@ Brazilians preparing for a concurso público memorise statute text (lei seca), d
 2. Build one deck per subject: Portuguese, constitutional law, administrative law, IT, logical reasoning and the legislation of the post.
 3. Ask for short cards in the style of the exam board (banca), for example true or false cards for Cebraspe.
 4. Every question missed in a question bank becomes a new card in that subject's deck.
-5. Check each card against the current text of the law before studying it. AI makes mistakes, and laws change.
+5. Check each card against the current text of the law before studying it (in Brazil on the Planalto site; the other pages name BOE, Légifrance, Normattiva, e-Gov, 국가법령정보센터, the Vietnamese national legal database, 国家法律法规数据库 or 全國法規資料庫). AI makes mistakes, and laws change.
 
-The page carries the [AI prompt](https://loopky.app/ai-flashcards/) with a request in Portuguese naming the post, the agency, the exam board and the subject. In Claude, the Loopky connector does the same with no install.
+Each page carries the [AI prompt](https://loopky.app/ai-flashcards/) with a request in its language; the Brazilian one is in Portuguese, naming the post, the agency, the exam board and the subject. In Claude, the Loopky connector does the same with no install.
 
 ### Comfortable on a tablet
 

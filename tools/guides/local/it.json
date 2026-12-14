@@ -1,0 +1,94 @@
+{
+  "concorsi-pubblici": {
+    "title": "Flashcard per concorsi pubblici, con IA e ripetizione dilazionata · Loopky",
+    "desc": "App di flashcard gratuita per preparare i concorsi pubblici. Trasforma il bando, le norme e i quiz sbagliati in carte con l’IA, e ripassale con la ripetizione dilazionata su telefono o tablet.",
+    "crumb": "Concorsi pubblici",
+    "card": "Concorsi pubblici",
+    "blurb": "Bando, norme e quiz sbagliati diventano carte.",
+    "eyebrow": "Per chi prepara un concorso",
+    "h1": "Flashcard per concorsi pubblici, create con l’IA a partire dal bando",
+    "lead": "Trasforma il bando, il testo delle norme e i quiz che sbagli in flashcard. Ripassa sul telefono nei momenti liberi e sul tablet quando la sessione è lunga.",
+    "heroAlt": "Valutando una carta su un tablet, con i pulsanti accanto alla carta",
+    "features": [
+      {
+        "t": "Le norme, alla lettera",
+        "d": "Un articolo, un termine o un’eccezione per carta. Ogni carta torna nel giorno previsto, senza rileggere gli appunti."
+      },
+      {
+        "t": "Mazzi creati con l’IA",
+        "d": "Claude, ChatGPT o Gemini trasformano il bando, i PDF delle materie e i quiz sbagliati in carte."
+      },
+      {
+        "t": "Su telefono e tablet",
+        "d": "Ripassa in treno o in coda con il telefono. A casa, studia sul tablet con la carta grande e i pulsanti accanto."
+      },
+      {
+        "t": "Studia con chi prepara lo stesso concorso",
+        "d": "Manda il link del mazzo ai colleghi, o clona il mazzo di un altro candidato e adattalo."
+      }
+    ],
+    "promptH": "Il prompt per il tuo bando",
+    "promptP": "Incollalo in un agente di IA, sostituisci ciò che è tra < > e allega il bando in PDF. Scrive le carte, ti mostra l’elenco e pubblica il mazzo sul tuo telefono. Usi Claude nel browser o sul telefono? Collega Loopky in Impostazioni → Connettori e chiedi le carte.",
+    "promptAsk": "Un mazzo per il concorso <PROFILO> presso <ENTE>, a partire dal bando allegato. 50 carte di <MATERIA>, un’idea per carta: la domanda davanti e la risposta breve dietro, con l’articolo di legge tra parentesi. Usa solo le norme vigenti e mostrami l’elenco prima di pubblicare.",
+    "sections": [
+      {
+        "h": "Un metodo di studio personalizzato con l’IA",
+        "p": "Il bando dice esattamente cosa chiedono. Invece di mazzi generici, chiedi all’IA carte sul tuo profilo, sulle tue prove e sui tuoi punti deboli.",
+        "alt": "Le carte di un mazzo in Loopky, un’idea per carta",
+        "points": [
+          "Allega il bando e chiedi l’elenco delle materie e degli argomenti, prova per prova.",
+          "Crea un mazzo per materia: diritto costituzionale, diritto amministrativo, legge 241/1990, informatica, inglese e logica.",
+          "Chiedi carte brevi nello stile delle prove, come i quiz a risposta multipla delle preselettive.",
+          "Ogni quiz che sbagli in simulazione diventa una nuova carta.",
+          "Controlla ogni carta sul testo vigente della norma prima di studiarla. Anche l’IA sbaglia."
+        ]
+      },
+      {
+        "h": "Sul tablet, sessioni lunghe senza stancarti",
+        "p": "Articoli di legge e domande lunghe si leggono meglio su uno schermo grande. Sul tablet, Loopky usa layout a due pannelli: la carta grande con i pulsanti di valutazione accanto, e ogni mazzo accanto all’elenco delle carte. Su tablet Android e su iPad.",
+        "alt": "Un mazzo su un tablet, con i dettagli accanto all’elenco delle carte"
+      },
+      {
+        "h": "Usi già Anki? Mai usato? Non importa",
+        "p": "Se arrivi da Anki, importa i mazzi .apkg con immagini e cloze; audio e cronologia dei ripassi non arrivano. Se non l’hai mai usato, basta sapere una cosa: dopo ogni risposta dici se era facile o difficile, e l’app mostra quando la carta torna. Senza IA, incolla un elenco di domande e risposte e Loopky crea le carte.",
+        "alt": "Una lista di carte incollata in Loopky"
+      },
+      {
+        "h": "La prova si avvicina? Stringi gli intervalli",
+        "p": "Gli intervalli sono fissi per pulsante e li scegli tu, da 1 a 365 giorni. Nelle ultime settimane, accorcia Bene e Facile e tutto il mazzo torna più spesso. Non c’è un limite di ripassi al giorno.",
+        "alt": "Valutando una carta, ogni pulsante mostra il prossimo ripasso",
+        "table": "intervals"
+      }
+    ],
+    "faq": [
+      [
+        "Qual è la migliore app di flashcard per i concorsi pubblici?",
+        "Dipende da dove studi. Anki è la più configurabile, ha l’algoritmo FSRS e funziona offline sul computer. Loopky è gratis e senza pubblicità, apre i mazzi di Anki, riceve carte scritte dall’IA ed è fatta per telefono e tablet. Se ripassi soprattutto sul telefono, prova Loopky."
+      ],
+      [
+        "Devo conoscere Anki per usare Loopky?",
+        "No. Leggi la domanda, giri la carta e la valuti da Ancora a Facile. Ogni pulsante mostra quando la carta torna. Se usi già Anki, puoi importare i mazzi .apkg."
+      ],
+      [
+        "L’IA può sbagliare il testo di una legge?",
+        "Sì. Le norme cambiano, e l’IA può citare un articolo abrogato o sbagliare un numero. Controlla ogni carta su Normattiva prima di studiarla."
+      ],
+      [
+        "Si può studiare sul tablet?",
+        "Sì. I tablet Android e l’iPad hanno layout a due pannelli pensati per gli schermi grandi, più comodi per le sessioni lunghe."
+      ],
+      [
+        "I miei mazzi sono privati?",
+        "No. I mazzi su Loopky sono pubblici. È comodo per condividerli, ma non mettere dati personali sulle carte."
+      ],
+      [
+        "Funziona offline?",
+        "In parte. I ripassi offline vengono salvati e inviati dopo, ma per caricare e sincronizzare i mazzi serve una connessione."
+      ],
+      [
+        "È gratis?",
+        "Sì. Senza pubblicità, senza abbonamento e open source."
+      ]
+    ]
+  }
+}

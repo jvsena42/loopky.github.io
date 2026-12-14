@@ -1,0 +1,94 @@
+{
+  "oposiciones": {
+    "title": "Flashcards para oposiciones, con IA y repetición espaciada · Loopky",
+    "desc": "App de flashcards gratis para preparar oposiciones. Convierte el temario, la ley y las preguntas de test que fallas en tarjetas con IA, y repásalas con repetición espaciada en el móvil o la tableta.",
+    "crumb": "Oposiciones",
+    "card": "Oposiciones",
+    "blurb": "El temario, la ley y los fallos del test, en tarjetas.",
+    "eyebrow": "Para opositores",
+    "h1": "Flashcards para oposiciones, hechas con IA a partir de tu temario",
+    "lead": "Convierte el temario, la letra de la ley y las preguntas de test que fallas en flashcards. Repasa en el móvil en los ratos libres y en la tableta cuando la sesión sea larga.",
+    "heroAlt": "Calificando una tarjeta en una tableta, con los botones junto a la tarjeta",
+    "features": [
+      {
+        "t": "La ley, al pie de la letra",
+        "d": "Un artículo, un plazo o una excepción por tarjeta. Cada tarjeta vuelve el día marcado, sin releer los apuntes."
+      },
+      {
+        "t": "Mazos hechos con IA",
+        "d": "Claude, ChatGPT o Gemini convierten la convocatoria, el temario, tus PDF y los fallos del test en tarjetas."
+      },
+      {
+        "t": "En el móvil y en la tableta",
+        "d": "Repasa en el metro o en una cola con el móvil. En casa, estudia en la tableta con la tarjeta grande y los botones al lado."
+      },
+      {
+        "t": "Estudia con quien prepara la misma oposición",
+        "d": "Manda el enlace del mazo a tus compañeros, o clona el mazo de otro opositor y adáptalo."
+      }
+    ],
+    "promptH": "El prompt para tu oposición",
+    "promptP": "Pega esto en un agente de IA, cambia lo que va entre < > y adjunta la convocatoria o el tema en PDF. Escribe las tarjetas, te enseña la lista y publica el mazo en tu móvil. ¿Usas Claude en el navegador o en el móvil? Conecta Loopky en Configuración → Conectores y pide las tarjetas.",
+    "promptAsk": "Un mazo para la oposición de <CUERPO O PLAZA>, a partir de la convocatoria y el temario adjuntos. 50 tarjetas del <TEMA>, una idea por tarjeta: la pregunta delante y la respuesta corta detrás, con el artículo de la ley entre paréntesis. Usa solo la ley vigente y enséñame la lista antes de publicar.",
+    "sections": [
+      {
+        "h": "Un método de estudio personalizado con IA",
+        "p": "La convocatoria dice exactamente qué entra. En lugar de mazos genéricos, pide a la IA tarjetas de tu cuerpo, tu temario y tus puntos débiles.",
+        "alt": "Las tarjetas de un mazo en Loopky, una idea en cada una",
+        "points": [
+          "Adjunta la convocatoria y pide la lista de temas del temario, bloque por bloque.",
+          "Crea un mazo por bloque: Constitución, Derecho Administrativo, Ley 39/2015, informática y la normativa de tu cuerpo.",
+          "Pide tarjetas cortas al estilo del examen, como las preguntas tipo test de tu oposición.",
+          "Cada pregunta que falles en un test se convierte en una tarjeta nueva.",
+          "Comprueba cada tarjeta con el texto vigente de la ley antes de estudiarla. La IA también se equivoca."
+        ]
+      },
+      {
+        "h": "En la tableta, sesiones largas sin cansarte",
+        "p": "Los artículos de la ley y los enunciados largos se leen mejor en una pantalla grande. En la tableta, Loopky usa vistas de dos paneles: la tarjeta grande con los botones de calificación al lado, y cada mazo junto a su lista de tarjetas. Funciona en tabletas Android y en el iPad.",
+        "alt": "Un mazo en una tableta, con sus datos junto a la lista de tarjetas"
+      },
+      {
+        "h": "¿Ya usas Anki? ¿Nunca lo has usado? Da igual",
+        "p": "Si vienes de Anki, importa tus mazos .apkg con imágenes y cloze; el audio y el historial de repasos no se importan. Si nunca lo has usado, solo necesitas saber una cosa: tras cada respuesta dices si fue fácil o difícil, y la app te enseña cuándo vuelve la tarjeta. Sin IA, pega una lista de preguntas y respuestas y Loopky crea las tarjetas.",
+        "alt": "Pegando una lista de tarjetas en Loopky"
+      },
+      {
+        "h": "¿Se acerca el examen? Acorta los intervalos",
+        "p": "Los intervalos son fijos por botón y tú eliges cada uno, de 1 a 365 días. En la recta final, acorta Bien y Fácil y todo el mazo vuelve más a menudo. No hay límite de repasos al día.",
+        "alt": "Calificando una tarjeta, cada botón muestra el próximo repaso",
+        "table": "intervals"
+      }
+    ],
+    "faq": [
+      [
+        "¿Cuál es la mejor app de flashcards para oposiciones?",
+        "Depende de dónde estudies. Anki es la más configurable, tiene el algoritmo FSRS y funciona sin conexión en el ordenador. Loopky es gratis y sin anuncios, abre mazos de Anki, recibe tarjetas escritas por IA y está hecha para móvil y tableta. Si repasas sobre todo en el móvil, prueba Loopky."
+      ],
+      [
+        "¿Necesito conocer Anki para usar Loopky?",
+        "No. Ves la pregunta, giras la tarjeta y la calificas de Otra vez a Fácil. Cada botón muestra cuándo vuelve la tarjeta. Si ya usas Anki, puedes importar tus mazos .apkg."
+      ],
+      [
+        "¿Puede la IA equivocarse con el texto de la ley?",
+        "Sí. Las leyes cambian, y la IA puede citar un artículo derogado o cambiar un número. Comprueba cada tarjeta con el texto consolidado del BOE antes de estudiarla."
+      ],
+      [
+        "¿Se puede estudiar en la tableta?",
+        "Sí. Las tabletas Android y el iPad tienen vistas de dos paneles hechas para pantallas grandes, más cómodas para sesiones largas de temario."
+      ],
+      [
+        "¿Mis mazos son privados?",
+        "No. Los mazos en Loopky son públicos. Eso facilita compartirlos con compañeros, pero no pongas datos personales en las tarjetas."
+      ],
+      [
+        "¿Funciona sin conexión?",
+        "En parte. Los repasos sin conexión se guardan y se envían después, pero para cargar y sincronizar los mazos hace falta conexión."
+      ],
+      [
+        "¿Es gratis?",
+        "Sí. Sin anuncios, sin suscripción y de código abierto."
+      ]
+    ]
+  }
+}
