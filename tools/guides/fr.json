@@ -593,7 +593,7 @@
     },
     "faq": {
       "title": "FAQ Loopky : prix, import Anki, confidentialité et connexion",
-      "desc": "Réponses sur Loopky, l’appli de flashcards gratuite : prix, Android et iOS, tablettes, import Anki, répétition espacée, synthèse vocale, partage, vie privée, connexion.",
+      "desc": "Réponses sur Loopky, l’appli de flashcards gratuite : prix, Android, iOS et Mac, tablettes, import Anki, répétition espacée, synthèse vocale, partage, vie privée, connexion.",
       "crumb": "FAQ",
       "card": "Questions et réponses",
       "blurb": "Prix, plateformes, confidentialité, Anki et connexion.",
@@ -612,7 +612,7 @@
         ],
         [
           "Sur quoi ça fonctionne ?",
-          "Android 10 et plus, sur téléphones et tablettes. Sur iPhone et iPad, iOS 18.2 et plus, depuis l’App Store. Sur ordinateur, un outil en ligne de commande gère les paquets."
+          "Android 10 et plus, sur téléphones et tablettes. Sur iPhone et iPad, iOS 18.2 et plus, depuis l’App Store. Sur Mac, la même appli de l’App Store fonctionne aussi. Sur ordinateur, un outil en ligne de commande gère aussi les paquets."
         ],
         [
           "Puis-je importer des paquets Anki ?",

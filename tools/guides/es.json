@@ -278,7 +278,7 @@
     },
     "faq": {
       "title": "Loopky, preguntas frecuentes: precio, Anki, privacidad y acceso",
-      "desc": "Respuestas sobre Loopky, app de flashcards gratis: precio, Android e iOS, tabletas, importación de Anki, repetición espaciada, voz, mazos compartidos, privacidad y acceso.",
+      "desc": "Respuestas sobre Loopky, app de flashcards gratis: precio, Android, iOS y Mac, tabletas, importación de Anki, repetición espaciada, voz, mazos compartidos, privacidad y acceso.",
       "crumb": "Preguntas frecuentes",
       "card": "Preguntas y respuestas",
       "blurb": "Precio, plataformas, privacidad, Anki y acceso.",
@@ -289,7 +289,7 @@
       "faq": [
         ["¿Qué es Loopky?", "Una app de flashcards gratis con repetición espaciada. Creas o importas mazos, estudias unos minutos al día y cada tarjeta vuelve justo antes de que la olvides."],
         ["¿De verdad es gratis?", "Sí. Sin precio, sin suscripción, sin anuncios y sin compras dentro de la app. El código es abierto con licencia MIT."],
-        ["¿Dónde funciona?", "Android 10 o posterior, en teléfonos y tabletas. En iPhone y iPad, con iOS 18.2 o posterior, desde el App Store. En la computadora, una herramienta de línea de comandos gestiona los mazos."],
+        ["¿Dónde funciona?", "Android 10 o posterior, en teléfonos y tabletas. En iPhone y iPad, con iOS 18.2 o posterior, desde el App Store. En el Mac también funciona la misma app del App Store. En la computadora, una herramienta de línea de comandos también gestiona los mazos."],
         ["¿Puedo importar mazos de Anki?", "Sí: .apkg con texto, imágenes y cloze, además de .txt, .csv y listas pegadas. El audio, LaTeX y el historial de repasos no se importan."],
         ["¿Cómo programa las tarjetas?", "Intervalos fijos por botón: menos de 10 minutos para Otra vez, luego 1, 3 y 7 días por defecto, cada uno ajustable hasta 365."],
         ["¿Puede leer las tarjetas en voz alta?", "Sí, en 35 idiomas y variantes, y el modo Hablar revisa tu pronunciación."],
