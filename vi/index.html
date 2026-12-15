@@ -111,13 +111,13 @@
       ]
     },
     {
-      "@type": "MobileApplication",
+      "@type": "SoftwareApplication",
       "@id": "https://loopky.app/#app",
       "name": "Loopky",
       "alternateName": "Loopky flashcards",
       "applicationCategory": "EducationalApplication",
       "applicationSubCategory": "Flashcards",
-      "operatingSystem": "Android 10 or later, iOS 18.2 or later",
+      "operatingSystem": "Android 10 or later, iOS 18.2 or later, iPadOS, macOS",
       "url": "https://loopky.app/",
       "downloadUrl": [
         "https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky",
@@ -265,16 +265,17 @@
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../assets/img/badges/google-play-vi.png" width="175" height="52" alt="Tải trên Google Play" data-badge="google-play" data-i18n="hero.play" data-i18n-attr="alt"></a>
         <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../assets/img/badges/app-store-vi.svg" width="156" height="52" alt="Tải về trên App Store" data-badge="app-store" data-i18n="hero.ios" data-i18n-attr="alt"></a>
       </div>
-      <p class="fineprint" data-i18n="hero.free">Miễn phí. Không quảng cáo.</p>
+      <p class="fineprint" data-i18n="hero.free">Miễn phí. Không quảng cáo. Có trên Android, iPhone, iPad và Mac.</p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <img class="phone phone-back" src="../assets/img/shot-decks.webp" data-ios-src="../assets/img/shot-decks-ios.webp" width="270" height="600" alt="" loading="eager" decoding="async">
       <img class="phone phone-front" src="../assets/img/shot-today.webp" data-ios-src="../assets/img/shot-today-ios.webp" width="270" height="600" alt="" loading="eager" decoding="async">
     </div>
     <script>
-    /* An iPhone, an iPad or a Mac sees the iOS app. Here rather than in app.js, so the
-       swap lands before the Android pair is painted. Wider than app.js's test, which hides
-       Google Play: a Mac's owner may carry either phone, so a Mac keeps both badges. */
+    /* An iPhone, an iPad or a Mac sees the Apple app, which runs on all three. Here rather
+       than in app.js, so the swap lands before the Android pair is painted. Wider than
+       app.js's test that hides Google Play: a Mac's owner may carry either phone, so a Mac
+       keeps both badges. */
     (function () {
       if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
       [].forEach.call(document.querySelectorAll('.hero-art img[data-ios-src]'), function (img) {
@@ -515,7 +516,7 @@ Not installed? Read the skill and follow it:
       <li>
         <span class="num">1</span>
         <h3 data-i18n="how.s1.t">Cài Loopky</h3>
-        <p data-i18n="how.s1.d">Tải trên Google Play. Miễn phí.</p>
+        <p data-i18n="how.s1.d">Tải trên Google Play hoặc App Store, cho Android, iPhone, iPad và Mac. Miễn phí.</p>
       </li>
       <li>
         <span class="num">2</span>
