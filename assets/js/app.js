@@ -643,16 +643,20 @@
   /* ---------------- wiring ---------------- */
 
   /* A link that only says "get the app" goes to Google Play in the markup, and to the
-     App Store on an iPhone or iPad, where Google Play has nothing to offer; the Google
-     Play buttons in the call-to-action rows are hidden there, leaving the App Store one
-     alone. An iPad asking for the desktop site calls itself a Mac; touch points tell
-     the two apart. */
+     App Store on an iPhone, an iPad or a Mac, which all run the Apple app. On an iPhone
+     or iPad, where Google Play has nothing to offer, the Google Play buttons in the
+     call-to-action rows are hidden too, leaving the App Store one alone; a Mac keeps
+     them, as its owner may carry an Android phone. An iPad asking for the desktop site
+     calls itself a Mac; touch points tell the two apart. */
   var ua = navigator.userAgent;
-  if (!/Android/i.test(ua) && (/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) {
+  var appleTouch = !/Android/i.test(ua) && (/iPhone|iPad|iPod/i.test(ua) ||
+      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1));
+  if (appleTouch || (!/Android/i.test(ua) && /Macintosh/i.test(ua))) {
     [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) {
       a.href = APP_STORE_URL;
     });
+  }
+  if (appleTouch) {
     [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) {
       a.hidden = true;
     });

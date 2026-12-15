@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loopky 常见问题：价格、Anki 导入、隐私和登录</title>
-<meta name="description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android 和 iOS、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
+<meta name="description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android、iOS 和 Mac、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
@@ -32,14 +32,14 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:url" content="https://loopky.app/zh-hans/faq/">
 <meta property="og:title" content="Loopky 常见问题：价格、Anki 导入、隐私和登录">
-<meta property="og:description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android 和 iOS、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
+<meta property="og:description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android、iOS 和 Mac、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loopky 常见问题：价格、Anki 导入、隐私和登录">
-<meta name="twitter:description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android 和 iOS、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
+<meta name="twitter:description" content="关于免费记忆卡应用 Loopky 的解答：价格、Android、iOS 和 Mac、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
 
@@ -73,11 +73,11 @@ function iosShots() {
       "@id": "https://loopky.app/zh-hans/faq/#page",
       "headline": "关于 Loopky 的问题",
       "name": "Loopky 常见问题：价格、Anki 导入、隐私和登录",
-      "description": "关于免费记忆卡应用 Loopky 的解答：价格、Android 和 iOS、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。",
+      "description": "关于免费记忆卡应用 Loopky 的解答：价格、Android、iOS 和 Mac、平板、Anki 导入、间隔重复、语音朗读、分享、隐私和登录。",
       "url": "https://loopky.app/zh-hans/faq/",
       "inLanguage": "zh-Hans",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-15",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -136,7 +136,7 @@ function iosShots() {
           "name": "能在哪里用？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 10 及以上的手机和平板。iPhone 和 iPad 需 iOS 18.2 及以上，可在 App Store 下载。在电脑上，可以用命令行工具管理卡组。"
+            "text": "Android 10 及以上的手机和平板。iPhone 和 iPad 需 iOS 18.2 及以上，可在 App Store 下载。Mac 上也能运行同一个 App Store 应用。在电脑上，还可以用命令行工具管理卡组。"
           }
         },
         {
@@ -289,7 +289,7 @@ function iosShots() {
       </details>
       <details class="card">
         <summary>能在哪里用？</summary>
-        <p>Android 10 及以上的手机和平板。iPhone 和 iPad 需 iOS 18.2 及以上，可在 App Store 下载。在电脑上，可以用命令行工具管理卡组。</p>
+        <p>Android 10 及以上的手机和平板。iPhone 和 iPad 需 iOS 18.2 及以上，可在 App Store 下载。Mac 上也能运行同一个 App Store 应用。在电脑上，还可以用命令行工具管理卡组。</p>
       </details>
       <details class="card">
         <summary>能导入 Anki 卡组吗？</summary>
@@ -394,13 +394,15 @@ function iosShots() {
     location.href = opt.value;
   });
 })();
-/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
-   and the Google Play buttons beside the App Store ones are hidden there. */
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
 (function () {
   var ua = navigator.userAgent;
-  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
   [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
 </script>

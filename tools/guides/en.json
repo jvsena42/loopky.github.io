@@ -278,7 +278,7 @@
     },
     "faq": {
       "title": "Loopky FAQ: price, Anki import, privacy and sign in",
-      "desc": "Answers about Loopky, the free flashcards app: price, Android and iOS, tablets, Anki import, spaced repetition, text to speech, sharing, privacy and sign in.",
+      "desc": "Answers about Loopky, the free flashcards app: price, Android, iOS and Mac, tablets, Anki import, spaced repetition, text to speech, sharing, privacy and sign in.",
       "crumb": "FAQ",
       "card": "Questions and answers",
       "blurb": "Price, platforms, privacy, Anki and sign in.",
@@ -289,7 +289,7 @@
       "faq": [
         ["What is Loopky?", "A free flashcards app with spaced repetition. You make or import decks, study a few minutes a day, and each card comes back right before you forget it."],
         ["Is it really free?", "Yes. No price, no subscription, no ads and no in-app purchases. The code is open source under MIT."],
-        ["Where does it run?", "Android 10 and later, on phones and tablets. On iPhone and iPad, iOS 18.2 and later, from the App Store. On computers, a command line tool manages decks."],
+        ["Where does it run?", "Android 10 and later, on phones and tablets. On iPhone and iPad, iOS 18.2 and later, from the App Store. On a Mac, the same App Store app runs too. On computers, a command line tool also manages decks."],
         ["Can I import Anki decks?", "Yes: .apkg with text, images and cloze, plus .txt, .csv and pasted lists. Audio, LaTeX and review history are not imported."],
         ["How does it schedule cards?", "Fixed intervals per button: under 10 minutes for Again, then 1, 3 and 7 days by default, each adjustable up to 365."],
         ["Can it read cards aloud?", "Yes, in 35 languages and variants, and Speak mode checks your pronunciation."],

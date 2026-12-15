@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loopky のよくある質問：料金、Anki の取り込み、プライバシー、サインイン</title>
-<meta name="description" content="無料の単語カードアプリ Loopky についての回答。料金、Android と iOS、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
+<meta name="description" content="無料の単語カードアプリ Loopky についての回答。料金、Android、iOS、Mac、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
@@ -32,14 +32,14 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://loopky.app/ja/faq/">
 <meta property="og:title" content="Loopky のよくある質問：料金、Anki の取り込み、プライバシー、サインイン">
-<meta property="og:description" content="無料の単語カードアプリ Loopky についての回答。料金、Android と iOS、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
+<meta property="og:description" content="無料の単語カードアプリ Loopky についての回答。料金、Android、iOS、Mac、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loopky のよくある質問：料金、Anki の取り込み、プライバシー、サインイン">
-<meta name="twitter:description" content="無料の単語カードアプリ Loopky についての回答。料金、Android と iOS、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
+<meta name="twitter:description" content="無料の単語カードアプリ Loopky についての回答。料金、Android、iOS、Mac、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
 
@@ -73,11 +73,11 @@ function iosShots() {
       "@id": "https://loopky.app/ja/faq/#page",
       "headline": "Loopky についての質問",
       "name": "Loopky のよくある質問：料金、Anki の取り込み、プライバシー、サインイン",
-      "description": "無料の単語カードアプリ Loopky についての回答。料金、Android と iOS、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。",
+      "description": "無料の単語カードアプリ Loopky についての回答。料金、Android、iOS、Mac、タブレット、Anki の取り込み、間隔反復、読み上げ、共有、プライバシー、サインイン。",
       "url": "https://loopky.app/ja/faq/",
       "inLanguage": "ja",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-15",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -136,7 +136,7 @@ function iosShots() {
           "name": "どこで使えますか？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 10 以降のスマートフォンとタブレットです。iPhone と iPad では iOS 18.2 以降で、App Store から入手できます。パソコンではコマンドラインツールでデッキを管理できます。"
+            "text": "Android 10 以降のスマートフォンとタブレットです。iPhone と iPad では iOS 18.2 以降で、App Store から入手できます。Mac でも同じ App Store のアプリが動きます。パソコンではコマンドラインツールでもデッキを管理できます。"
           }
         },
         {
@@ -289,7 +289,7 @@ function iosShots() {
       </details>
       <details class="card">
         <summary>どこで使えますか？</summary>
-        <p>Android 10 以降のスマートフォンとタブレットです。iPhone と iPad では iOS 18.2 以降で、App Store から入手できます。パソコンではコマンドラインツールでデッキを管理できます。</p>
+        <p>Android 10 以降のスマートフォンとタブレットです。iPhone と iPad では iOS 18.2 以降で、App Store から入手できます。Mac でも同じ App Store のアプリが動きます。パソコンではコマンドラインツールでもデッキを管理できます。</p>
       </details>
       <details class="card">
         <summary>Anki のデッキを取り込めますか？</summary>
@@ -394,13 +394,15 @@ function iosShots() {
     location.href = opt.value;
   });
 })();
-/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
-   and the Google Play buttons beside the App Store ones are hidden there. */
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
 (function () {
   var ua = navigator.userAgent;
-  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
   [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
 </script>

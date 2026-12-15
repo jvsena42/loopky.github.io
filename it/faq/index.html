@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loopky FAQ: prezzo, import da Anki, privacy e accesso</title>
-<meta name="description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android e iOS, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
+<meta name="description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android, iOS e Mac, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
@@ -32,14 +32,14 @@
 <meta property="og:locale" content="it_IT">
 <meta property="og:url" content="https://loopky.app/it/faq/">
 <meta property="og:title" content="Loopky FAQ: prezzo, import da Anki, privacy e accesso">
-<meta property="og:description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android e iOS, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
+<meta property="og:description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android, iOS e Mac, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loopky FAQ: prezzo, import da Anki, privacy e accesso">
-<meta name="twitter:description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android e iOS, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
+<meta name="twitter:description" content="Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android, iOS e Mac, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
 
@@ -73,11 +73,11 @@ function iosShots() {
       "@id": "https://loopky.app/it/faq/#page",
       "headline": "Domande su Loopky",
       "name": "Loopky FAQ: prezzo, import da Anki, privacy e accesso",
-      "description": "Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android e iOS, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.",
+      "description": "Risposte su Loopky, l’app di flashcard gratuita: prezzo, Android, iOS e Mac, tablet, import da Anki, ripetizione dilazionata, sintesi vocale, condivisione, privacy e accesso.",
       "url": "https://loopky.app/it/faq/",
       "inLanguage": "it",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-15",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -136,7 +136,7 @@ function iosShots() {
           "name": "Dove funziona?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 10 e successivi, su telefoni e tablet. Su iPhone e iPad, iOS 18.2 e successivi, da App Store. Sul computer, uno strumento da riga di comando gestisce i mazzi."
+            "text": "Android 10 e successivi, su telefoni e tablet. Su iPhone e iPad, iOS 18.2 e successivi, da App Store. Sul Mac funziona la stessa app di App Store. Sul computer, anche uno strumento da riga di comando gestisce i mazzi."
           }
         },
         {
@@ -289,7 +289,7 @@ function iosShots() {
       </details>
       <details class="card">
         <summary>Dove funziona?</summary>
-        <p>Android 10 e successivi, su telefoni e tablet. Su iPhone e iPad, iOS 18.2 e successivi, da App Store. Sul computer, uno strumento da riga di comando gestisce i mazzi.</p>
+        <p>Android 10 e successivi, su telefoni e tablet. Su iPhone e iPad, iOS 18.2 e successivi, da App Store. Sul Mac funziona la stessa app di App Store. Sul computer, anche uno strumento da riga di comando gestisce i mazzi.</p>
       </details>
       <details class="card">
         <summary>Posso importare mazzi Anki?</summary>
@@ -394,13 +394,15 @@ function iosShots() {
     location.href = opt.value;
   });
 })();
-/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
-   and the Google Play buttons beside the App Store ones are hidden there. */
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
 (function () {
   var ua = navigator.userAgent;
-  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
   [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
 </script>

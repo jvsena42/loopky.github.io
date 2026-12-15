@@ -593,7 +593,7 @@
     },
     "faq": {
       "title": "Loopky FAQ: Preis, Anki-Import, Datenschutz und Anmeldung",
-      "desc": "Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android und iOS, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.",
+      "desc": "Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android, iOS und Mac, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.",
       "crumb": "FAQ",
       "card": "Fragen und Antworten",
       "blurb": "Preis, Plattformen, Datenschutz, Anki und Anmeldung.",
@@ -612,7 +612,7 @@
         ],
         [
           "Wo läuft es?",
-          "Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Computer verwaltet ein Kommandozeilen-Tool die Stapel."
+          "Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Mac läuft dieselbe App aus dem App Store. Auf dem Computer verwaltet außerdem ein Kommandozeilen-Tool die Stapel."
         ],
         [
           "Kann ich Anki-Stapel importieren?",

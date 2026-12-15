@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loopky, perguntas frequentes: preço, Anki, privacidade e login</title>
-<meta name="description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android e iOS, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
+<meta name="description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android, iOS e Mac, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
@@ -32,14 +32,14 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://loopky.app/pt-br/faq/">
 <meta property="og:title" content="Loopky, perguntas frequentes: preço, Anki, privacidade e login">
-<meta property="og:description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android e iOS, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
+<meta property="og:description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android, iOS e Mac, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky, um app de flashcards grátis com repetição espaçada">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loopky, perguntas frequentes: preço, Anki, privacidade e login">
-<meta name="twitter:description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android e iOS, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
+<meta name="twitter:description" content="Respostas sobre o Loopky, app de flashcards grátis: preço, Android, iOS e Mac, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky, um app de flashcards grátis com repetição espaçada">
 
@@ -73,11 +73,11 @@ function iosShots() {
       "@id": "https://loopky.app/pt-br/faq/#page",
       "headline": "Perguntas sobre o Loopky",
       "name": "Loopky, perguntas frequentes: preço, Anki, privacidade e login",
-      "description": "Respostas sobre o Loopky, app de flashcards grátis: preço, Android e iOS, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.",
+      "description": "Respostas sobre o Loopky, app de flashcards grátis: preço, Android, iOS e Mac, tablets, importação do Anki, repetição espaçada, voz, compartilhamento, privacidade e login.",
       "url": "https://loopky.app/pt-br/faq/",
       "inLanguage": "pt-BR",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-15",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -136,7 +136,7 @@ function iosShots() {
           "name": "Onde ele roda?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Android 10 ou mais recente, em celulares e tablets. No iPhone e no iPad, iOS 18.2 ou mais recente, pela App Store. No computador, uma ferramenta de linha de comando gerencia os baralhos."
+            "text": "Android 10 ou mais recente, em celulares e tablets. No iPhone e no iPad, iOS 18.2 ou mais recente, pela App Store. No Mac, o mesmo app da App Store também roda. No computador, uma ferramenta de linha de comando também gerencia os baralhos."
           }
         },
         {
@@ -289,7 +289,7 @@ function iosShots() {
       </details>
       <details class="card">
         <summary>Onde ele roda?</summary>
-        <p>Android 10 ou mais recente, em celulares e tablets. No iPhone e no iPad, iOS 18.2 ou mais recente, pela App Store. No computador, uma ferramenta de linha de comando gerencia os baralhos.</p>
+        <p>Android 10 ou mais recente, em celulares e tablets. No iPhone e no iPad, iOS 18.2 ou mais recente, pela App Store. No Mac, o mesmo app da App Store também roda. No computador, uma ferramenta de linha de comando também gerencia os baralhos.</p>
       </details>
       <details class="card">
         <summary>Posso importar baralhos do Anki?</summary>
@@ -394,13 +394,15 @@ function iosShots() {
     location.href = opt.value;
   });
 })();
-/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
-   and the Google Play buttons beside the App Store ones are hidden there. */
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
 (function () {
   var ua = navigator.userAgent;
-  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
   [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
 </script>
