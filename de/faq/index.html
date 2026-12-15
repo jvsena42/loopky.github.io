@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Loopky FAQ: Preis, Anki-Import, Datenschutz und Anmeldung</title>
-<meta name="description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android und iOS, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
+<meta name="description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android, iOS und Mac, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
@@ -32,14 +32,14 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://loopky.app/de/faq/">
 <meta property="og:title" content="Loopky FAQ: Preis, Anki-Import, Datenschutz und Anmeldung">
-<meta property="og:description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android und iOS, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
+<meta property="og:description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android, iOS und Mac, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky, eine kostenlose Karteikarten-App mit verteilter Wiederholung">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Loopky FAQ: Preis, Anki-Import, Datenschutz und Anmeldung">
-<meta name="twitter:description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android und iOS, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
+<meta name="twitter:description" content="Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android, iOS und Mac, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky, eine kostenlose Karteikarten-App mit verteilter Wiederholung">
 
@@ -73,7 +73,7 @@ function iosShots() {
       "@id": "https://loopky.app/de/faq/#page",
       "headline": "Fragen zu Loopky",
       "name": "Loopky FAQ: Preis, Anki-Import, Datenschutz und Anmeldung",
-      "description": "Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android und iOS, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.",
+      "description": "Antworten zu Loopky, der kostenlosen Karteikarten-App: Preis, Android, iOS und Mac, Tablets, Anki-Import, verteilte Wiederholung, Vorlesen, Teilen, Datenschutz, Anmeldung.",
       "url": "https://loopky.app/de/faq/",
       "inLanguage": "de",
       "datePublished": "2026-09-26",
@@ -136,7 +136,7 @@ function iosShots() {
           "name": "Wo läuft es?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Computer verwaltet ein Kommandozeilen-Tool die Stapel."
+            "text": "Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Mac läuft dieselbe App aus dem App Store. Auf dem Computer verwaltet außerdem ein Kommandozeilen-Tool die Stapel."
           }
         },
         {
@@ -289,7 +289,7 @@ function iosShots() {
       </details>
       <details class="card">
         <summary>Wo läuft es?</summary>
-        <p>Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Computer verwaltet ein Kommandozeilen-Tool die Stapel.</p>
+        <p>Ab Android 10, auf Handys und Tablets. Auf iPhone und iPad ab iOS 18.2, aus dem App Store. Auf dem Mac läuft dieselbe App aus dem App Store. Auf dem Computer verwaltet außerdem ein Kommandozeilen-Tool die Stapel.</p>
       </details>
       <details class="card">
         <summary>Kann ich Anki-Stapel importieren?</summary>
@@ -393,13 +393,15 @@ function iosShots() {
     location.href = opt.value;
   });
 })();
-/* "Get the app" goes to the App Store on an iPhone or iPad, where Google Play has nothing,
-   and the Google Play buttons beside the App Store ones are hidden there. */
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
 (function () {
   var ua = navigator.userAgent;
-  if (/Android/i.test(ua) || !(/iPhone|iPad|iPod/i.test(ua) ||
-      (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1))) return;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
   [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
 </script>
