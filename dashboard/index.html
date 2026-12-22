@@ -266,7 +266,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
           <div class="bars" id="pubkyapp-why"></div>
         </div>
       </div>
-      <p class="note">Loopky writes into <span class="mono">/pub/pubky.app/</span> itself, and into <span class="mono">/pub/social/v1/</span> once pubky.app has migrated the account, so none of that counts in either folder: the profile (Loopky edits its name and bio), follows (Loopky follows people), mutes (a block in Loopky is a pubky.app mute), the <span class="mono">loopky-user</span> self-tag, the “Loopky community” saved feed, and its own posts (deck announcements, recaps, deck requests, community posts) with the labels on them. Direct use is anything else there: a post that is not Loopky's, a tag on anything but a Loopky post or deck, or a record Loopky never writes, such as files, bookmarks or <span class="mono">last_read</span>. An account with only Loopky's records may still read pubky.app without writing; that cannot be seen from public data.</p>
+      <p class="note">Loopky writes into <span class="mono">/pub/pubky.app/</span> itself, and into <span class="mono">/pub/social/v1/</span> once pubky.app has migrated the account, so none of that counts in either folder: the profile (Loopky edits its name and bio), follows (Loopky follows people), mutes (a block in Loopky is a pubky.app mute), the <span class="mono">loopky-</span> labels it puts on profiles (<span class="mono">loopky-user</span> on your own, <span class="mono">loopky-reported</span> on one you report), the “Loopky community” saved feed, and its own posts (deck announcements, recaps, deck requests, community posts) with the labels on them. Direct use is anything else there: a post that is not Loopky's, any other tag on something that is not a Loopky post or deck, a profile with a picture, links or a status, or a record Loopky never writes, such as files, bookmarks or <span class="mono">last_read</span>. An account with only Loopky's records may still read pubky.app without writing; that cannot be seen from public data.</p>
     </section>
 
     <div class="grid">
@@ -381,6 +381,12 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
      /pub/social/v1/ Loopky keeps that feed private, so a public one there is another app's. */
   var LOOPKY_FEED = '/pub/pubky.app/feeds/JH9ENBSQP4MXTZXP47CD3SHR1M';
   var LOOPKY_LABEL_RE = /^(loopky($|-)|deck-request$)/;
+  /* The labels Loopky puts on a profile: loopky-user on the account's own, loopky-reported on one
+     it reported (loopky#577). The app reserves the prefix and its tag sheet never tags a profile,
+     so any other label there is another client's. */
+  var LOOPKY_PROFILE_LABEL_RE = /^loopky-/;
+  /* The profile fields Loopky writes. It never sets `image`, only carries one forward. */
+  var LOOPKY_PROFILE_FIELDS = { name: true, bio: true };
   var LOOPKY_LINK_RE = /^(pubky:\/\/[a-z0-9]{52}\/pub\/loopky\/|https:\/\/(loopky\.app|jvsena42\.github\.io)\/)/;
   /* A deck link anywhere in a post's text. Nexus returns no `embed`, so the body is all there is. */
   var DECK_LINK_RE = /pubky:\/\/[a-z0-9]{52}\/pub\/loopky\/decks\/|https:\/\/(loopky\.app|jvsena42\.github\.io)(\/loopky)?\/deck\/\?/;
@@ -1000,6 +1006,18 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       return '';
     }
 
+    /* As LoopkyPubkyAppRecords.isLoopkyProfile in the app, which also allows a null `image`. */
+    function isLoopkyProfile(profile) {
+      return Object.keys(profile).every(function (k) {
+        return LOOPKY_PROFILE_FIELDS[k] || (k === 'image' && profile[k] === null);
+      });
+    }
+
+    function isProfile(uri) {
+      var m = /^pubky:\/\/([^/]+)(\/.*)$/.exec(uri);
+      return !!m && PUBKY_RE.test(m[1]) && isOwnProfile(m[1], uri);
+    }
+
     function isOwnProfile(p, uri) {
       return SOCIAL_ROOTS.some(function (root) { return uri === 'pubky://' + p + root + 'profile.json'; });
     }
@@ -1061,7 +1079,14 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
         var loopkyPosts = {};
         var incomplete = false;
         function missed() { incomplete = true; }
-        return listTags(p, names).then(function (list) {
+        return Promise.all(SOCIAL_ROOTS.map(function (root) {
+          if (names[root].indexOf('profile.json') < 0) return null;
+          return hs(p, root + 'profile.json', true).then(function (profile) {
+            if (profile && !isLoopkyProfile(profile)) found('profile');
+          }, missed);
+        })).then(function () {
+          return Object.keys(why).length ? [] : listTags(p, names);
+        }).then(function (list) {
           return pooled(list, PER_ACCOUNT, function (l) {
             if (Object.keys(why).length) return;
             return tagRecord(p, l.slice(l.indexOf('/pub/'))).then(function (t) {
@@ -1073,7 +1098,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
                 if (LOOPKY_LABEL_RE.test(label)) { loopkyPosts[post] = true; trace(p, postTime(post)); }
               } else if (/\/pub\/loopky\//.test(t.uri)) {
                 /* A deck: Loopky tags decks here as well as under /pub/loopky/tags/. */
-              } else if (isOwnProfile(p, t.uri) && label === 'loopky-user') {
+              } else if (isProfile(t.uri) && LOOPKY_PROFILE_LABEL_RE.test(label)) {
                 trace(p, millis(t.created_at));
               } else {
                 found('tags');
