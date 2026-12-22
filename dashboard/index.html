@@ -1523,9 +1523,12 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       gs.appendChild(kpi(fmt(t.studying), 'Studying', pct(t.studying, t.accounts) + ' of accounts'));
       gs.appendChild(kpi(fmt(t.notStudying), 'Study no deck', pct(t.notStudying, t.accounts) + ' of accounts', true));
       if (s.deep) {
-        gs.appendChild(kpi(fmt(t.active1), 'Reviewed in 24h'));
-        gs.appendChild(kpi(fmt(t.active7), 'Reviewed in 7 days', pct(t.active7, t.accounts) + ' of accounts'));
-        gs.appendChild(kpi(fmt(t.active30), 'Reviewed in 30 days', pct(t.active30, t.accounts) + ' of accounts'));
+        /* Counted now, not taken from the totals of the scan: a saved scan is drawn later, and
+           these must agree with the "Last review" chart, which also counts from now. */
+        [[1, '24h'], [7, '7 days'], [30, '30 days']].forEach(function (w) {
+          var n = s.accounts.filter(function (a) { return a.lastReview && now - a.lastReview <= w[0] * DAY; }).length;
+          gs.appendChild(kpi(fmt(n), 'Reviewed in ' + w[1], pct(n, t.accounts) + ' of accounts'));
+        });
         gs.appendChild(kpi(fmt(t.states), 'Cards with review state'));
       }
       gd.appendChild(kpi(fmt(t.decks), 'Decks', null, true));
@@ -1539,7 +1542,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       ga.appendChild(kpi(fmt(creators), 'Created a deck', pct(creators, total) + ' of accounts'));
       gs.appendChild(kpi(activity ? fmt(active) : dash, 'Studied', activity ? pct(active, total) + ' of accounts' : 'needs review state'));
       gs.appendChild(kpi(activity ? fmt(total - active) : dash, 'Studied no deck', activity ? pct(total - active, total) + ' of accounts' : 'needs review state', true));
-      gs.appendChild(kpi(activity ? fmt(reviewed) : dash, 'Cards reviewed', activity ? 'latest review in period' : 'needs review state'));
+      gs.appendChild(kpi(activity ? fmt(reviewed) : dash, 'Cards last reviewed in period', activity ? 'each card counts once' : 'needs review state'));
       gd.appendChild(kpi(fmt(newDecks.length), 'Decks created', null, true));
       gd.appendChild(kpi(fmt(newDecks.reduce(function (n, d) { return n + d.cards; }, 0)), 'Cards in new decks'));
     }
