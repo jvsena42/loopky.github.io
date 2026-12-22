@@ -47,7 +47,7 @@
       "description": "What happens to your information when you use Loopky: no analytics, your decks on a Pubky homeserver you hold the key to, and what the optional connector for Claude keeps.",
       "url": "https://loopky.app/privacy/",
       "inLanguage": "en",
-      "dateModified": "2026-11-12",
+      "dateModified": "2026-12-22",
       "author": {
         "@type": "Person",
         "name": "João Victor Sena",
@@ -112,7 +112,7 @@
         </ol>
       </nav>
       <h1>Loopky Privacy Policy</h1>
-      <p class="fineprint prose-meta">Last updated 12 November 2026. This page is in English only. It is published from <a href="https://github.com/jvsena42/loopky/blob/main/PRIVACY.md">PRIVACY.md</a> in the Loopky repository, which is the source and holds every earlier version.</p>
+      <p class="fineprint prose-meta">Last updated 22 December 2026. This page is in English only. It is published from <a href="https://github.com/jvsena42/loopky/blob/main/PRIVACY.md">PRIVACY.md</a> in the Loopky repository, which is the source and holds every earlier version.</p>
       <p>Loopky is a flashcards app built on <a href="https://pubky.org">Pubky</a>. This policy describes what happens to your information when you use it.</p>
       <p>The short version: <strong>the Loopky app, the command line tool and the agent plugin send nothing to the Loopky project.</strong> There is no Loopky account and no analytics. The one server the project runs is the <strong>Loopky connector</strong> for Claude, and it holds data only for people who connect it — see section 6.</p>
       <p>That does not mean nothing receives your data. Your decks and study progress are written to a <strong>Pubky homeserver</strong>, and unless you run one yourself that server is operated by someone else — by default Synonym, who run the homeserver that Loopky's sign-up flow issues accounts on. You hold the key to that data and can delete it, but the server that stores it is not yours and not ours. See sections 4 and 5.</p>
@@ -141,7 +141,7 @@
       <p>&quot;Your homeserver&quot; means the one your Pubky account is hosted on, which is a real server run by a real operator. If you signed up through Loopky, that is the homeserver Synonym operate for <a href="https://pubky.app">pubky.app</a>, and their terms and privacy practices apply to what is stored there. You can host your own instead, and then the operator is you. Either way the data is written under your key, so you can read, change and delete it — but it does leave your device, and someone runs the machine it lands on.</p>
       <p><strong>Published decks are public.</strong> Loopky has no private or local-only decks. Anything you publish can be read by anyone who knows your public key, and is indexed so that it can be discovered by search and by topic. Please do not put anything in a deck that you would not put on a public web page.</p>
       <p>Your review history and study settings are also written to your homeserver, so that they follow you to another device. They live under your own key and are not published to any index by Loopky, but they are subject to whatever access rules your homeserver applies.</p>
-      <p>Some information is kept only on your device and is never uploaded: your study counters for the current day, unsent reviews waiting to be written, and your app preferences.</p>
+      <p>Some information is kept only on your device and is never uploaded: your study counters for the current day, unsent reviews waiting to be written, and your app preferences. If you turn on Kids mode, its PIN stays on your device too, as a salted hash in the same secure storage as your session secret, and is deleted when you turn Kids mode off or sign out.</p>
       <h2 id="5-services-loopky-contacts">5. Services Loopky contacts</h2>
       <p>Loopky talks to a small number of services. Each is contacted only for the purpose listed, and each has its own operator and its own privacy practices.</p>
       <div class="card dtable-wrap">
