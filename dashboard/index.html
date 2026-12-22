@@ -195,6 +195,8 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 .cols .c.on i { background: var(--fg); }
 .cols.scoped .c:not(.on) i { opacity: .45; }
 .badge { font-size: 11px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.stale { margin: 12px 0; padding: 12px 16px; border: 1px solid var(--accent); border-radius: var(--r); background: var(--accent-soft); font-weight: 600; }
+#out.dimmed { opacity: .5; }
 </style>
 </head>
 <body>
@@ -211,6 +213,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     </div>
   </header>
   <div id="progress" aria-live="polite"></div>
+  <p class="stale" id="stale" role="status" hidden></p>
 
   <section class="loading" id="loading" aria-busy="true">
     <div class="orbit" aria-hidden="true">
@@ -1270,9 +1273,15 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
   function pct(n, of) { return of ? Math.round(n / of * 100) + '%' : '–'; }
   function short(p) { return p.slice(0, 8) + '…' + p.slice(-4); }
   function day(t) { return t ? new Date(t).toISOString().slice(0, 10) : '–'; }
+  /* Calendar days in the reader's time zone, so yesterday evening is "1 day ago", not "today".
+     Date.UTC on the local date keeps a 23- or 25-hour day from shifting the count. */
+  function dayNumber(t) {
+    var d = new Date(t);
+    return Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / DAY;
+  }
   function ago(t) {
     if (!t) return '–';
-    var d = Math.floor((Date.now() - t) / DAY);
+    var d = dayNumber(Date.now()) - dayNumber(t);
     return d <= 0 ? 'today' : d === 1 ? '1 day ago' : d + ' days ago';
   }
 
@@ -1721,13 +1730,14 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
 
   /* The last finished scan, kept in IndexedDB per Nexus/homeserver pair. Opening the page
      draws it at once, then scans again in the background when it is older than FRESH_MS,
-     and swaps in the new numbers only when that scan finishes. ?fresh=1 skips the cache. */
+     under a banner saying how old it is, and swaps in the new numbers only when that scan
+     finishes. Past MAX_AGE_MS it is not drawn at all. ?fresh=1 skips the cache. */
   var CACHE_DB = 'loopky-dashboard';
   var CACHE_STORE = 'snapshots';
   var CACHE_VERSION = 1;
   var CACHE_KEY = NEXUS + '|' + HOMESERVER;
   var FRESH_MS = 15 * 60000;
-  var MAX_AGE_MS = 7 * DAY;
+  var MAX_AGE_MS = 2 * DAY;
   /* Render-time and scan-only fields: render recomputes the first, never reads the second. */
   var UNCACHED_RE = /^(srsChunks|settings|pStudied|pReviews|pCreated|pStudiers)$/;
 
@@ -1840,6 +1850,17 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     return 'Showing the scan from ' + ageText(cachedAt) + (last && last.deep ? '' : ' \u00b7 review state skipped');
   }
 
+  /* Old numbers must not pass for current ones: a banner says how old they are, and they stay
+     dimmed while the scan that replaces them runs. A failed refresh keeps only the banner. */
+  function markStale(state) {
+    var banner = document.getElementById('stale');
+    var old = !!state && Date.now() - cachedAt >= FRESH_MS;
+    banner.hidden = !old;
+    banner.textContent = !old ? '' : 'Data from ' + ageText(cachedAt) +
+      (state === 'updating' ? ', updating\u2026' : '. The update failed, so these numbers are old.');
+    outEl.classList.toggle('dimmed', old && state === 'updating');
+  }
+
   function showSnapshot(data) {
     last = data;
     showLoading(false);
@@ -1866,6 +1887,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
     document.getElementById('load-retry').hidden = true;
     statusEl.textContent = background ? cachedNote() + ' \u00b7 refreshing\u2026' : '';
     if (!background) showLoading(true);
+    markStale(background ? 'updating' : null);
     progress('Read live from Nexus and the homeserver, in this browser.', 0);
     requestAnimationFrame(tick);
 
@@ -1882,6 +1904,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
         live.startedAt = 0;
         refreshing = false;
         cachedAt = Date.now();
+        markStale(null);
         writeCache(fresh);
         writeTagCache();
         showSnapshot(fresh);
@@ -1895,6 +1918,7 @@ input[type=search] { font: inherit; font-size: 13px; padding: 6px 12px; border-r
       refreshing = false;
       if (background) {
         /* The cached numbers stay; only the refresh failed. */
+        markStale('failed');
         statusEl.textContent = cachedNote() + ' \u00b7 refresh failed: ' + ((e && e.message) ? e.message : String(e)) + '. Press Rescan to try again.';
         return;
       }
