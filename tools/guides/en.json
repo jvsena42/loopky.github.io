@@ -98,6 +98,71 @@
         ["How is it different from Duolingo?", "Duolingo teaches a fixed course. In Loopky you choose or build the decks, and spaced repetition decides when each card returns."]
       ]
     },
+    "study-while-driving": {
+      "title": "Study while driving with Android Auto · Loopky",
+      "desc": "Flashcards you study by ear in the car. Loopky reads your cards aloud in Android Auto and you answer with the car's own buttons, with nothing to read on the screen.",
+      "crumb": "Study while driving",
+      "card": "Study while driving",
+      "blurb": "Cards read aloud in the car, answered with its buttons.",
+      "eyebrow": "For drivers",
+      "h1": "Learn on the road, by ear",
+      "lead": "Loopky reads your cards aloud in the car. You answer with the buttons you already use to change songs. Works with Android Auto.",
+      "heroAlt": "Loopky playing a deck on a car's screen, with the deck's cover and the question number",
+      "features": [
+        {
+          "t": "Listen",
+          "d": "Loopky reads the question, then the answer."
+        },
+        {
+          "t": "Press",
+          "d": "Next if you knew it, Previous if you didn't."
+        },
+        {
+          "t": "Eyes on the road",
+          "d": "The words on the card are never on the car's screen."
+        },
+        {
+          "t": "No rush",
+          "d": "Busy moment? Press nothing. The card stays due."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Make traffic jams count",
+          "p": "Stuck in the same traffic every day? A few minutes are enough for some cards. Pick a deck before you set off and press play.",
+          "alt": "Loopky's deck list on a car's screen"
+        },
+        {
+          "h": "Company on long trips",
+          "p": "Hours of the same road get dull, and a dull drive can make you sleepy. A question to answer gives your mind something to do. It does not replace rest: if you feel sleepy, stop and take a break.",
+          "alt": "A deck playing on a tall car screen, on the answer"
+        },
+        {
+          "h": "Nothing to read while you drive",
+          "p": "The screen shows only the deck and how far along you are. The Help tab lists what each button does, so have a look before you leave.",
+          "alt": "The Help tab on a car's screen, listing what each button does"
+        }
+      ],
+      "table": {
+        "h": "What each button does",
+        "head": ["Button", "While you hear the question", "After the answer"],
+        "rows": [
+          ["Next", "Hear the answer", "You knew it"],
+          ["Next, twice", "Hear the answer", "It was easy"],
+          ["Previous", "Hear the question again", "You didn't know it"],
+          ["Previous, twice", "Hear the question again", "Hear the card again"],
+          ["Play or pause", "Pause, or carry on", "Pause, or carry on"]
+        ],
+        "note": "If you press nothing, Loopky moves on and the card stays due."
+      },
+      "faq": [
+        ["What do I need?", "An Android phone with Loopky 1.20 or later, and a car with Android Auto. Sign in on the phone once, and the car uses the same account."],
+        ["Which decks work?", "Decks with both languages set, because Loopky needs to know which voice to use. You can set them when you edit a deck."],
+        ["Does it work on iPhone?", "Not in the car. Loopky runs on iPhone, but it does not support CarPlay."],
+        ["Will it keep me awake?", "No. It makes a dull drive more interesting, but no app replaces sleep. If you are sleepy, stop somewhere safe and rest."],
+        ["Is it safe to use while driving?", "It is made to be used by ear, but the road comes first. Choose the deck before you leave, and pause whenever driving needs all your attention."]
+      ]
+    },
     "medical-students": {
       "title": "Flashcards for medical students and med school · Loopky",
       "desc": "Free spaced repetition flashcards for medical students. Import your Anki decks with images and cloze, study on phone or tablet, and share decks with your class.",

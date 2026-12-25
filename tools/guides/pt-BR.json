@@ -98,6 +98,71 @@
         ["Qual a diferença para o Duolingo?", "O Duolingo ensina um curso fixo. No Loopky você escolhe ou cria os baralhos, e a repetição espaçada decide quando cada carta volta."]
       ]
     },
+    "study-while-driving": {
+      "title": "Estude enquanto dirige com o Android Auto · Loopky",
+      "desc": "Flashcards para estudar de ouvido no carro. O Loopky lê as cartas em voz alta no Android Auto e você responde com os botões do carro, sem nada para ler na tela.",
+      "crumb": "Estudar enquanto dirige",
+      "card": "Estudar enquanto dirige",
+      "blurb": "Cartas lidas em voz alta no carro, respondidas com os botões dele.",
+      "eyebrow": "Para quem dirige",
+      "h1": "Aprenda na estrada, só de ouvido",
+      "lead": "O Loopky lê suas cartas em voz alta no carro. Você responde com os botões que já usa para trocar de música. Funciona com o Android Auto.",
+      "heroAlt": "O Loopky tocando um baralho na tela do carro, com a capa e o número da pergunta",
+      "features": [
+        {
+          "t": "Ouça",
+          "d": "O Loopky lê a pergunta e depois a resposta."
+        },
+        {
+          "t": "Aperte",
+          "d": "Próxima se você sabia, Anterior se não sabia."
+        },
+        {
+          "t": "Olhos na estrada",
+          "d": "As palavras da carta nunca aparecem na tela do carro."
+        },
+        {
+          "t": "Sem pressa",
+          "d": "Trânsito complicado? Não aperte nada. A carta continua pendente."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Aproveite o engarrafamento",
+          "p": "Preso no mesmo trânsito todo dia? Alguns minutos já bastam para algumas cartas. Escolha um baralho antes de sair e dê o play.",
+          "alt": "A lista de baralhos do Loopky na tela do carro"
+        },
+        {
+          "h": "Companhia em viagens longas",
+          "p": "Horas na mesma estrada cansam, e a monotonia pode dar sono. Uma pergunta para responder dá algo para a cabeça fazer. Isso não substitui o descanso: se sentir sono, pare e descanse.",
+          "alt": "Um baralho tocando em uma tela vertical de carro, na resposta"
+        },
+        {
+          "h": "Nada para ler enquanto dirige",
+          "p": "A tela mostra só o baralho e em que ponto você está. A aba Ajuda lista o que cada botão faz: dê uma olhada antes de sair.",
+          "alt": "A aba Ajuda na tela do carro, com o que cada botão faz"
+        }
+      ],
+      "table": {
+        "h": "O que cada botão faz",
+        "head": ["Botão", "Enquanto você ouve a pergunta", "Depois da resposta"],
+        "rows": [
+          ["Próxima", "Ouvir a resposta", "Você sabia"],
+          ["Próxima, duas vezes", "Ouvir a resposta", "Foi fácil"],
+          ["Anterior", "Ouvir a pergunta de novo", "Você não sabia"],
+          ["Anterior, duas vezes", "Ouvir a pergunta de novo", "Ouvir a carta de novo"],
+          ["Play ou pausa", "Pausar ou continuar", "Pausar ou continuar"]
+        ],
+        "note": "Se você não apertar nada, o Loopky segue em frente e a carta continua para revisar."
+      },
+      "faq": [
+        ["Do que eu preciso?", "Um celular Android com o Loopky 1.20 ou mais recente e um carro com Android Auto. Entre na conta uma vez no celular, e o carro usa a mesma conta."],
+        ["Quais baralhos funcionam?", "Os que têm os dois idiomas definidos, porque o Loopky precisa saber qual voz usar. Você define os idiomas ao editar o baralho."],
+        ["Funciona no iPhone?", "No carro, não. O Loopky roda no iPhone, mas não é compatível com o CarPlay."],
+        ["Ele me mantém acordado?", "Não. Ele deixa uma viagem monótona mais interessante, mas nenhum app substitui o sono. Se estiver com sono, pare em um lugar seguro e descanse."],
+        ["É seguro usar enquanto dirijo?", "Ele foi feito para ser usado só de ouvido, mas a estrada vem primeiro. Escolha o baralho antes de sair e pause sempre que o trânsito exigir toda a sua atenção."]
+      ]
+    },
     "medical-students": {
       "title": "Flashcards para estudantes de medicina · Loopky",
       "desc": "Flashcards grátis com repetição espaçada para estudantes de medicina. Importe baralhos do Anki com imagens e cloze, estude no celular ou tablet e compartilhe.",

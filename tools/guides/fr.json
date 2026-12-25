@@ -216,6 +216,71 @@
         ]
       ]
     },
+    "study-while-driving": {
+      "title": "Étudier en conduisant avec Android Auto · Loopky",
+      "desc": "Des flashcards à étudier à l’oreille en voiture. Loopky lit vos cartes à voix haute dans Android Auto et vous répondez avec les boutons de la voiture, sans rien à lire à l’écran.",
+      "crumb": "Étudier en conduisant",
+      "card": "Étudier en conduisant",
+      "blurb": "Des cartes lues à voix haute en voiture, et ses boutons pour répondre.",
+      "eyebrow": "Pour les conducteurs",
+      "h1": "Apprenez sur la route, à l’oreille",
+      "lead": "Loopky lit vos cartes à voix haute en voiture. Vous répondez avec les boutons qui servent déjà à changer de chanson. Fonctionne avec Android Auto.",
+      "heroAlt": "Loopky lisant un paquet sur l’écran d’une voiture, avec la couverture et le numéro de la question",
+      "features": [
+        {
+          "t": "Écoutez",
+          "d": "Loopky lit la question, puis la réponse."
+        },
+        {
+          "t": "Appuyez",
+          "d": "Suivant si vous saviez, Précédent sinon."
+        },
+        {
+          "t": "Les yeux sur la route",
+          "d": "Les mots de la carte n’apparaissent jamais sur l’écran de la voiture."
+        },
+        {
+          "t": "Sans pression",
+          "d": "Un moment délicat ? N’appuyez sur rien. La carte reste à réviser."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Profitez des embouteillages",
+          "p": "Les mêmes bouchons tous les jours ? Quelques minutes suffisent pour plusieurs cartes. Choisissez un paquet avant de partir et lancez la lecture.",
+          "alt": "La liste des paquets de Loopky sur l’écran d’une voiture"
+        },
+        {
+          "h": "De la compagnie sur les longs trajets",
+          "p": "Des heures sur la même route, c’est monotone, et la monotonie peut endormir. Une question à résoudre occupe l’esprit. Cela ne remplace pas le repos : si vous avez sommeil, arrêtez-vous et faites une pause.",
+          "alt": "Un paquet en lecture sur un écran de voiture vertical, à la réponse"
+        },
+        {
+          "h": "Rien à lire en conduisant",
+          "p": "L’écran montre seulement le paquet et votre progression. L’onglet Aide indique ce que fait chaque bouton : jetez-y un œil avant de partir.",
+          "alt": "L’onglet Aide sur l’écran d’une voiture, avec le rôle de chaque bouton"
+        }
+      ],
+      "table": {
+        "h": "Ce que fait chaque bouton",
+        "head": ["Bouton", "Pendant que tu entends la question", "Après la réponse"],
+        "rows": [
+          ["Suivant", "Entendre la réponse", "Tu la savais"],
+          ["Suivant, deux fois", "Entendre la réponse", "C'était facile"],
+          ["Précédent", "Réentendre la question", "Tu ne la savais pas"],
+          ["Précédent, deux fois", "Réentendre la question", "Réentendre la carte"],
+          ["Lecture ou pause", "Mettre en pause ou reprendre", "Mettre en pause ou reprendre"]
+        ],
+        "note": "Si tu n'appuies sur rien, Loopky continue et la carte reste à réviser."
+      },
+      "faq": [
+        ["De quoi ai-je besoin ?", "D’un téléphone Android avec Loopky 1.20 ou plus récent, et d’une voiture avec Android Auto. Connectez-vous une fois sur le téléphone, la voiture utilise le même compte."],
+        ["Quels paquets fonctionnent ?", "Ceux dont les deux langues sont définies, car Loopky doit savoir quelle voix utiliser. Vous pouvez les définir en modifiant le paquet."],
+        ["Est-ce que ça marche sur iPhone ?", "Pas en voiture. Loopky existe sur iPhone, mais ne prend pas en charge CarPlay."],
+        ["Est-ce que ça m’empêchera de dormir ?", "Non. Un trajet monotone devient plus intéressant, mais aucune app ne remplace le sommeil. Si vous avez sommeil, arrêtez-vous dans un endroit sûr et reposez-vous."],
+        ["Est-ce sûr en conduisant ?", "Tout est pensé pour l’oreille, mais la route passe d’abord. Choisissez le paquet avant de partir, et mettez en pause dès que la conduite demande toute votre attention."]
+      ]
+    },
     "medical-students": {
       "title": "Flashcards pour les études de médecine · Loopky",
       "desc": "Flashcards gratuites avec répétition espacée pour étudiants en médecine. Importez vos paquets Anki avec images et textes à trous, et partagez-les avec votre promo.",

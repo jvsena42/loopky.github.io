@@ -98,6 +98,71 @@
         ["¿En qué se diferencia de Duolingo?", "Duolingo enseña un curso fijo. En Loopky tú eliges o creas los mazos, y la repetición espaciada decide cuándo vuelve cada tarjeta."]
       ]
     },
+    "study-while-driving": {
+      "title": "Estudia mientras conduces con Android Auto · Loopky",
+      "desc": "Flashcards para estudiar de oído en el coche. Loopky lee tus tarjetas en voz alta en Android Auto y respondes con los botones del coche, sin nada que leer en la pantalla.",
+      "crumb": "Estudiar mientras conduces",
+      "card": "Estudiar mientras conduces",
+      "blurb": "Tarjetas leídas en voz alta en el coche, que respondes con sus botones.",
+      "eyebrow": "Para quien conduce",
+      "h1": "Aprende en la carretera, de oído",
+      "lead": "Loopky lee tus tarjetas en voz alta en el coche. Respondes con los botones que ya usas para cambiar de canción. Funciona con Android Auto.",
+      "heroAlt": "Loopky reproduciendo un mazo en la pantalla del coche, con la portada y el número de pregunta",
+      "features": [
+        {
+          "t": "Escucha",
+          "d": "Loopky lee la pregunta y después la respuesta."
+        },
+        {
+          "t": "Pulsa",
+          "d": "Siguiente si la sabías, Anterior si no."
+        },
+        {
+          "t": "La vista en la carretera",
+          "d": "Las palabras de la tarjeta nunca aparecen en la pantalla del coche."
+        },
+        {
+          "t": "Sin prisa",
+          "d": "¿Un momento difícil? No pulses nada. La tarjeta sigue pendiente."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Aprovecha los atascos",
+          "p": "¿El mismo atasco todos los días? Unos minutos bastan para varias tarjetas. Elige un mazo antes de salir y dale al play.",
+          "alt": "La lista de mazos de Loopky en la pantalla del coche"
+        },
+        {
+          "h": "Compañía en los viajes largos",
+          "p": "Horas de la misma carretera aburren, y la monotonía puede dar sueño. Una pregunta por responder le da a tu mente algo que hacer. No sustituye al descanso: si tienes sueño, para y descansa.",
+          "alt": "Un mazo reproduciéndose en una pantalla vertical de coche, en la respuesta"
+        },
+        {
+          "h": "Nada que leer mientras conduces",
+          "p": "La pantalla solo muestra el mazo y por dónde vas. La pestaña Ayuda explica qué hace cada botón: échale un vistazo antes de salir.",
+          "alt": "La pestaña Ayuda en la pantalla del coche, con lo que hace cada botón"
+        }
+      ],
+      "table": {
+        "h": "Qué hace cada botón",
+        "head": ["Botón", "Mientras oyes la pregunta", "Después de la respuesta"],
+        "rows": [
+          ["Siguiente", "Oír la respuesta", "La sabías"],
+          ["Siguiente, dos veces", "Oír la respuesta", "Fue fácil"],
+          ["Anterior", "Oír la pregunta otra vez", "No la sabías"],
+          ["Anterior, dos veces", "Oír la pregunta otra vez", "Oír la tarjeta otra vez"],
+          ["Reproducir o pausar", "Pausar o continuar", "Pausar o continuar"]
+        ],
+        "note": "Si no pulsas nada, Loopky sigue adelante y la tarjeta queda pendiente."
+      },
+      "faq": [
+        ["¿Qué necesito?", "Un móvil Android con Loopky 1.20 o posterior y un coche con Android Auto. Inicia sesión una vez en el móvil y el coche usa la misma cuenta."],
+        ["¿Qué mazos funcionan?", "Los que tienen los dos idiomas definidos, porque Loopky necesita saber qué voz usar. Puedes definirlos al editar el mazo."],
+        ["¿Funciona en el iPhone?", "En el coche, no. Loopky funciona en el iPhone, pero no es compatible con CarPlay."],
+        ["¿Me mantendrá despierto?", "No. Hace más interesante un viaje monótono, pero ninguna app sustituye al sueño. Si tienes sueño, para en un lugar seguro y descansa."],
+        ["¿Es seguro usarlo mientras conduzco?", "Está hecho para usarse de oído, pero la carretera es lo primero. Elige el mazo antes de salir y ponlo en pausa cuando conducir exija toda tu atención."]
+      ]
+    },
     "medical-students": {
       "title": "Flashcards para estudiantes de medicina · Loopky",
       "desc": "Flashcards gratis con repetición espaciada para estudiantes de medicina. Importa tus mazos de Anki con imágenes y cloze, estudia en teléfono o tableta y comparte.",

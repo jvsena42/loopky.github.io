@@ -147,7 +147,8 @@ iPhone screenshot is slightly wider than that, so it is scaled to 1200 high and 
 
 The guides do the same for every picture: `tools/build-guides.mjs` gives each one a
 `data-ios-src` naming its `-ios.webp` twin in `assets/img/guides/`, so a new screenshot
-needs both files. Phones are 540 by 1200 on both sides. Tablets are 1280 wide, 800 high
+needs both files. The car pictures (`car-*.webp`) are the exception: Android Auto has no iOS
+version, so they have no twin and every visitor sees the same one. Phones are 540 by 1200 on both sides. Tablets are 1280 wide, 800 high
 on Android and 960 on an iPad, except the iPad's Today screen, which is cropped to 589.
 
 ## Guides, search and AI assistants
@@ -155,7 +156,7 @@ on Android and 960 on an iPad, except the iPad's Today screen, which is cropped 
 The home page is one page in eleven languages, which gives a search engine one
 page to rank for everything. The guides give it one page per question people
 actually type: *Anki alternative*, *flashcards for language learning*,
-*flashcards for medical students*, *flashcards for law students* (with each
+*studying while driving*, *flashcards for medical students*, *flashcards for law students* (with each
 country's exam named: OAB, CRFPA, Staatsexamen, 司法試験 …), *flashcards for teachers*, *AI flashcard
 maker*, *what is spaced repetition*, and a FAQ. The home page links to all of
 them from its **Made for how you learn** section.

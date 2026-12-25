@@ -98,6 +98,71 @@
         ["Khác Duolingo thế nào?", "Duolingo dạy theo một khóa học cố định. Trong Loopky, bạn chọn hoặc tự làm bộ thẻ, và lặp lại ngắt quãng quyết định khi nào mỗi thẻ quay lại."]
       ]
     },
+    "study-while-driving": {
+      "title": "Học khi lái xe với Android Auto · Loopky",
+      "desc": "Thẻ ghi nhớ học bằng tai trên xe. Loopky đọc thẻ thành tiếng trong Android Auto và bạn trả lời bằng nút trên xe, không phải đọc gì trên màn hình.",
+      "crumb": "Học khi lái xe",
+      "card": "Học khi lái xe",
+      "blurb": "Thẻ được đọc thành tiếng trên xe, trả lời bằng nút trên xe.",
+      "eyebrow": "Cho người lái xe",
+      "h1": "Học trên đường, chỉ cần nghe",
+      "lead": "Loopky đọc thẻ của bạn thành tiếng trên xe. Bạn trả lời bằng chính các nút vẫn dùng để chuyển bài hát. Hoạt động với Android Auto.",
+      "heroAlt": "Loopky đang phát một bộ thẻ trên màn hình xe, có ảnh bìa và số thứ tự câu hỏi",
+      "features": [
+        {
+          "t": "Nghe",
+          "d": "Loopky đọc câu hỏi, rồi đọc câu trả lời."
+        },
+        {
+          "t": "Nhấn",
+          "d": "Tiếp theo nếu bạn biết, Trước đó nếu không."
+        },
+        {
+          "t": "Mắt nhìn đường",
+          "d": "Chữ trên thẻ không bao giờ hiện trên màn hình xe."
+        },
+        {
+          "t": "Không cần vội",
+          "d": "Đang bận lái? Đừng nhấn gì cả. Thẻ vẫn chờ bạn ôn."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Tận dụng lúc kẹt xe",
+          "p": "Ngày nào cũng kẹt xe? Vài phút là đủ cho mấy thẻ. Chọn một bộ thẻ trước khi đi rồi nhấn phát.",
+          "alt": "Danh sách bộ thẻ của Loopky trên màn hình xe"
+        },
+        {
+          "h": "Bạn đồng hành trên đường dài",
+          "p": "Nhiều giờ trên cùng một con đường rất đơn điệu, và sự đơn điệu có thể gây buồn ngủ. Một câu hỏi cho đầu óc bạn việc để làm. Nó không thay được nghỉ ngơi: nếu buồn ngủ, hãy dừng xe và nghỉ.",
+          "alt": "Một bộ thẻ đang phát trên màn hình xe dọc, ở phần câu trả lời"
+        },
+        {
+          "h": "Không có gì phải đọc khi lái",
+          "p": "Màn hình chỉ hiện bộ thẻ và tiến độ của bạn. Mục Trợ giúp cho biết mỗi nút làm gì, hãy xem qua trước khi đi.",
+          "alt": "Mục Trợ giúp trên màn hình xe, liệt kê chức năng của từng nút"
+        }
+      ],
+      "table": {
+        "h": "Mỗi nút làm gì",
+        "head": ["Nút", "Khi đang nghe câu hỏi", "Sau câu trả lời"],
+        "rows": [
+          ["Tiếp theo", "Nghe câu trả lời", "Bạn đã biết"],
+          ["Tiếp theo, hai lần", "Nghe câu trả lời", "Thẻ này dễ"],
+          ["Trước đó", "Nghe lại câu hỏi", "Bạn chưa biết"],
+          ["Trước đó, hai lần", "Nghe lại câu hỏi", "Nghe lại thẻ"],
+          ["Phát hoặc tạm dừng", "Tạm dừng hoặc tiếp tục", "Tạm dừng hoặc tiếp tục"]
+        ],
+        "note": "Nếu bạn không nhấn gì, Loopky sẽ chuyển sang thẻ khác và thẻ này vẫn cần ôn."
+      },
+      "faq": [
+        ["Tôi cần những gì?", "Một điện thoại Android có Loopky 1.20 trở lên và một chiếc xe có Android Auto. Đăng nhập một lần trên điện thoại, xe sẽ dùng cùng tài khoản."],
+        ["Dùng được với bộ thẻ nào?", "Bộ thẻ đã đặt cả hai ngôn ngữ, vì Loopky cần biết dùng giọng đọc nào. Bạn có thể đặt ngôn ngữ khi sửa bộ thẻ."],
+        ["Có dùng được với iPhone không?", "Trên xe thì không. Loopky có trên iPhone nhưng không hỗ trợ CarPlay."],
+        ["Nó có giúp tôi tỉnh táo không?", "Không. Nó làm chuyến đi đơn điệu thú vị hơn, nhưng không ứng dụng nào thay được giấc ngủ. Nếu buồn ngủ, hãy dừng xe ở nơi an toàn và nghỉ."],
+        ["Dùng khi lái xe có an toàn không?", "Tính năng này được làm để chỉ cần nghe, nhưng lái xe vẫn là trên hết. Hãy chọn bộ thẻ trước khi đi, và tạm dừng khi cần tập trung hoàn toàn vào việc lái."]
+      ]
+    },
     "medical-students": {
       "title": "Thẻ ghi nhớ cho sinh viên y khoa · Loopky",
       "desc": "Thẻ ghi nhớ lặp lại ngắt quãng miễn phí cho sinh viên y. Nhập bộ thẻ Anki có hình ảnh và điền chỗ trống, học trên điện thoại hoặc máy tính bảng, chia sẻ với cả lớp.",
