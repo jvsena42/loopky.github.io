@@ -7,8 +7,8 @@
  */
 
 export const SLUGS = [
-  'anki-alternative', 'language-learning', 'medical-students', 'law-students',
-  'teachers', 'ai-flashcards', 'spaced-repetition', 'compare', 'faq',
+  'anki-alternative', 'language-learning', 'study-while-driving', 'medical-students',
+  'law-students', 'teachers', 'ai-flashcards', 'spaced-repetition', 'compare', 'faq',
 ];
 
 /* The same eleven the app and the home page ship. `dir` is the path segment,

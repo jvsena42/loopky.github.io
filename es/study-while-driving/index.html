@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudia mientras conduces con Android Auto · Loopky</title>
+<meta name="description" content="Flashcards para estudiar de oído en el coche. Loopky lee tus tarjetas en voz alta en Android Auto y respondes con los botones del coche, sin nada que leer en la pantalla.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/es/study-while-driving/">
+<link rel="alternate" hreflang="en" href="https://loopky.app/study-while-driving/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/study-while-driving/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/study-while-driving/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/study-while-driving/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/study-while-driving/">
+<link rel="alternate" hreflang="de" href="https://loopky.app/de/study-while-driving/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/study-while-driving/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/study-while-driving/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/study-while-driving/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/study-while-driving/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/study-while-driving/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/study-while-driving/">
+<link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://loopky.app/es/study-while-driving/">
+<meta property="og:title" content="Estudia mientras conduces con Android Auto · Loopky">
+<meta property="og:description" content="Flashcards para estudiar de oído en el coche. Loopky lee tus tarjetas en voz alta en Android Auto y respondes con los botones del coche, sin nada que leer en la pantalla.">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky, una app de flashcards gratis con repetición espaciada">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Estudia mientras conduces con Android Auto · Loopky">
+<meta name="twitter:description" content="Flashcards para estudiar de oído en el coche. Loopky lee tus tarjetas en voz alta en Android Auto y respondes con los botones del coche, sin nada que leer en la pantalla.">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky, una app de flashcards gratis con repetición espaciada">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/es/study-while-driving/#page",
+      "headline": "Aprende en la carretera, de oído",
+      "name": "Estudia mientras conduces con Android Auto · Loopky",
+      "description": "Flashcards para estudiar de oído en el coche. Loopky lee tus tarjetas en voz alta en Android Auto y respondes con los botones del coche, sin nada que leer en la pantalla.",
+      "url": "https://loopky.app/es/study-while-driving/",
+      "inLanguage": "es",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Estudiar mientras conduces",
+          "item": "https://loopky.app/es/study-while-driving/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/es/study-while-driving/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué necesito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un móvil Android con Loopky 1.20 o posterior y un coche con Android Auto. Inicia sesión una vez en el móvil y el coche usa la misma cuenta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué mazos funcionan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los que tienen los dos idiomas definidos, porque Loopky necesita saber qué voz usar. Puedes definirlos al editar el mazo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Funciona en el iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el coche, no. Loopky funciona en el iPhone, pero no es compatible con CarPlay."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Me mantendrá despierto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Hace más interesante un viaje monótono, pero ninguna app sustituye al sueño. Si tienes sueño, para en un lugar seguro y descansa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro usarlo mientras conduzco?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Está hecho para usarse de oído, pero la carretera es lo primero. Elige el mazo antes de salir y ponlo en pausa cuando conducir exija toda tu atención."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Ir al contenido</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">Idioma</span>
+        <select id="lang-select">
+          <option value="../../study-while-driving/" data-lang="en">English</option>
+          <option value="../../pt-br/study-while-driving/" data-lang="pt-BR">Português</option>
+          <option value="../../es/study-while-driving/" data-lang="es" selected>Español</option>
+          <option value="../../fr/study-while-driving/" data-lang="fr">Français</option>
+          <option value="../../de/study-while-driving/" data-lang="de">Deutsch</option>
+          <option value="../../it/study-while-driving/" data-lang="it">Italiano</option>
+          <option value="../../ja/study-while-driving/" data-lang="ja">日本語</option>
+          <option value="../../ko/study-while-driving/" data-lang="ko">한국어</option>
+          <option value="../../vi/study-while-driving/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/study-while-driving/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/study-while-driving/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>Descargar</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in ghero-wide">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">Estudiar mientras conduces</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Para quien conduce</p>
+      <h1>Aprende en la carretera, de oído</h1>
+      <p class="lead">Loopky lee tus tarjetas en voz alta en el coche. Respondes con los botones que ya usas para cambiar de canción. Funciona con Android Auto.</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-es.png" width="175" height="52" alt="Disponible en Google Play"></a>
+      </div>
+      <p class="fineprint">Gratis. Sin anuncios. Código abierto.</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-question.webp" width="1024" height="768" alt="Loopky reproduciendo un mazo en la pantalla del coche, con la portada y el número de pregunta" loading="eager" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat n4">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">🎧</span>
+        <h2 class="h3">Escucha</h2>
+        <p>Loopky lee la pregunta y después la respuesta.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">⏭️</span>
+        <h2 class="h3">Pulsa</h2>
+        <p>Siguiente si la sabías, Anterior si no.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">🛣️</span>
+        <h2 class="h3">La vista en la carretera</h2>
+        <p>Las palabras de la tarjeta nunca aparecen en la pantalla del coche.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-green" aria-hidden="true">🤫</span>
+        <h2 class="h3">Sin prisa</h2>
+        <p>¿Un momento difícil? No pulses nada. La tarjeta sigue pendiente.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Aprovecha los atascos</h2>
+      <p>¿El mismo atasco todos los días? Unos minutos bastan para varias tarjetas. Elige un mazo antes de salir y dale al play.</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-decks.webp" width="1024" height="768" alt="La lista de mazos de Loopky en la pantalla del coche" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>Compañía en los viajes largos</h2>
+      <p>Horas de la misma carretera aburren, y la monotonía puede dar sueño. Una pregunta por responder le da a tu mente algo que hacer. No sustituye al descanso: si tienes sueño, para y descansa.</p>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/car-answer.webp" width="800" height="1280" alt="Un mazo reproduciéndose en una pantalla vertical de coche, en la respuesta" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>Nada que leer mientras conduces</h2>
+      <p>La pantalla solo muestra el mazo y por dónde vas. La pestaña Ayuda explica qué hace cada botón: échale un vistazo antes de salir.</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-help.webp" width="1024" height="768" alt="La pestaña Ayuda en la pantalla del coche, con lo que hace cada botón" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Qué hace cada botón</h2>
+    <div class="card dtable-wrap">
+        <table class="dtable">
+          <thead><tr><th scope="col">Botón</th><th scope="col">Mientras oyes la pregunta</th><th scope="col">Después de la respuesta</th></tr></thead>
+          <tbody>
+          <tr><td>Siguiente</td><td>Oír la respuesta</td><td>La sabías</td></tr>
+          <tr><td>Siguiente, dos veces</td><td>Oír la respuesta</td><td>Fue fácil</td></tr>
+          <tr><td>Anterior</td><td>Oír la pregunta otra vez</td><td>No la sabías</td></tr>
+          <tr><td>Anterior, dos veces</td><td>Oír la pregunta otra vez</td><td>Oír la tarjeta otra vez</td></tr>
+          <tr><td>Reproducir o pausar</td><td>Pausar o continuar</td><td>Pausar o continuar</td></tr>
+          </tbody>
+        </table>
+      </div>
+    <p class="fineprint table-note">Si no pulsas nada, Loopky sigue adelante y la tarjeta queda pendiente.</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="questions">
+  <div class="wrap">
+    <h2>Preguntas</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>¿Qué necesito?</summary>
+        <p>Un móvil Android con Loopky 1.20 o posterior y un coche con Android Auto. Inicia sesión una vez en el móvil y el coche usa la misma cuenta.</p>
+      </details>
+      <details class="card">
+        <summary>¿Qué mazos funcionan?</summary>
+        <p>Los que tienen los dos idiomas definidos, porque Loopky necesita saber qué voz usar. Puedes definirlos al editar el mazo.</p>
+      </details>
+      <details class="card">
+        <summary>¿Funciona en el iPhone?</summary>
+        <p>En el coche, no. Loopky funciona en el iPhone, pero no es compatible con CarPlay.</p>
+      </details>
+      <details class="card">
+        <summary>¿Me mantendrá despierto?</summary>
+        <p>No. Hace más interesante un viaje monótono, pero ninguna app sustituye al sueño. Si tienes sueño, para en un lugar seguro y descansa.</p>
+      </details>
+      <details class="card">
+        <summary>¿Es seguro usarlo mientras conduzco?</summary>
+        <p>Está hecho para usarse de oído, pero la carretera es lo primero. Elige el mazo antes de salir y ponlo en pausa cuando conducir exija toda tu atención.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>Con unos minutos al día basta.</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-es.png" width="175" height="52" alt="Disponible en Google Play"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Más sobre Loopky</h2>
+    <nav class="guide-links" aria-label="Más sobre Loopky">
+      <a class="card" href="../../es/anki-alternative/">Si vienes de Anki<span>Trae tus mazos .apkg y olvídate de los complementos.</span></a>
+      <a class="card" href="../../es/language-learning/">Estudiantes de idiomas<span>Escucha cada palabra, repítela y no la olvides.</span></a>
+      <a class="card" href="../../es/medical-students/">Estudiantes de medicina<span>Tus mazos de la carrera, con imágenes y cloze.</span></a>
+      <a class="card" href="../../es/law-students/">Derecho y acceso a la abogacía<span>Artículos, jurisprudencia y abogacía, con IA.</span></a>
+      <a class="card" href="../../es/teachers/">Docentes y grupos de estudio<span>Publica un mazo una vez y envía un solo enlace.</span></a>
+      <a class="card" href="../../es/ai-flashcards/">Flashcards hechas con IA<span>Claude, ChatGPT o Gemini escriben el mazo por ti.</span></a>
+      <a class="card" href="../../es/spaced-repetition/">¿Qué es la repetición espaciada?<span>Cómo funciona y cómo escribir tarjetas que se quedan.</span></a>
+      <a class="card" href="../../es/compare/">¿Loopky, Anki o Quizlet?<span>Qué app de flashcards encaja con cada estudiante.</span></a>
+      <a class="card" href="../../es/faq/">Preguntas y respuestas<span>Precio, plataformas, privacidad, Anki y acceso.</span></a>
+      <a class="card" href="../../es/oposiciones/">Oposiciones<span>El temario, la ley y los fallos del test, en tarjetas.</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">Inicio</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">Código fuente</a>
+      <a href="../../learn-english/">Aprende inglés</a>
+      <a href="../../privacy/">Privacidad</a>
+      <a href="../../terms/">Términos</a>
+      <a href="../../support/">Soporte</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">Hecho sobre Pubky. Licencia MIT.</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+</script>
+</body>
+</html>

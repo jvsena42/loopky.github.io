@@ -154,6 +154,49 @@ Duolingo teaches a fixed course. Loopky is a flashcards app: you choose or build
 Yes. Free, no ads, and open source.
 
 
+## Study while driving, by ear, with Android Auto
+
+Source: https://loopky.app/study-while-driving/
+
+Loopky reads your cards aloud in the car, and you answer with the buttons you already use to change songs. It needs an Android phone with Loopky 1.20 or later and a car with Android Auto.
+
+### What it is for
+
+- **Traffic jams.** A few minutes in the same queue are enough for some cards. Pick a deck before you set off and press play.
+- **Long trips.** Hours of the same road get dull, and a dull drive can make you sleepy. A question to answer gives your mind something to do. It does not replace rest: a sleepy driver should stop and take a break.
+- **Eyes on the road.** The car's screen shows the deck, its cover and how far along you are ("Question 3 of 12"), never the words on the card, so there is nothing to read.
+
+### What each button does
+
+| Button | While you hear the question | After the answer |
+|---|---|---|
+| Next | Hear the answer | You knew it (Good) |
+| Next, twice | Hear the answer | It was easy (Easy) |
+| Previous | Hear the question again | You didn't know it (Again) |
+| Previous, twice | Hear the question again | Hear the card again |
+| Play or pause | Pause, or carry on | Pause, or carry on |
+
+Hard is a button on the car's screen. If you press nothing, Loopky reads the answer, moves on and leaves the card due: silence is never a grade. While paused, Next and Previous only carry on. The same list is in the Help tab on the car's screen, and on the phone under Settings → Study while driving.
+
+### Good to know
+
+- **Which decks work:** decks with both languages set, because Loopky has to know which voice to use. Set them when editing a deck. A card with a side that has no words, or a very long one, is left for the phone.
+- **One direction:** a deck set to study both directions is asked front to back only in the car.
+- **No speaking:** the car does not listen to your answer. You say it to yourself and press a button.
+- **Account:** sign in on the phone once; the car uses the same account and the same review schedule.
+
+### Questions
+
+**Does it work on iPhone?**
+Not in the car. Loopky runs on iPhone, but it does not support CarPlay.
+
+**Will it keep me awake?**
+No. It makes a dull drive more interesting, but no app replaces sleep. If you are sleepy, stop somewhere safe and rest.
+
+**Is it safe to use while driving?**
+It is made to be used by ear, but the road comes first. Choose the deck before you leave, and pause whenever driving needs all your attention.
+
+
 ## Spaced repetition flashcards for med school, on your phone
 
 Source: https://loopky.app/medical-students/
@@ -581,6 +624,9 @@ Fixed intervals per grade button. Again brings a card back within 10 minutes; Ha
 
 **Can it read cards aloud and check pronunciation?**
 Yes. Language decks use your phone's text to speech in 35 languages and variants, and Speak mode grades what you say with the device's speech recognition. [Details](https://loopky.app/language-learning/).
+
+**Can I study in the car?**
+Yes, with Android Auto and Loopky 1.20 or later. Cards are read aloud and answered with the car's buttons. There is no CarPlay version. [Details](https://loopky.app/study-while-driving/).
 
 **Can I share decks?**
 Yes. Publish a deck and share its link. Others can follow it or clone their own copy. The Discover tab lists published decks by topic. [Sharing with a class](https://loopky.app/teachers/).

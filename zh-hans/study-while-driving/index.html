@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>用 Android Auto 开车时学习 · Loopky</title>
+<meta name="description" content="在车里用耳朵学的记忆卡。Loopky 在 Android Auto 中朗读卡片，你用车上的按键作答，屏幕上没有需要读的内容。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/zh-hans/study-while-driving/">
+<link rel="alternate" hreflang="en" href="https://loopky.app/study-while-driving/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/study-while-driving/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/study-while-driving/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/study-while-driving/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/study-while-driving/">
+<link rel="alternate" hreflang="de" href="https://loopky.app/de/study-while-driving/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/study-while-driving/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/study-while-driving/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/study-while-driving/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/study-while-driving/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/study-while-driving/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/study-while-driving/">
+<link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://loopky.app/zh-hans/study-while-driving/">
+<meta property="og:title" content="用 Android Auto 开车时学习 · Loopky">
+<meta property="og:description" content="在车里用耳朵学的记忆卡。Loopky 在 Android Auto 中朗读卡片，你用车上的按键作答，屏幕上没有需要读的内容。">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="用 Android Auto 开车时学习 · Loopky">
+<meta name="twitter:description" content="在车里用耳朵学的记忆卡。Loopky 在 Android Auto 中朗读卡片，你用车上的按键作答，屏幕上没有需要读的内容。">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/zh-hans/study-while-driving/#page",
+      "headline": "在路上，用耳朵学",
+      "name": "用 Android Auto 开车时学习 · Loopky",
+      "description": "在车里用耳朵学的记忆卡。Loopky 在 Android Auto 中朗读卡片，你用车上的按键作答，屏幕上没有需要读的内容。",
+      "url": "https://loopky.app/zh-hans/study-while-driving/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "开车时学习",
+          "item": "https://loopky.app/zh-hans/study-while-driving/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/zh-hans/study-while-driving/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "需要准备什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "一部装有 Loopky 1.20 或更高版本的 Android 手机，以及支持 Android Auto 的车。在手机上登录一次，车里使用同一个账户。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "哪些卡组可以用？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "两面都设置了语言的卡组，因为 Loopky 需要知道用哪种声音朗读。你可以在编辑卡组时设置语言。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "iPhone 可以用吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在车里不行。Loopky 有 iPhone 版，但不支持 CarPlay。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "它能让我保持清醒吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。它能让单调的路程更有意思，但没有应用能代替睡眠。如果困了，请在安全的地方停车休息。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开车时使用安全吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "它是为用耳朵听而设计的，但行车安全永远第一。请在出发前选好卡组，需要专心开车时请暂停。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">语言</span>
+        <select id="lang-select">
+          <option value="../../study-while-driving/" data-lang="en">English</option>
+          <option value="../../pt-br/study-while-driving/" data-lang="pt-BR">Português</option>
+          <option value="../../es/study-while-driving/" data-lang="es">Español</option>
+          <option value="../../fr/study-while-driving/" data-lang="fr">Français</option>
+          <option value="../../de/study-while-driving/" data-lang="de">Deutsch</option>
+          <option value="../../it/study-while-driving/" data-lang="it">Italiano</option>
+          <option value="../../ja/study-while-driving/" data-lang="ja">日本語</option>
+          <option value="../../ko/study-while-driving/" data-lang="ko">한국어</option>
+          <option value="../../vi/study-while-driving/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/study-while-driving/" data-lang="zh-Hans" selected>简体中文</option>
+          <option value="../../zh-hant/study-while-driving/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>获取应用</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in ghero-wide">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">开车时学习</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">给开车的人</p>
+      <h1>在路上，用耳朵学</h1>
+      <p class="lead">Loopky 在车里朗读你的卡片。你用平时切歌的按键作答。支持 Android Auto。</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hans.png" width="175" height="52" alt="去商店下载 Google Play"></a>
+      </div>
+      <p class="fineprint">免费。没有广告。开源。</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-question.webp" width="1024" height="768" alt="Loopky 在车载屏幕上播放卡组，显示卡组封面和问题序号" loading="eager" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat n4">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">🎧</span>
+        <h2 class="h3">听</h2>
+        <p>Loopky 先读问题，再读答案。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">⏭️</span>
+        <h2 class="h3">按</h2>
+        <p>记得就按「下一首」，不记得就按「上一首」。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">🛣️</span>
+        <h2 class="h3">眼睛看路</h2>
+        <p>卡片上的文字不会出现在车载屏幕上。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-green" aria-hidden="true">🤫</span>
+        <h2 class="h3">不用着急</h2>
+        <p>路况复杂？什么都不用按，卡片仍会等你复习。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>让堵车时间有用</h2>
+      <p>每天都堵在同一段路上？几分钟就够学几张卡片。出发前选好卡组，按下播放即可。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-decks.webp" width="1024" height="768" alt="车载屏幕上的 Loopky 卡组列表" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-rev">
+    <div class="split-copy">
+      <h2>长途路上的陪伴</h2>
+      <p>几个小时都是同样的路，很单调，也容易犯困。回答问题能让大脑有事可做。但它不能代替休息：如果困了，请停车休息。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot" src="../../assets/img/guides/car-answer.webp" width="800" height="1280" alt="竖向车载屏幕上正在播放的卡组，处于答案阶段" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split">
+    <div class="split-copy">
+      <h2>开车时没有要读的内容</h2>
+      <p>屏幕上只显示卡组和进度。「帮助」标签页列出了每个按键的作用，出发前看一眼就好。</p>
+    </div>
+    <div class="split-art">
+      <img class="shot shot-tablet" src="../../assets/img/guides/car-help.webp" width="1024" height="768" alt="车载屏幕上的帮助标签页，列出每个按键的作用" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>每个按键的作用</h2>
+    <div class="card dtable-wrap">
+        <table class="dtable">
+          <thead><tr><th scope="col">按钮</th><th scope="col">听问题时</th><th scope="col">听完答案后</th></tr></thead>
+          <tbody>
+          <tr><td>下一首</td><td>听答案</td><td>你答对了</td></tr>
+          <tr><td>连按两次下一首</td><td>听答案</td><td>很简单</td></tr>
+          <tr><td>上一首</td><td>再听一遍问题</td><td>你没答对</td></tr>
+          <tr><td>连按两次上一首</td><td>再听一遍问题</td><td>再听一遍卡片</td></tr>
+          <tr><td>播放或暂停</td><td>暂停或继续</td><td>暂停或继续</td></tr>
+          </tbody>
+        </table>
+      </div>
+    <p class="fineprint table-note">如果你什么都不按，Loopky 会继续下一张，这张卡片仍然待复习。</p>
+  </div>
+</section>
+
+<section class="section section-alt" id="questions">
+  <div class="wrap">
+    <h2>常见问题</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>需要准备什么？</summary>
+        <p>一部装有 Loopky 1.20 或更高版本的 Android 手机，以及支持 Android Auto 的车。在手机上登录一次，车里使用同一个账户。</p>
+      </details>
+      <details class="card">
+        <summary>哪些卡组可以用？</summary>
+        <p>两面都设置了语言的卡组，因为 Loopky 需要知道用哪种声音朗读。你可以在编辑卡组时设置语言。</p>
+      </details>
+      <details class="card">
+        <summary>iPhone 可以用吗？</summary>
+        <p>在车里不行。Loopky 有 iPhone 版，但不支持 CarPlay。</p>
+      </details>
+      <details class="card">
+        <summary>它能让我保持清醒吗？</summary>
+        <p>不能。它能让单调的路程更有意思，但没有应用能代替睡眠。如果困了，请在安全的地方停车休息。</p>
+      </details>
+      <details class="card">
+        <summary>开车时使用安全吗？</summary>
+        <p>它是为用耳朵听而设计的，但行车安全永远第一。请在出发前选好卡组，需要专心开车时请暂停。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>每天几分钟就够了。</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hans.png" width="175" height="52" alt="去商店下载 Google Play"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>更多关于 Loopky</h2>
+    <nav class="guide-links" aria-label="更多关于 Loopky">
+      <a class="card" href="../../zh-hans/anki-alternative/">从 Anki 转过来<span>带上你的 .apkg 卡组，不再需要插件。</span></a>
+      <a class="card" href="../../zh-hans/language-learning/">语言学习者<span>听每个词，跟着说，牢牢记住。</span></a>
+      <a class="card" href="../../zh-hans/medical-students/">医学生<span>你的医学院卡组，图片和填空都在。</span></a>
+      <a class="card" href="../../zh-hans/law-students/">法学生与法考<span>法条、案例和法考，用 AI 做卡。</span></a>
+      <a class="card" href="../../zh-hans/teachers/">老师和学习小组<span>发布一次卡组，发一个链接。</span></a>
+      <a class="card" href="../../zh-hans/ai-flashcards/">AI 制作的记忆卡<span>让 Claude、ChatGPT 或 Gemini 替你写卡组。</span></a>
+      <a class="card" href="../../zh-hans/spaced-repetition/">什么是间隔重复？<span>原理是什么，以及如何写出记得住的卡片。</span></a>
+      <a class="card" href="../../zh-hans/compare/">Loopky、Anki 还是 Quizlet？<span>哪个记忆卡应用适合哪类学习者。</span></a>
+      <a class="card" href="../../zh-hans/faq/">问题与解答<span>价格、平台、隐私、Anki 和登录。</span></a>
+      <a class="card" href="../../zh-hans/gongwuyuan-kaoshi/">公务员考试<span>法条、常识和错题，都变成卡片。</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">首页</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">源代码</a>
+      <a href="../../learn-english/zh-hans/">学英语</a>
+      <a href="../../privacy/">隐私</a>
+      <a href="../../terms/">条款</a>
+      <a href="../../support/">支持</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">基于 Pubky 构建。MIT 许可。</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+</script>
+</body>
+</html>

@@ -98,6 +98,71 @@
         ["In cosa è diverso da Duolingo?", "Duolingo insegna un corso fisso. In Loopky scegli o crei tu i mazzi, e la ripetizione dilazionata decide quando torna ogni carta."]
       ]
     },
+    "study-while-driving": {
+      "title": "Studiare mentre guidi con Android Auto · Loopky",
+      "desc": "Flashcard da studiare a orecchio in auto. Loopky legge le carte ad alta voce in Android Auto e tu rispondi con i pulsanti dell’auto, senza niente da leggere sullo schermo.",
+      "crumb": "Studiare mentre guidi",
+      "card": "Studiare mentre guidi",
+      "blurb": "Carte lette ad alta voce in auto, a cui rispondi con i suoi pulsanti.",
+      "eyebrow": "Per chi guida",
+      "h1": "Impara in viaggio, a orecchio",
+      "lead": "Loopky legge le tue carte ad alta voce in auto. Rispondi con i pulsanti che usi già per cambiare canzone. Funziona con Android Auto.",
+      "heroAlt": "Loopky riproduce un mazzo sullo schermo di un’auto, con la copertina e il numero della domanda",
+      "features": [
+        {
+          "t": "Ascolta",
+          "d": "Loopky legge la domanda, poi la risposta."
+        },
+        {
+          "t": "Premi",
+          "d": "Avanti se la sapevi, Indietro se non la sapevi."
+        },
+        {
+          "t": "Occhi sulla strada",
+          "d": "Le parole della carta non compaiono mai sullo schermo dell’auto."
+        },
+        {
+          "t": "Senza fretta",
+          "d": "Un momento delicato? Non premere niente. La carta resta da ripassare."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Sfrutta il traffico",
+          "p": "Ogni giorno la stessa coda? Bastano pochi minuti per qualche carta. Scegli un mazzo prima di partire e avvia la riproduzione.",
+          "alt": "L’elenco dei mazzi di Loopky sullo schermo di un’auto"
+        },
+        {
+          "h": "Compagnia nei viaggi lunghi",
+          "p": "Ore sulla stessa strada annoiano, e la monotonia può far venire sonno. Una domanda a cui rispondere tiene occupata la mente. Non sostituisce il riposo: se hai sonno, fermati e fai una pausa.",
+          "alt": "Un mazzo in riproduzione su uno schermo verticale, alla risposta"
+        },
+        {
+          "h": "Niente da leggere mentre guidi",
+          "p": "Lo schermo mostra solo il mazzo e a che punto sei. La scheda Aiuto elenca cosa fa ogni pulsante: dai un’occhiata prima di partire.",
+          "alt": "La scheda Aiuto sullo schermo di un’auto, con la funzione di ogni pulsante"
+        }
+      ],
+      "table": {
+        "h": "Cosa fa ogni pulsante",
+        "head": ["Pulsante", "Mentre senti la domanda", "Dopo la risposta"],
+        "rows": [
+          ["Avanti", "Senti la risposta", "La sapevi"],
+          ["Avanti, due volte", "Senti la risposta", "Era facile"],
+          ["Indietro", "Risenti la domanda", "Non la sapevi"],
+          ["Indietro, due volte", "Risenti la domanda", "Risenti la carta"],
+          ["Play o pausa", "Metti in pausa o riprendi", "Metti in pausa o riprendi"]
+        ],
+        "note": "Se non premi nulla, Loopky va avanti e la carta resta da ripassare."
+      },
+      "faq": [
+        ["Di cosa ho bisogno?", "Un telefono Android con Loopky 1.20 o successivo e un’auto con Android Auto. Accedi una volta sul telefono e l’auto usa lo stesso account."],
+        ["Quali mazzi funzionano?", "Quelli con entrambe le lingue impostate, perché Loopky deve sapere quale voce usare. Puoi impostarle quando modifichi il mazzo."],
+        ["Funziona su iPhone?", "In auto no. Loopky c’è per iPhone, ma non supporta CarPlay."],
+        ["Mi terrà sveglio?", "No. Rende più interessante un viaggio monotono, ma nessuna app sostituisce il sonno. Se hai sonno, fermati in un posto sicuro e riposa."],
+        ["È sicuro mentre guido?", "È pensato per essere usato a orecchio, ma la strada viene prima. Scegli il mazzo prima di partire e metti in pausa quando la guida richiede tutta la tua attenzione."]
+      ]
+    },
     "medical-students": {
       "title": "Flashcard per studenti di medicina · Loopky",
       "desc": "Flashcard gratuite con ripetizione dilazionata per studenti di medicina. Importa i mazzi Anki con immagini e cloze, studia su telefono o tablet, condividi con il corso.",

@@ -46,8 +46,8 @@ const APP_STORE = 'https://apps.apple.com/app/id6818114611';
 /* The stores' own badges, one per language in assets/img/badges/ — both stores' guidelines
    ask for their artwork rather than a button of ours. Their alt text is the badge's words. */
 const badges = (prefix, code, playAlt, iosAlt) =>
-  `<a class="store-badge" href="${PLAY}"><img src="${prefix}assets/img/badges/google-play-${code}.png" width="175" height="52" alt="${esc(playAlt)}"></a>
-        <a class="store-badge" href="${APP_STORE}"><img src="${prefix}assets/img/badges/app-store-${code}.svg" width="156" height="52" alt="${esc(iosAlt)}"></a>`;
+  `<a class="store-badge" href="${PLAY}"><img src="${prefix}assets/img/badges/google-play-${code}.png" width="175" height="52" alt="${esc(playAlt)}"></a>${iosAlt ? `
+        <a class="store-badge" href="${APP_STORE}"><img src="${prefix}assets/img/badges/app-store-${code}.svg" width="156" height="52" alt="${esc(iosAlt)}"></a>` : ''}`;
 const GH = 'https://github.com/jvsena42/loopky';
 const SLOGAN = 'Learn anything, remember everything.';
 
@@ -66,6 +66,10 @@ const { AI_PROMPT, I18N, IDEAS, aiPrompt, AI_APPS, aiAppUrl } = new Function(rea
    carries its own height. */
 const P = (img) => ({ img: `guides/${img}.webp`, w: 540, h: 1200, iosH: 1200, kind: 'phone' });
 const T = (img, iosH = 960) => ({ img: `guides/${img}.webp`, w: 1280, h: 800, iosH, kind: 'tablet' });
+/* The car's own screen. Android Auto only, so there is no `-ios` twin and Apple devices
+   see the same picture. */
+const C = (img) => ({ img: `guides/${img}.webp`, w: 1024, h: 768, kind: 'tablet' });
+const C_TALL = (img) => ({ img: `guides/${img}.webp`, w: 800, h: 1280, kind: 'phone' });
 const HOME_PHONE = { img: 'shot-today.webp', w: 540, h: 1200, iosH: 1200, kind: 'phone' };
 
 const TERM_IMPORT = [
@@ -105,6 +109,11 @@ const LAYOUT = {
   'language-learning': {
     hero: P('phone-study'), icons: ['🔊', '🎙️', '⌨️', '🔁'],
     sections: [P('phone-answer'), P('phone-paste'), T('tablet-discover')],
+  },
+  'study-while-driving': {
+    hero: C('car-question'), icons: ['🎧', '⏭️', '🛣️', '🤫'],
+    sections: [C('car-decks'), C_TALL('car-answer'), C('car-help')],
+    published: '2026-12-25', androidOnly: true,
   },
   'medical-students': {
     hero: T('tablet-deck'), icons: ['🖼️', '⏱️', '🤖', '👥'],
@@ -182,9 +191,11 @@ const url = (locale, slug) => SITE + guidePath(locale, slug);
 function img(block, alt, prefix, eager) {
   const cls = block.kind === 'tablet' ? 'shot shot-tablet' : 'shot';
   const src = `${prefix}assets/img/${block.img}`;
-  return `<img class="${cls}" src="${src}" data-ios-src="${src.replace('.webp', '-ios.webp')}" ` +
-    `data-ios-height="${block.iosH}" width="${block.w}" height="${block.h}" ` +
-    `alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async"><script>iosShots()</script>`;
+  const ios = block.iosH
+    ? `data-ios-src="${src.replace('.webp', '-ios.webp')}" data-ios-height="${block.iosH}" ` : '';
+  return `<img class="${cls}" src="${src}" ${ios}width="${block.w}" height="${block.h}" ` +
+    `alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async">` +
+    (ios ? '<script>iosShots()</script>' : '');
 }
 
 /* An iPhone, an iPad or a Mac sees the iOS app, the same test as the home page's hero.
@@ -296,7 +307,7 @@ function page(locale, slug) {
       '@id': self + '#page',
       headline: p.h1, name: p.title, description: p.desc, url: self,
       inLanguage: locale.code,
-      datePublished: local?.group.published ?? '2026-09-26', dateModified: DATE_TOKEN,
+      datePublished: local?.group.published ?? L.published ?? '2026-09-26', dateModified: DATE_TOKEN,
       image: SITE + 'assets/img/og.png',
       author: { '@type': 'Person', name: 'João Victor Sena', url: 'https://github.com/jvsena42' },
       publisher: { '@id': SITE + '#org' },
@@ -505,7 +516,7 @@ ${ld}
       <h1>${esc(p.h1)}</h1>
       <p class="lead">${esc(p.lead)}</p>
       <div class="cta-row">
-        ${badges(prefix, locale.code, ui.play, ui.ios)}
+        ${badges(prefix, locale.code, ui.play, L.androidOnly ? null : ui.ios)}
       </div>
       <p class="fineprint">${esc(ui.free)}</p>
     </div>
@@ -522,7 +533,7 @@ ${blocks.join('\n\n')}
     <h2>${SLOGAN}</h2>
     <p>${esc(ui.ctaSub)}</p>
     <div class="cta-row center">
-      ${badges(prefix, locale.code, ui.play, ui.ios)}
+      ${badges(prefix, locale.code, ui.play, L.androidOnly ? null : ui.ios)}
     </div>
   </div>
 </section>

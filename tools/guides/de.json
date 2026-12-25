@@ -216,6 +216,71 @@
         ]
       ]
     },
+    "study-while-driving": {
+      "title": "Beim Fahren lernen mit Android Auto · Loopky",
+      "desc": "Karteikarten zum Hören im Auto. Loopky liest deine Karten in Android Auto vor, und du antwortest mit den Tasten im Auto. Auf dem Bildschirm gibt es nichts zu lesen.",
+      "crumb": "Beim Fahren lernen",
+      "card": "Beim Fahren lernen",
+      "blurb": "Karten im Auto vorgelesen, beantwortet mit den Tasten im Auto.",
+      "eyebrow": "Für alle, die Auto fahren",
+      "h1": "Unterwegs lernen, nur mit den Ohren",
+      "lead": "Loopky liest dir deine Karten im Auto vor. Du antwortest mit den Tasten, mit denen du sonst Lieder wechselst. Funktioniert mit Android Auto.",
+      "heroAlt": "Loopky spielt einen Stapel auf dem Bildschirm eines Autos ab, mit Titelbild und Nummer der Frage",
+      "features": [
+        {
+          "t": "Hören",
+          "d": "Loopky liest die Frage vor, dann die Antwort."
+        },
+        {
+          "t": "Drücken",
+          "d": "Weiter, wenn du es wusstest, Zurück, wenn nicht."
+        },
+        {
+          "t": "Augen auf der Straße",
+          "d": "Die Wörter der Karte stehen nie auf dem Bildschirm im Auto."
+        },
+        {
+          "t": "Kein Druck",
+          "d": "Gerade viel los? Drück nichts. Die Karte bleibt fällig."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Mach etwas aus dem Stau",
+          "p": "Jeden Tag derselbe Stau? Ein paar Minuten reichen für einige Karten. Wähle vor der Abfahrt einen Stapel und starte die Wiedergabe.",
+          "alt": "Die Stapelliste von Loopky auf dem Bildschirm eines Autos"
+        },
+        {
+          "h": "Gesellschaft auf langen Fahrten",
+          "p": "Stundenlang dieselbe Straße ist eintönig, und Eintönigkeit kann müde machen. Eine Frage gibt deinem Kopf etwas zu tun. Eine Pause ersetzt das nicht: Wenn du müde bist, halte an und ruh dich aus.",
+          "alt": "Ein Stapel auf einem hochformatigen Autobildschirm, bei der Antwort"
+        },
+        {
+          "h": "Nichts zu lesen beim Fahren",
+          "p": "Der Bildschirm zeigt nur den Stapel und wie weit du bist. Unter Hilfe steht, was jede Taste macht. Schau es dir vor der Abfahrt an.",
+          "alt": "Die Hilfe auf dem Bildschirm eines Autos, mit der Funktion jeder Taste"
+        }
+      ],
+      "table": {
+        "h": "Was jede Taste macht",
+        "head": ["Button", "Während du die Frage hörst", "Nach der Antwort"],
+        "rows": [
+          ["Weiter", "Antwort hören", "Du wusstest es"],
+          ["Zweimal Weiter", "Antwort hören", "Es war leicht"],
+          ["Zurück", "Frage noch einmal hören", "Du wusstest es nicht"],
+          ["Zweimal Zurück", "Frage noch einmal hören", "Karte noch einmal hören"],
+          ["Play oder Pause", "Pausieren oder fortsetzen", "Pausieren oder fortsetzen"]
+        ],
+        "note": "Wenn du nichts drückst, macht Loopky weiter und die Karte bleibt fällig."
+      },
+      "faq": [
+        ["Was brauche ich?", "Ein Android-Handy mit Loopky 1.20 oder neuer und ein Auto mit Android Auto. Melde dich einmal auf dem Handy an, das Auto nutzt dasselbe Konto."],
+        ["Welche Stapel funktionieren?", "Stapel, bei denen beide Sprachen festgelegt sind, denn Loopky muss wissen, welche Stimme es nehmen soll. Du legst sie beim Bearbeiten des Stapels fest."],
+        ["Geht das mit dem iPhone?", "Im Auto nicht. Loopky läuft auf dem iPhone, unterstützt aber kein CarPlay."],
+        ["Hält es mich wach?", "Nein. Es macht eine eintönige Fahrt interessanter, aber keine App ersetzt Schlaf. Wenn du müde bist, halte an einem sicheren Ort an und ruh dich aus."],
+        ["Ist das beim Fahren sicher?", "Es ist zum Hören gemacht, aber die Straße geht vor. Wähle den Stapel vor der Abfahrt und drück auf Pause, sobald das Fahren deine ganze Aufmerksamkeit braucht."]
+      ]
+    },
     "medical-students": {
       "title": "Karteikarten fürs Medizinstudium · Loopky",
       "desc": "Kostenlose Karteikarten mit verteilter Wiederholung fürs Medizinstudium. Importiere Anki-Stapel mit Bildern und Lückentext und teile sie mit deinem Semester.",
