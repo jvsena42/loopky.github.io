@@ -289,6 +289,9 @@ Each page prints the 200 most common words and the opening phrases of its big de
 read from `tools/deck-samples.json`. Somebody who searches for what English words mean
 in Oromo wants that list, not a description of it.
 
+The flags in the language list are from [circle-flags](https://github.com/HatScripts/circle-flags)
+(MIT, licence in `assets/img/flags/`). A new language needs its `flag` file there.
+
 ## Deck pages
 
 `/decks/` lists the decks chosen in `tools/public-decks.mjs`, and each has a page of its

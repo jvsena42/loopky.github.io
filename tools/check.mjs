@@ -391,6 +391,9 @@ for (const [page, src] of Object.entries(decks)) {
   if ((src.match(/<h1[\s>]/g) ?? []).length !== 1) fail(`${page} should have exactly one <h1>`);
   if (page !== DECK_FILES[0] && (src.match(/<li><b/g) ?? []).length < 20) fail(`${page} prints fewer than 20 cards; run node tools/fetch-decks.mjs`);
 }
+for (const l of LANGS) {
+  if (!existsSync(new URL(`../assets/img/flags/${l.flag}.svg`, import.meta.url))) fail(`assets/img/flags/${l.flag}.svg is missing; tools/learn-english.mjs names it for ${l.en}`);
+}
 /* A deck whose language has no entry in LANGS gets no page, which is easy to miss. */
 for (const d of snapshot.decks) {
   const front = String(d.front_lang || '').split('-')[0].toLowerCase();

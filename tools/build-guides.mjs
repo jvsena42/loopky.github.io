@@ -735,6 +735,11 @@ function homePage(locale) {
 const snapshot = JSON.parse(read(DECKS_FILE));
 const LEARN = builtLangs(snapshot);
 const learnUrl = (l) => SITE + (l ? learnPath(l) : HUB);
+/* Images and not emoji: Windows draws a flag emoji as two letters. The alt is empty
+   because the language's name is right beside it. */
+const flag = (l, prefix) =>
+  `<img class="flag" src="${prefix}assets/img/flags/${l.flag}.svg" width="32" height="32" alt="" loading="lazy" decoding="async">`;
+
 /* Where a page in one of the site's own languages sends someone who wants English:
    their language's page when it has one, the hub otherwise. */
 const learnHref = (locale) => {
@@ -994,7 +999,7 @@ function learnHub() {
   <div class="wrap">
     <h2>Choose your language</h2>
     <nav class="guide-links" aria-label="Choose your language">
-${LEARN.map((l) => `      <a class="card" href="${l.dir}/" hreflang="${l.code}"><bdi lang="${l.code}">${esc(l.name)}</bdi><span>${esc(l.en)}</span></a>`).join('\n')}
+${LEARN.map((l) => `      <a class="card flagged" href="${l.dir}/" hreflang="${l.code}">${flag(l, '../')}<bdi lang="${l.code}">${esc(l.name)}</bdi><span>${esc(l.en)}</span></a>`).join('\n')}
     </nav>
   </div>
 </section>`;
@@ -1143,7 +1148,7 @@ ${deckLinks(DECK_PAGES.filter((d) => d.lang === code), prefix)}
   <div class="wrap">
     <h2>Learn English in your own language</h2>
     <nav class="guide-links" aria-label="Learn English in your own language">
-${LEARN.map((l) => `      <a class="card" href="${prefix}${learnPath(l)}" hreflang="${l.code}"><bdi lang="${l.code}">${esc(l.name)}</bdi><span>${esc(l.en)}</span></a>`).join('\n')}
+${LEARN.map((l) => `      <a class="card flagged" href="${prefix}${learnPath(l)}" hreflang="${l.code}">${flag(l, prefix)}<bdi lang="${l.code}">${esc(l.name)}</bdi><span>${esc(l.en)}</span></a>`).join('\n')}
     </nav>
   </div>
 </section>`;
