@@ -658,7 +658,7 @@
         }
       ],
       "promptH": "ChatGPT, Gemini e outros: use o prompt",
-      "promptP": "Cole isto na sua IA e preencha o tema ou anexe um arquivo. Você aprova o login no celular.",
+      "promptP": "Escolha uma ideia ou escreva seu pedido, copie o prompt e cole na sua IA. Lá você pode anexar um arquivo. Você aprova o login no celular.",
       "sections": [
         {
           "h": "Flashcards no Claude em três passos",

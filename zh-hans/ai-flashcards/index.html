@@ -281,7 +281,7 @@ function iosShots() {
   <div class="wrap split">
     <div class="split-copy">
       <h2>ChatGPT、Gemini 等其他 AI：使用提示词</h2>
-      <p>把这段粘贴给你的 AI，填上主题或附上文件。登录由你在手机上确认。</p>
+      <p>选一个想法或写下你的要求，复制提示词并粘贴到你的 AI 里。你可以在那里附上文件。登录在手机上批准。</p>
     </div>
     <div class="split-art">
       <div class="cli-box">
@@ -289,10 +289,26 @@ function iosShots() {
           <span>给 AI 的提示词</span>
           <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="已复制">复制</button>
         </div>
-        <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
+        <div class="cli-body">
+          <p class="cli-label">从一个点子开始</p>
+          <div class="ideas" id="ideas">
+            <button type="button" class="idea" data-idea="anime" data-ask="用《火影忍者》第一季做一个日语卡组，40 个单词和句子。正面是日文，背面是读音和意思。" aria-pressed="true"><span aria-hidden="true">🍥</span> <span>动漫</span></button>
+            <button type="button" class="idea" data-idea="series" data-ask="用《老友记》第一季做一个英语卡组：角色们常用的 30 个俚语和表达，每个附上原台词。" aria-pressed="false"><span aria-hidden="true">📺</span> <span>美剧</span></button>
+            <button type="button" class="idea" data-idea="playlist" data-ask="用我 Spotify 歌单里的歌词做卡组：&lt;粘贴链接&gt;。挑出最有用的 40 个词，附上翻译和出处歌曲。如果打不开链接，就问我要歌曲列表。" aria-pressed="false"><span aria-hidden="true">🎧</span> <span>Spotify 歌单</span></button>
+            <button type="button" class="idea" data-idea="interview" data-ask="我下周要面试 &lt;公司&gt; 的 &lt;职位&gt;。做 25 张卡：正面是可能被问到的问题，背面是简短的回答要点，再加上公司的关键信息。" aria-pressed="false"><span aria-hidden="true">💼</span> <span>求职面试</span></button>
+            <button type="button" class="idea" data-idea="trip" data-ask="我三周后去日本。做 50 句餐厅、火车、酒店和闲聊用的日语，带语音，方便我听和练口语。" aria-pressed="false"><span aria-hidden="true">✈️</span> <span>出国旅行</span></button>
+            <button type="button" class="idea" data-idea="notes" data-ask="把我的笔记做成卡片，一张卡一个知识点，正面是问题，背面是简短答案。笔记在这里：&lt;粘贴笔记&gt;" aria-pressed="false"><span aria-hidden="true">📝</span> <span>课堂笔记</span></button>
+          </div>
+          <label class="cli-label" for="ai-ask">你的请求</label>
+          <textarea id="ai-ask" class="cli-ask" rows="4">用《火影忍者》第一季做一个日语卡组，40 个单词和句子。正面是日文，背面是读音和意思。</textarea>
+          <p class="cli-hint">复制时会带上安装步骤，AI 会安装 Loopky、写好卡片并发布卡组。</p>
+        </div>
+        <details class="cli-full">
+          <summary>查看完整提示词</summary>
+          <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
 
-Topic: &lt;WHAT I WANT TO LEARN&gt;
-Cards: &lt;HOW MANY&gt;
+What I want:
+用《火影忍者》第一季做一个日语卡组，40 个单词和句子。正面是日文，背面是读音和意思。
 
 Use the loopky skill from the Loopky plugin for Claude Code. It installs with:
    /plugin marketplace add jvsena42/loopky
@@ -301,11 +317,12 @@ Not installed? Read the skill and follow it:
    https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md
    Its CLI installer is published with each release:
    https://github.com/jvsena42/loopky/releases/latest/download/install.sh</code></pre>
+        </details>
         <div class="cli-open">
           <span>在 AI 中打开</span>
-          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0ATopic%3A%20%3CWHAT%20I%20WANT%20TO%20LEARN%3E%0ACards%3A%20%3CHOW%20MANY%3E%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
+          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%E7%94%A8%E3%80%8A%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E3%80%8B%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%81%9A%E4%B8%80%E4%B8%AA%E6%97%A5%E8%AF%AD%E5%8D%A1%E7%BB%84%EF%BC%8C40%20%E4%B8%AA%E5%8D%95%E8%AF%8D%E5%92%8C%E5%8F%A5%E5%AD%90%E3%80%82%E6%AD%A3%E9%9D%A2%E6%98%AF%E6%97%A5%E6%96%87%EF%BC%8C%E8%83%8C%E9%9D%A2%E6%98%AF%E8%AF%BB%E9%9F%B3%E5%92%8C%E6%84%8F%E6%80%9D%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
           <a class="ai-app" data-ai="codex" href="https://chatgpt.com/codex" target="_blank" rel="noopener" title="Codex"><img src="../../assets/img/ai/codex.svg" alt="Codex" width="22" height="22"></a>
-          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0ATopic%3A%20%3CWHAT%20I%20WANT%20TO%20LEARN%3E%0ACards%3A%20%3CHOW%20MANY%3E%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
+          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0A%E7%94%A8%E3%80%8A%E7%81%AB%E5%BD%B1%E5%BF%8D%E8%80%85%E3%80%8B%E7%AC%AC%E4%B8%80%E5%AD%A3%E5%81%9A%E4%B8%80%E4%B8%AA%E6%97%A5%E8%AF%AD%E5%8D%A1%E7%BB%84%EF%BC%8C40%20%E4%B8%AA%E5%8D%95%E8%AF%8D%E5%92%8C%E5%8F%A5%E5%AD%90%E3%80%82%E6%AD%A3%E9%9D%A2%E6%98%AF%E6%97%A5%E6%96%87%EF%BC%8C%E8%83%8C%E9%9D%A2%E6%98%AF%E8%AF%BB%E9%9F%B3%E5%92%8C%E6%84%8F%E6%80%9D%E3%80%82%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
         </div>
         <p class="cli-openhint">Claude Code 和 Cursor 打开时已填好提示词。Codex 打开时是空的：提示词已复制，粘贴即可。</p>
       </div>
@@ -466,6 +483,8 @@ Not installed? Read the skill and follow it:
   if (!btn || !code) return;
   var label = btn.textContent;
   var select = function () {
+    var box = code.closest('details');
+    if (box) box.open = true;
     var r = document.createRange();
     r.selectNodeContents(code);
     var s = window.getSelection();
@@ -488,6 +507,50 @@ Not installed? Read the skill and follow it:
   document.querySelectorAll('.ai-app').forEach(function (a) {
     a.addEventListener('click', function () { copy(null); });
   });
+})();
+
+/* The prompt builder, as on the home page. */
+(function () {
+  var AI_PROMPT = "Build me a Loopky flashcard deck with the Loopky CLI.\n\nTopic: \u003cWHAT I WANT TO LEARN>\nCards: \u003cHOW MANY>\n\nUse the loopky skill from the Loopky plugin for Claude Code. It installs with:\n   /plugin marketplace add jvsena42/loopky\n   /plugin install loopky@loopky\nNot installed? Read the skill and follow it:\n   https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md\n   Its CLI installer is published with each release:\n   https://github.com/jvsena42/loopky/releases/latest/download/install.sh";
+  var AI_APPS = [["claude-code","Claude Code","https://claude.ai/code?prompt=",true],["codex","Codex","https://chatgpt.com/codex",false],["cursor","Cursor","https://cursor.com/link/prompt?text=",true]];
+  function aiPrompt(ask) {
+  return AI_PROMPT.replace('Topic: <WHAT I WANT TO LEARN>\nCards: <HOW MANY>',
+    function () { return 'What I want:\n' + String(ask).trim(); });
+}
+  function aiAppUrl(id, prompt) {
+  for (var i = 0; i < AI_APPS.length; i++) {
+    var app = AI_APPS[i];
+    if (app[0] === id) return app[3] ? app[2] + encodeURIComponent(prompt) : app[2];
+  }
+  return null;
+}
+  var ask = document.getElementById('ai-ask');
+  var code = document.querySelector('#ai-prompt code');
+  var ideas = document.querySelectorAll('#ideas [data-idea]');
+  function fit() {
+    ask.style.height = 'auto';
+    ask.style.height = ask.scrollHeight + 2 + 'px';
+  }
+  function paint() {
+    var text = ask.value.trim();
+    text = text ? aiPrompt(text) : AI_PROMPT;
+    code.textContent = text;
+    document.querySelectorAll('.ai-app[data-ai]').forEach(function (a) {
+      var href = aiAppUrl(a.getAttribute('data-ai'), text);
+      if (href) a.href = href;
+    });
+    fit();
+  }
+  ask.addEventListener('input', paint);
+  ideas.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      ideas.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      ask.value = btn.getAttribute('data-ask');
+      paint();
+    });
+  });
+  /* A browser that restores typed text on Back restores it without an input event. */
+  window.addEventListener('pageshow', paint);
 })();
 </script>
 </body>

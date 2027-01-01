@@ -482,6 +482,8 @@ Not installed? Read the skill and follow it:
   if (!btn || !code) return;
   var label = btn.textContent;
   var select = function () {
+    var box = code.closest('details');
+    if (box) box.open = true;
     var r = document.createRange();
     r.selectNodeContents(code);
     var s = window.getSelection();

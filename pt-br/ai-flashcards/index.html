@@ -281,7 +281,7 @@ function iosShots() {
   <div class="wrap split">
     <div class="split-copy">
       <h2>ChatGPT, Gemini e outros: use o prompt</h2>
-      <p>Cole isto na sua IA e preencha o tema ou anexe um arquivo. Você aprova o login no celular.</p>
+      <p>Escolha uma ideia ou escreva seu pedido, copie o prompt e cole na sua IA. Lá você pode anexar um arquivo. Você aprova o login no celular.</p>
     </div>
     <div class="split-art">
       <div class="cli-box">
@@ -289,10 +289,26 @@ function iosShots() {
           <span>Prompt para sua IA</span>
           <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="Copiado">Copiar</button>
         </div>
-        <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
+        <div class="cli-body">
+          <p class="cli-label">Comece por uma ideia</p>
+          <div class="ideas" id="ideas">
+            <button type="button" class="idea" data-idea="anime" data-ask="Um baralho de japonês com 40 palavras e frases da primeira temporada de Naruto. Kanji na frente, leitura e significado no verso." aria-pressed="true"><span aria-hidden="true">🍥</span> <span>Anime</span></button>
+            <button type="button" class="idea" data-idea="series" data-ask="Um baralho de inglês com Friends, temporada 1: 30 gírias e expressões que os personagens usam, cada uma com a fala de onde vem." aria-pressed="false"><span aria-hidden="true">📺</span> <span>Série</span></button>
+            <button type="button" class="idea" data-idea="playlist" data-ask="Um baralho com as letras da minha playlist do Spotify: &lt;COLE O LINK&gt;. As 40 palavras mais úteis, com tradução e a música de onde cada uma vem. Se não conseguir abrir o link, me peça a lista de músicas." aria-pressed="false"><span aria-hidden="true">🎧</span> <span>Playlist do Spotify</span></button>
+            <button type="button" class="idea" data-idea="interview" data-ask="Tenho uma entrevista para &lt;CARGO&gt; na &lt;EMPRESA&gt; semana que vem. 25 cartas: perguntas prováveis na frente, um roteiro curto de resposta no verso, e fatos importantes sobre a empresa." aria-pressed="false"><span aria-hidden="true">💼</span> <span>Entrevista de emprego</span></button>
+            <button type="button" class="idea" data-idea="trip" data-ask="Vou para a Itália em três semanas. 50 frases em italiano para restaurante, trem, hotel e bate-papo, com áudio para eu ouvir e treinar a fala." aria-pressed="false"><span aria-hidden="true">✈️</span> <span>Viagem</span></button>
+            <button type="button" class="idea" data-idea="notes" data-ask="Transforme minhas anotações em cartas, um fato por carta, pergunta na frente e resposta curta no verso. Aqui estão: &lt;COLE SUAS ANOTAÇÕES&gt;" aria-pressed="false"><span aria-hidden="true">📝</span> <span>Anotações de aula</span></button>
+          </div>
+          <label class="cli-label" for="ai-ask">Seu pedido</label>
+          <textarea id="ai-ask" class="cli-ask" rows="4">Um baralho de japonês com 40 palavras e frases da primeira temporada de Naruto. Kanji na frente, leitura e significado no verso.</textarea>
+          <p class="cli-hint">Ao copiar, entram os passos de instalação, para a sua IA instalar o Loopky, escrever as cartas e publicar o baralho.</p>
+        </div>
+        <details class="cli-full">
+          <summary>Ver o prompt completo</summary>
+          <pre id="ai-prompt"><code>Build me a Loopky flashcard deck with the Loopky CLI.
 
-Topic: &lt;WHAT I WANT TO LEARN&gt;
-Cards: &lt;HOW MANY&gt;
+What I want:
+Um baralho de japonês com 40 palavras e frases da primeira temporada de Naruto. Kanji na frente, leitura e significado no verso.
 
 Use the loopky skill from the Loopky plugin for Claude Code. It installs with:
    /plugin marketplace add jvsena42/loopky
@@ -301,11 +317,12 @@ Not installed? Read the skill and follow it:
    https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md
    Its CLI installer is published with each release:
    https://github.com/jvsena42/loopky/releases/latest/download/install.sh</code></pre>
+        </details>
         <div class="cli-open">
           <span>Abrir em</span>
-          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0ATopic%3A%20%3CWHAT%20I%20WANT%20TO%20LEARN%3E%0ACards%3A%20%3CHOW%20MANY%3E%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
+          <a class="ai-app" data-ai="claude-code" href="https://claude.ai/code?prompt=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0AUm%20baralho%20de%20japon%C3%AAs%20com%2040%20palavras%20e%20frases%20da%20primeira%20temporada%20de%20Naruto.%20Kanji%20na%20frente%2C%20leitura%20e%20significado%20no%20verso.%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Claude Code"><img src="../../assets/img/ai/claude-code.svg" alt="Claude Code" width="22" height="22"></a>
           <a class="ai-app" data-ai="codex" href="https://chatgpt.com/codex" target="_blank" rel="noopener" title="Codex"><img src="../../assets/img/ai/codex.svg" alt="Codex" width="22" height="22"></a>
-          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0ATopic%3A%20%3CWHAT%20I%20WANT%20TO%20LEARN%3E%0ACards%3A%20%3CHOW%20MANY%3E%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
+          <a class="ai-app" data-ai="cursor" href="https://cursor.com/link/prompt?text=Build%20me%20a%20Loopky%20flashcard%20deck%20with%20the%20Loopky%20CLI.%0A%0AWhat%20I%20want%3A%0AUm%20baralho%20de%20japon%C3%AAs%20com%2040%20palavras%20e%20frases%20da%20primeira%20temporada%20de%20Naruto.%20Kanji%20na%20frente%2C%20leitura%20e%20significado%20no%20verso.%0A%0AUse%20the%20loopky%20skill%20from%20the%20Loopky%20plugin%20for%20Claude%20Code.%20It%20installs%20with%3A%0A%20%20%20%2Fplugin%20marketplace%20add%20jvsena42%2Floopky%0A%20%20%20%2Fplugin%20install%20loopky%40loopky%0ANot%20installed%3F%20Read%20the%20skill%20and%20follow%20it%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Fblob%2Fmain%2Fplugins%2Floopky%2Fskills%2Floopky%2FSKILL.md%0A%20%20%20Its%20CLI%20installer%20is%20published%20with%20each%20release%3A%0A%20%20%20https%3A%2F%2Fgithub.com%2Fjvsena42%2Floopky%2Freleases%2Flatest%2Fdownload%2Finstall.sh" target="_blank" rel="noopener" title="Cursor"><img src="../../assets/img/ai/cursor.svg" alt="Cursor" width="22" height="22"></a>
         </div>
         <p class="cli-openhint">Claude Code e Cursor abrem com o prompt preenchido. O Codex abre vazio: o prompt é copiado, é só colar.</p>
       </div>
@@ -466,6 +483,8 @@ Not installed? Read the skill and follow it:
   if (!btn || !code) return;
   var label = btn.textContent;
   var select = function () {
+    var box = code.closest('details');
+    if (box) box.open = true;
     var r = document.createRange();
     r.selectNodeContents(code);
     var s = window.getSelection();
@@ -488,6 +507,50 @@ Not installed? Read the skill and follow it:
   document.querySelectorAll('.ai-app').forEach(function (a) {
     a.addEventListener('click', function () { copy(null); });
   });
+})();
+
+/* The prompt builder, as on the home page. */
+(function () {
+  var AI_PROMPT = "Build me a Loopky flashcard deck with the Loopky CLI.\n\nTopic: \u003cWHAT I WANT TO LEARN>\nCards: \u003cHOW MANY>\n\nUse the loopky skill from the Loopky plugin for Claude Code. It installs with:\n   /plugin marketplace add jvsena42/loopky\n   /plugin install loopky@loopky\nNot installed? Read the skill and follow it:\n   https://github.com/jvsena42/loopky/blob/main/plugins/loopky/skills/loopky/SKILL.md\n   Its CLI installer is published with each release:\n   https://github.com/jvsena42/loopky/releases/latest/download/install.sh";
+  var AI_APPS = [["claude-code","Claude Code","https://claude.ai/code?prompt=",true],["codex","Codex","https://chatgpt.com/codex",false],["cursor","Cursor","https://cursor.com/link/prompt?text=",true]];
+  function aiPrompt(ask) {
+  return AI_PROMPT.replace('Topic: <WHAT I WANT TO LEARN>\nCards: <HOW MANY>',
+    function () { return 'What I want:\n' + String(ask).trim(); });
+}
+  function aiAppUrl(id, prompt) {
+  for (var i = 0; i < AI_APPS.length; i++) {
+    var app = AI_APPS[i];
+    if (app[0] === id) return app[3] ? app[2] + encodeURIComponent(prompt) : app[2];
+  }
+  return null;
+}
+  var ask = document.getElementById('ai-ask');
+  var code = document.querySelector('#ai-prompt code');
+  var ideas = document.querySelectorAll('#ideas [data-idea]');
+  function fit() {
+    ask.style.height = 'auto';
+    ask.style.height = ask.scrollHeight + 2 + 'px';
+  }
+  function paint() {
+    var text = ask.value.trim();
+    text = text ? aiPrompt(text) : AI_PROMPT;
+    code.textContent = text;
+    document.querySelectorAll('.ai-app[data-ai]').forEach(function (a) {
+      var href = aiAppUrl(a.getAttribute('data-ai'), text);
+      if (href) a.href = href;
+    });
+    fit();
+  }
+  ask.addEventListener('input', paint);
+  ideas.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      ideas.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      ask.value = btn.getAttribute('data-ask');
+      paint();
+    });
+  });
+  /* A browser that restores typed text on Back restores it without an input event. */
+  window.addEventListener('pageshow', paint);
 })();
 </script>
 </body>
