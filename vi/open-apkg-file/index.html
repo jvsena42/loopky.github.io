@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mở tệp .apkg trực tuyến, chuyển sang CSV hoặc TXT · Loopky</title>
+<meta name="description" content="Xem bên trong tệp .apkg của Anki mà không cần cài Anki, và lưu thẻ thành CSV hoặc TXT. Miễn phí, tệp không rời khỏi thiết bị của bạn.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/vi/open-apkg-file/">
+<link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/">
+<link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/">
+<link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:url" content="https://loopky.app/vi/open-apkg-file/">
+<meta property="og:title" content="Mở tệp .apkg trực tuyến, chuyển sang CSV hoặc TXT · Loopky">
+<meta property="og:description" content="Xem bên trong tệp .apkg của Anki mà không cần cài Anki, và lưu thẻ thành CSV hoặc TXT. Miễn phí, tệp không rời khỏi thiết bị của bạn.">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky, ứng dụng thẻ ghi nhớ miễn phí với lặp lại ngắt quãng">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mở tệp .apkg trực tuyến, chuyển sang CSV hoặc TXT · Loopky">
+<meta name="twitter:description" content="Xem bên trong tệp .apkg của Anki mà không cần cài Anki, và lưu thẻ thành CSV hoặc TXT. Miễn phí, tệp không rời khỏi thiết bị của bạn.">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky, ứng dụng thẻ ghi nhớ miễn phí với lặp lại ngắt quãng">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=12bad7e2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/vi/open-apkg-file/#page",
+      "headline": "Mở tệp .apkg không cần Anki",
+      "name": "Mở tệp .apkg trực tuyến, chuyển sang CSV hoặc TXT · Loopky",
+      "description": "Xem bên trong tệp .apkg của Anki mà không cần cài Anki, và lưu thẻ thành CSV hoặc TXT. Miễn phí, tệp không rời khỏi thiết bị của bạn.",
+      "url": "https://loopky.app/vi/open-apkg-file/",
+      "inLanguage": "vi",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/vi/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mở tệp .apkg",
+          "item": "https://loopky.app/vi/open-apkg-file/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/vi/open-apkg-file/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Tệp .apkg là gì?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gói bộ thẻ của Anki, ứng dụng thẻ ghi nhớ. Nó chứa một hoặc nhiều bộ thẻ cùng ghi chú, hình ảnh và âm thanh. Tệp .colpkg cũng vậy nhưng cho cả bộ sưu tập."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mở .apkg trên Android hoặc iPhone thế nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mở bằng Loopky, AnkiDroid hoặc AnkiMobile. Loopky miễn phí trên cả hai, và thẻ bắt đầu lại từ đầu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Tôi biến TXT hoặc CSV thành thẻ ghi nhớ được không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Được. Loopky nhập thẳng tệp .txt và .csv, và bạn cũng có thể dán một danh sách. Không cần tạo .apkg trước."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Có giữ hình ảnh và âm thanh không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Công cụ lưu văn bản của mọi trường và các nhãn. Muốn giữ hình ảnh, hãy nhập tệp .apkg vào Loopky."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Tới nội dung</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">Ngôn ngữ</span>
+        <select id="lang-select">
+          <option value="../../open-apkg-file/" data-lang="en">English</option>
+          <option value="../../pt-br/open-apkg-file/" data-lang="pt-BR">Português</option>
+          <option value="../../es/open-apkg-file/" data-lang="es">Español</option>
+          <option value="../../fr/open-apkg-file/" data-lang="fr">Français</option>
+          <option value="../../de/open-apkg-file/" data-lang="de">Deutsch</option>
+          <option value="../../it/open-apkg-file/" data-lang="it">Italiano</option>
+          <option value="../../ja/open-apkg-file/" data-lang="ja">日本語</option>
+          <option value="../../ko/open-apkg-file/" data-lang="ko">한국어</option>
+          <option value="../../vi/open-apkg-file/" data-lang="vi" selected>Tiếng Việt</option>
+          <option value="../../zh-hans/open-apkg-file/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/open-apkg-file/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>Tải ứng dụng</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">Mở tệp .apkg</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Xem và chuyển đổi .apkg</p>
+      <h1>Mở tệp .apkg không cần Anki</h1>
+      <p class="lead">Tệp .apkg là bộ thẻ ghi nhớ xuất từ Anki. Đọc thẻ ngay tại đây, chuyển sang CSV hoặc TXT, hoặc học bộ thẻ trên điện thoại.</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-vi.png" width="175" height="52" alt="Tải trên Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-vi.svg" width="156" height="52" alt="Tải về trên App Store"></a>
+      </div>
+      <p class="fineprint">Miễn phí. Không quảng cáo. Mã nguồn mở.</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot" src="../../assets/img/guides/phone-decks.webp" data-ios-src="../../assets/img/guides/phone-decks-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Thư viện bộ thẻ của Loopky với nút Nhập từ Anki" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="converter">
+  <div class="wrap">
+    <h2>Chuyển .apkg sang CSV hoặc TXT</h2>
+    <p>Chọn tệp. Tệp được đọc ngay trong trình duyệt và không tải lên đâu cả.</p>
+    <div class="card apkg" id="apkg" data-reading="Đang đọc tệp…" data-found="Số ghi chú tìm thấy: {n}. Vài ghi chú đầu ở bên dưới." data-field="Trường {n}" data-tags="Nhãn" data-new="Tệp này dùng định dạng Anki mới nhất mà trình duyệt của bạn không mở được. Trong Anki, hãy xuất lại và đánh dấu &quot;Support older Anki versions&quot;." data-bad="Đây có vẻ không phải bộ thẻ Anki, hoặc tệp bị hỏng.">
+      <label class="apkg-pick"><span>Chọn tệp .apkg</span><input type="file" id="apkg-file" accept=".apkg,.colpkg"></label>
+      <p id="apkg-status" role="status">Chưa chọn tệp nào. Cần có JavaScript.</p>
+      <div class="cta-row" id="apkg-out" hidden>
+        <button type="button" class="btn" id="apkg-csv">Tải CSV</button>
+        <button type="button" class="btn btn-ghost" id="apkg-txt">Tải TXT</button>
+      </div>
+      <div class="dtable-wrap" id="apkg-preview" tabindex="0" role="region" aria-label="Các thẻ đầu tiên trong tệp" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">👀</span>
+        <h2 class="h3">Xem thẻ trước</h2>
+        <p>Những ghi chú đầu tiên hiện ngay trên trang, đủ mọi trường.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">📄</span>
+        <h2 class="h3">CSV hoặc TXT</h2>
+        <p>CSV mở được trong Excel và Google Sheets. TXT phân cách bằng tab, dán thẳng vào ứng dụng khác được.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">🔒</span>
+        <h2 class="h3">Không tải gì lên</h2>
+        <p>Trình duyệt làm hết, bộ thẻ vẫn ở trên thiết bị của bạn.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Học tệp .apkg trên điện thoại</h2>
+      <p>Cài Loopky, mở tệp .apkg bằng ứng dụng và chọn trường mặt trước, mặt sau. Văn bản, hình ảnh và thẻ điền chỗ trống được giữ; âm thanh và lịch sử ôn tập thì không.</p>
+      <p><a class="textlink" href="../anki-alternative/">Những gì chuyển được từ Anki</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Bên trong tệp .apkg có gì</h2>
+      <p>Đó là một tệp zip: một cơ sở dữ liệu nhỏ chứa ghi chú, kèm hình ảnh và âm thanh. Công cụ này lấy phần văn bản của ghi chú. Hình và tiếng vẫn nằm trong tệp .apkg.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>Câu hỏi</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>Tệp .apkg là gì?</summary>
+        <p>Gói bộ thẻ của Anki, ứng dụng thẻ ghi nhớ. Nó chứa một hoặc nhiều bộ thẻ cùng ghi chú, hình ảnh và âm thanh. Tệp .colpkg cũng vậy nhưng cho cả bộ sưu tập.</p>
+      </details>
+      <details class="card">
+        <summary>Mở .apkg trên Android hoặc iPhone thế nào?</summary>
+        <p>Mở bằng Loopky, AnkiDroid hoặc AnkiMobile. Loopky miễn phí trên cả hai, và thẻ bắt đầu lại từ đầu.</p>
+      </details>
+      <details class="card">
+        <summary>Tôi biến TXT hoặc CSV thành thẻ ghi nhớ được không?</summary>
+        <p>Được. Loopky nhập thẳng tệp .txt và .csv, và bạn cũng có thể dán một danh sách. Không cần tạo .apkg trước.</p>
+      </details>
+      <details class="card">
+        <summary>Có giữ hình ảnh và âm thanh không?</summary>
+        <p>Không. Công cụ lưu văn bản của mọi trường và các nhãn. Muốn giữ hình ảnh, hãy nhập tệp .apkg vào Loopky.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>Vài phút mỗi ngày là đủ.</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-vi.png" width="175" height="52" alt="Tải trên Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-vi.svg" width="156" height="52" alt="Tải về trên App Store"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Thêm về Loopky</h2>
+    <nav class="guide-links" aria-label="Thêm về Loopky">
+      <a class="card" href="../../vi/anki-alternative/">Chuyển từ Anki<span>Mang bộ thẻ .apkg theo, bỏ lại các add-on.</span></a>
+      <a class="card" href="../../vi/language-learning/">Người học ngoại ngữ<span>Nghe từng từ, nói lại, nhớ mãi.</span></a>
+      <a class="card" href="../../vi/study-while-driving/">Học khi lái xe<span>Thẻ được đọc thành tiếng trên xe, trả lời bằng nút trên xe.</span></a>
+      <a class="card" href="../../vi/medical-students/">Sinh viên y khoa<span>Bộ thẻ ngành y của bạn, kèm hình ảnh và điền chỗ trống.</span></a>
+      <a class="card" href="../../vi/law-students/">Sinh viên luật<span>Điều luật, án lệ và thi luật sư, với AI.</span></a>
+      <a class="card" href="../../vi/teachers/">Giáo viên và nhóm học<span>Đăng bộ thẻ một lần và gửi một đường link.</span></a>
+      <a class="card" href="../../vi/ai-flashcards/">Thẻ ghi nhớ do AI tạo<span>Claude, ChatGPT hoặc Gemini viết bộ thẻ giúp bạn.</span></a>
+      <a class="card" href="../../vi/spaced-repetition/">Lặp lại ngắt quãng là gì?<span>Cách nó hoạt động, và cách viết thẻ dễ nhớ.</span></a>
+      <a class="card" href="../../vi/compare/">Loopky, Anki hay Quizlet?<span>Ứng dụng thẻ ghi nhớ nào hợp với ai.</span></a>
+      <a class="card" href="../../vi/faq/">Hỏi và đáp<span>Giá, nền tảng, quyền riêng tư, Anki và đăng nhập.</span></a>
+      <a class="card" href="../../vi/thi-cong-chuc/">Thi công chức<span>Văn bản luật và câu làm sai thành thẻ.</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">Trang chủ</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">Mã nguồn</a>
+      <a href="../../learn-english/vi/">Học tiếng Anh</a>
+      <a href="../../decks/">Bộ thẻ có sẵn</a>
+      <a href="../../privacy/">Quyền riêng tư</a>
+      <a href="../../terms/">Điều khoản</a>
+      <a href="../../support/">Hỗ trợ</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">Xây trên Pubky. Giấy phép MIT.</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+</script>
+<script src="../../assets/js/apkg.js?v=c19b13cb"></script>
+</body>
+</html>

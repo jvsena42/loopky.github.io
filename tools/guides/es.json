@@ -19,12 +19,32 @@
     "yes": "Sí",
     "no": "No",
     "intervals": {
-      "head": ["Botón", "Próximo repaso", "Se puede ajustar"],
+      "head": [
+        "Botón",
+        "Próximo repaso",
+        "Se puede ajustar"
+      ],
       "rows": [
-        ["Otra vez", "Menos de 10 minutos", "No"],
-        ["Difícil", "1 día", "De 1 a 365 días"],
-        ["Bien", "3 días", "De 1 a 365 días"],
-        ["Fácil", "7 días", "De 1 a 365 días"]
+        [
+          "Otra vez",
+          "Menos de 10 minutos",
+          "No"
+        ],
+        [
+          "Difícil",
+          "1 día",
+          "De 1 a 365 días"
+        ],
+        [
+          "Bien",
+          "3 días",
+          "De 1 a 365 días"
+        ],
+        [
+          "Fácil",
+          "7 días",
+          "De 1 a 365 días"
+        ]
       ]
     }
   },
@@ -40,35 +60,169 @@
       "lead": "Loopky abre tus archivos .apkg y suma audio, habla, mazos compartidos y tarjetas escritas con IA. Sin complementos, sin costo.",
       "heroAlt": "La biblioteca de mazos de Loopky con el botón Importar de Anki",
       "features": [
-        { "t": "Tus mazos vienen contigo", "d": "Texto, imágenes y cloze se importan desde archivos .apkg, .txt y .csv." },
-        { "t": "Sin complementos", "d": "La lectura en voz alta y la revisión de pronunciación ya vienen incluidas, en 35 idiomas." },
-        { "t": "Comparte con un enlace", "d": "Publica un mazo y cualquiera puede seguirlo o clonarlo." },
-        { "t": "Tableta y computadora", "d": "Diseño de dos paneles en tabletas y una herramienta de línea de comandos para trabajar con muchos mazos." }
+        {
+          "t": "Tus mazos vienen contigo",
+          "d": "Texto, imágenes y cloze se importan desde archivos .apkg, .txt y .csv."
+        },
+        {
+          "t": "Sin complementos",
+          "d": "La lectura en voz alta y la revisión de pronunciación ya vienen incluidas, en 35 idiomas."
+        },
+        {
+          "t": "Comparte con un enlace",
+          "d": "Publica un mazo y cualquiera puede seguirlo o clonarlo."
+        },
+        {
+          "t": "Tableta y computadora",
+          "d": "Diseño de dos paneles en tabletas y una herramienta de línea de comandos para trabajar con muchos mazos."
+        }
       ],
       "sections": [
-        { "h": "Hecho para pantallas grandes", "p": "En una tableta, Loopky usa dos paneles de verdad: la cola de hoy junto a tus mazos, un mazo junto a sus tarjetas. Tabletas Android ya, iPad con la app de iOS.", "alt": "La biblioteca de mazos de Loopky en una tableta, con cuatro columnas" },
-        { "h": "Gestiona mazos desde tu computadora", "p": "La herramienta de línea de comandos de Loopky funciona en macOS y Linux. En Windows, usa el conector de Loopky para Claude.", "points": ["Crea, edita y borra mazos", "Agrega, edita y quita tarjetas en bloque", "Importa archivos .apkg y TSV desde el disco", "Automatízalo con scripts o deja que lo haga un agente de IA"] },
-        { "h": "Mueve un mazo en un minuto", "p": "En Anki, exporta el mazo como .apkg con multimedia. Ábrelo en Loopky y elige los campos del anverso y el reverso. ¿Solo tienes una lista? Pégala.", "alt": "Pegando una lista de palabras en Loopky, con el separador detectado" }
+        {
+          "h": "Hecho para pantallas grandes",
+          "p": "En una tableta, Loopky usa dos paneles de verdad: la cola de hoy junto a tus mazos, un mazo junto a sus tarjetas. Tabletas Android ya, iPad con la app de iOS.",
+          "alt": "La biblioteca de mazos de Loopky en una tableta, con cuatro columnas"
+        },
+        {
+          "h": "Gestiona mazos desde tu computadora",
+          "p": "La herramienta de línea de comandos de Loopky funciona en macOS y Linux. En Windows, usa el conector de Loopky para Claude.",
+          "points": [
+            "Crea, edita y borra mazos",
+            "Agrega, edita y quita tarjetas en bloque",
+            "Importa archivos .apkg y TSV desde el disco",
+            "Automatízalo con scripts o deja que lo haga un agente de IA"
+          ]
+        },
+        {
+          "h": "Mueve un mazo en un minuto",
+          "p": "En Anki, exporta el mazo como .apkg con multimedia. Ábrelo en Loopky y elige los campos del anverso y el reverso. ¿Solo tienes una lista? Pégala.",
+          "alt": "Pegando una lista de palabras en Loopky, con el separador detectado"
+        }
       ],
       "table": {
         "h": "Qué se trae de Anki",
-        "head": ["En Anki", "En Loopky"],
+        "head": [
+          "En Anki",
+          "En Loopky"
+        ],
         "rows": [
-          ["Texto y campos", "Sí, tú eliges anverso y reverso"],
-          ["Imágenes", "Sí"],
-          ["Cloze", "Sí, una tarjeta por hueco"],
-          ["Tarjetas invertidas", "Sí"],
-          ["Audio", "No, usa la lectura en voz alta de la app"],
-          ["LaTeX", "Se muestra como código"],
-          ["Historial de repasos", "No, las tarjetas empiezan de cero"]
+          [
+            "Texto y campos",
+            "Sí, tú eliges anverso y reverso"
+          ],
+          [
+            "Imágenes",
+            "Sí"
+          ],
+          [
+            "Cloze",
+            "Sí, una tarjeta por hueco"
+          ],
+          [
+            "Tarjetas invertidas",
+            "Sí"
+          ],
+          [
+            "Audio",
+            "No, usa la lectura en voz alta de la app"
+          ],
+          [
+            "LaTeX",
+            "Se muestra como código"
+          ],
+          [
+            "Historial de repasos",
+            "No, las tarjetas empiezan de cero"
+          ]
         ],
         "note": "Archivos .anki21b más nuevos: vuelve a exportar marcando \"Support older Anki versions\" (compatibilidad con versiones antiguas de Anki)."
       },
       "faq": [
-        ["¿Loopky puede reemplazar a Anki por completo?", "Para la mayoría, sí. Revisa antes si dependes de archivos de audio, LaTeX, plantillas de tarjeta personalizadas o FSRS."],
-        ["¿Loopky usa FSRS?", "No. Cada botón de calificación tiene un intervalo fijo que tú defines, de 1 a 365 días."],
-        ["¿Es gratis?", "Sí. Sin anuncios, sin suscripción y de código abierto con licencia MIT."],
-        ["¿Hay app para iPhone?", "Sí. Loopky está en el App Store para iPhone y iPad, y en Google Play para Android."]
+        [
+          "¿Loopky puede reemplazar a Anki por completo?",
+          "Para la mayoría, sí. Revisa antes si dependes de archivos de audio, LaTeX, plantillas de tarjeta personalizadas o FSRS."
+        ],
+        [
+          "¿Loopky usa FSRS?",
+          "No. Cada botón de calificación tiene un intervalo fijo que tú defines, de 1 a 365 días."
+        ],
+        [
+          "¿Es gratis?",
+          "Sí. Sin anuncios, sin suscripción y de código abierto con licencia MIT."
+        ],
+        [
+          "¿Hay app para iPhone?",
+          "Sí. Loopky está en el App Store para iPhone y iPad, y en Google Play para Android."
+        ]
+      ]
+    },
+    "open-apkg-file": {
+      "title": "Abrir un archivo .apkg online y convertirlo a CSV o TXT · Loopky",
+      "desc": "Mira qué hay dentro de un archivo .apkg de Anki sin instalar Anki y guarda sus tarjetas en CSV o TXT. Gratis, y el archivo no sale de tu dispositivo.",
+      "crumb": "Abrir un archivo .apkg",
+      "card": "Abrir un archivo .apkg",
+      "blurb": "Mira sus tarjetas o guárdalas en CSV o TXT.",
+      "eyebrow": "Visor y conversor de .apkg",
+      "h1": "Abre un archivo .apkg sin Anki",
+      "lead": "Un .apkg es un mazo de flashcards exportado de Anki. Lee aquí sus tarjetas, conviértelas a CSV o TXT o estudia el mazo en tu teléfono.",
+      "heroAlt": "La biblioteca de mazos de Loopky con el botón Importar de Anki",
+      "tool": {
+        "h": "Convertir .apkg a CSV o TXT",
+        "p": "Elige el archivo. Se lee en tu navegador y no se sube a ningún sitio.",
+        "pick": "Elige un archivo .apkg",
+        "idle": "Todavía no has elegido un archivo. Necesita JavaScript.",
+        "reading": "Leyendo el archivo…",
+        "found": "Notas encontradas: {n}. Las primeras están abajo.",
+        "field": "Campo {n}",
+        "tags": "Etiquetas",
+        "csv": "Descargar CSV",
+        "txt": "Descargar TXT",
+        "preview": "Las primeras tarjetas del archivo",
+        "errNew": "Este archivo usa el formato más nuevo de Anki, que tu navegador no puede abrir. En Anki, vuelve a exportarlo marcando \"Support older Anki versions\".",
+        "errBad": "Esto no parece un mazo de Anki, o el archivo está dañado."
+      },
+      "features": [
+        {
+          "t": "Primero ves las tarjetas",
+          "d": "Las primeras notas aparecen en la página, con todos sus campos."
+        },
+        {
+          "t": "CSV o TXT",
+          "d": "El CSV se abre en Excel y Google Sheets. El TXT va separado por tabulaciones, listo para pegar en otra app."
+        },
+        {
+          "t": "No se sube nada",
+          "d": "Tu navegador hace el trabajo, así que el mazo se queda en tu dispositivo."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Estudia el .apkg en tu teléfono",
+          "p": "Instala Loopky, abre el .apkg con la app y elige los campos del anverso y el reverso. Pasan el texto, las imágenes y el cloze; el audio y el historial de repasos, no.",
+          "link": "Qué se conserva de Anki"
+        },
+        {
+          "h": "Qué hay dentro de un .apkg",
+          "p": "Es un archivo zip: una pequeña base de datos con las notas, más las imágenes y los audios. El conversor toma el texto de las notas. Las imágenes y los sonidos se quedan en el .apkg."
+        }
+      ],
+      "faq": [
+        [
+          "¿Qué es un archivo .apkg?",
+          "Un paquete de mazos de Anki, la app de flashcards. Contiene uno o más mazos con sus notas, imágenes y audio. Un .colpkg es lo mismo para toda la colección."
+        ],
+        [
+          "¿Cómo abro un .apkg en Android o iPhone?",
+          "Ábrelo en Loopky, en AnkiDroid o en AnkiMobile. Loopky es gratis en ambos, y las tarjetas empiezan de cero."
+        ],
+        [
+          "¿Puedo convertir un TXT o CSV en flashcards?",
+          "Sí. Loopky importa archivos .txt y .csv directamente, y también puedes pegar una lista. No hace falta crear antes un .apkg."
+        ],
+        [
+          "¿El conversor conserva las imágenes y el audio?",
+          "No. Guarda el texto de todos los campos y las etiquetas. Para conservar las imágenes, importa el .apkg en Loopky."
+        ]
       ]
     },
     "language-learning": {
@@ -82,20 +236,53 @@
       "lead": "Escucha cada palabra, dila en voz alta y deja que la repetición espaciada la traiga de vuelta justo antes de que la olvides.",
       "heroAlt": "Una tarjeta de estudio con los botones Escuchar y Hablar",
       "features": [
-        { "t": "Escuchar", "d": "Cada tarjeta se lee en voz alta en su propio idioma." },
-        { "t": "Hablar", "d": "Di la respuesta y Loopky revisa tu pronunciación." },
-        { "t": "Escribir", "d": "Escribe la respuesta para practicar ortografía y acentos." },
-        { "t": "En los dos sentidos", "d": "Las tarjetas invertidas te entrenan desde el idioma y hacia el idioma." }
+        {
+          "t": "Escuchar",
+          "d": "Cada tarjeta se lee en voz alta en su propio idioma."
+        },
+        {
+          "t": "Hablar",
+          "d": "Di la respuesta y Loopky revisa tu pronunciación."
+        },
+        {
+          "t": "Escribir",
+          "d": "Escribe la respuesta para practicar ortografía y acentos."
+        },
+        {
+          "t": "En los dos sentidos",
+          "d": "Las tarjetas invertidas te entrenan desde el idioma y hacia el idioma."
+        }
       ],
       "sections": [
-        { "h": "35 idiomas y variantes", "p": "Cada lado de un mazo tiene su propio idioma, del japonés al portugués de Brasil. Las voces vienen de tu teléfono y las grabaciones nunca se guardan.", "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso" },
-        { "h": "Un mazo de vocabulario en un minuto", "p": "Pega una lista de palabras de tus notas o de una hoja de cálculo. Loopky detecta el separador y arma las tarjetas. O pídele a una IA que escriba el mazo.", "alt": "Pegando una lista de palabras en Loopky" },
-        { "h": "Mazos hechos por otros estudiantes", "p": "Descubrir muestra mazos públicos por idioma y tema. Sigue uno, o clónalo y hazlo tuyo.", "alt": "La pestaña Descubrir en una tableta" }
+        {
+          "h": "35 idiomas y variantes",
+          "p": "Cada lado de un mazo tiene su propio idioma, del japonés al portugués de Brasil. Las voces vienen de tu teléfono y las grabaciones nunca se guardan.",
+          "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso"
+        },
+        {
+          "h": "Un mazo de vocabulario en un minuto",
+          "p": "Pega una lista de palabras de tus notas o de una hoja de cálculo. Loopky detecta el separador y arma las tarjetas. O pídele a una IA que escriba el mazo.",
+          "alt": "Pegando una lista de palabras en Loopky"
+        },
+        {
+          "h": "Mazos hechos por otros estudiantes",
+          "p": "Descubrir muestra mazos públicos por idioma y tema. Sigue uno, o clónalo y hazlo tuyo.",
+          "alt": "La pestaña Descubrir en una tableta"
+        }
       ],
       "faq": [
-        ["¿Loopky revisa mi pronunciación?", "Sí. El modo Hablar usa el reconocimiento de voz de tu dispositivo para calificar la respuesta. Loopky no guarda ni sube la grabación."],
-        ["¿Sirve para japonés, chino o coreano?", "Sí. Los tres se pueden escuchar y hablar, y el modo Escribir funciona con el teclado de tu teléfono."],
-        ["¿En qué se diferencia de Duolingo?", "Duolingo enseña un curso fijo. En Loopky tú eliges o creas los mazos, y la repetición espaciada decide cuándo vuelve cada tarjeta."]
+        [
+          "¿Loopky revisa mi pronunciación?",
+          "Sí. El modo Hablar usa el reconocimiento de voz de tu dispositivo para calificar la respuesta. Loopky no guarda ni sube la grabación."
+        ],
+        [
+          "¿Sirve para japonés, chino o coreano?",
+          "Sí. Los tres se pueden escuchar y hablar, y el modo Escribir funciona con el teclado de tu teléfono."
+        ],
+        [
+          "¿En qué se diferencia de Duolingo?",
+          "Duolingo enseña un curso fijo. En Loopky tú eliges o creas los mazos, y la repetición espaciada decide cuándo vuelve cada tarjeta."
+        ]
       ]
     },
     "study-while-driving": {
@@ -145,26 +332,65 @@
       ],
       "table": {
         "h": "Qué hace cada botón",
-        "head": ["Botón", "Mientras oyes la pregunta", "Después de la respuesta"],
+        "head": [
+          "Botón",
+          "Mientras oyes la pregunta",
+          "Después de la respuesta"
+        ],
         "rows": [
-          ["Siguiente", "Oír la respuesta", "La sabías"],
-          ["Siguiente, dos veces", "Oír la respuesta", "Fue fácil"],
-          ["Anterior", "Oír la pregunta otra vez", "No la sabías"],
-          ["Anterior, dos veces", "Oír la pregunta otra vez", "Oír la tarjeta otra vez"],
-          ["Reproducir o pausar", "Pausar o continuar", "Pausar o continuar"]
+          [
+            "Siguiente",
+            "Oír la respuesta",
+            "La sabías"
+          ],
+          [
+            "Siguiente, dos veces",
+            "Oír la respuesta",
+            "Fue fácil"
+          ],
+          [
+            "Anterior",
+            "Oír la pregunta otra vez",
+            "No la sabías"
+          ],
+          [
+            "Anterior, dos veces",
+            "Oír la pregunta otra vez",
+            "Oír la tarjeta otra vez"
+          ],
+          [
+            "Reproducir o pausar",
+            "Pausar o continuar",
+            "Pausar o continuar"
+          ]
         ],
         "note": "Si no pulsas nada, Loopky sigue adelante y la tarjeta queda pendiente."
       },
       "faq": [
-        ["¿Qué necesito?", "Un móvil Android con Loopky 1.20 o posterior y un coche con Android Auto. Inicia sesión una vez en el móvil y el coche usa la misma cuenta."],
-        ["¿Qué mazos funcionan?", "Los que tienen los dos idiomas definidos, porque Loopky necesita saber qué voz usar. Puedes definirlos al editar el mazo."],
-        ["¿Funciona en el iPhone?", "En el coche, no. Loopky funciona en el iPhone, pero no es compatible con CarPlay."],
-        ["¿Me mantendrá despierto?", "No. Hace más interesante un viaje monótono, pero ninguna app sustituye al sueño. Si tienes sueño, para en un lugar seguro y descansa."],
-        ["¿Es seguro usarlo mientras conduzco?", "Está hecho para usarse de oído, pero la carretera es lo primero. Elige el mazo antes de salir y ponlo en pausa cuando conducir exija toda tu atención."]
+        [
+          "¿Qué necesito?",
+          "Un móvil Android con Loopky 1.20 o posterior y un coche con Android Auto. Inicia sesión una vez en el móvil y el coche usa la misma cuenta."
+        ],
+        [
+          "¿Qué mazos funcionan?",
+          "Los que tienen los dos idiomas definidos, porque Loopky necesita saber qué voz usar. Puedes definirlos al editar el mazo."
+        ],
+        [
+          "¿Funciona en el iPhone?",
+          "En el coche, no. Loopky funciona en el iPhone, pero no es compatible con CarPlay."
+        ],
+        [
+          "¿Me mantendrá despierto?",
+          "No. Hace más interesante un viaje monótono, pero ninguna app sustituye al sueño. Si tienes sueño, para en un lugar seguro y descansa."
+        ],
+        [
+          "¿Es seguro usarlo mientras conduzco?",
+          "Está hecho para usarse de oído, pero la carretera es lo primero. Elige el mazo antes de salir y ponlo en pausa cuando conducir exija toda tu atención."
+        ]
       ]
     },
     "medical-students": {
-      "title": "Flashcards para estudiantes de medicina · Loopky",
+      "title": "Flashcards de medicina: carrera, MIR y ENARM · Loopky",
       "desc": "Flashcards gratis con repetición espaciada para estudiantes de medicina. Importa tus mazos de Anki con imágenes y cloze, estudia en teléfono o tableta y comparte.",
       "crumb": "Estudiantes de medicina",
       "card": "Estudiantes de medicina",
@@ -174,20 +400,96 @@
       "lead": "Trae tus mazos de Anki con sus imágenes y cloze, repasa entre clases y acorta todos los intervalos antes de los exámenes.",
       "heroAlt": "Un mazo en una tableta, con sus estadísticas junto a la lista de tarjetas",
       "features": [
-        { "t": "Imágenes y cloze", "d": "Las tarjetas de anatomía, histología y ECG conservan sus imágenes. Cada hueco de cloze se convierte en una tarjeta." },
-        { "t": "Intervalos que tú defines", "d": "Acorta Bien y Fácil antes de un examen y todo el mazo se ajusta." },
-        { "t": "Tarjetas desde tus apuntes", "d": "Un agente de IA puede convertir tus apuntes en un mazo desde la línea de comandos." },
-        { "t": "Comparte con tu clase", "d": "Envía un enlace. Tus compañeros lo siguen o clonan su propia copia." }
+        {
+          "t": "Imágenes y cloze",
+          "d": "Las tarjetas de anatomía, histología y ECG conservan sus imágenes. Cada hueco de cloze se convierte en una tarjeta."
+        },
+        {
+          "t": "Intervalos que tú defines",
+          "d": "Acorta Bien y Fácil antes de un examen y todo el mazo se ajusta."
+        },
+        {
+          "t": "Tarjetas desde tus apuntes",
+          "d": "Un agente de IA puede convertir tus apuntes en un mazo desde la línea de comandos."
+        },
+        {
+          "t": "Comparte con tu clase",
+          "d": "Envía un enlace. Tus compañeros lo siguen o clonan su propia copia."
+        }
       ],
       "sections": [
-        { "h": "Cada botón muestra la fecha real", "p": "Otra vez, Difícil, Bien y Fácil muestran cuándo vuelve la tarjeta. No hay límite de repasos al día.", "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso", "table": "intervals" },
-        { "h": "Tarjetas grandes en pantalla grande", "p": "Las tarjetas con muchas imágenes se leen mejor en una tableta, con los botones de calificación justo al lado.", "alt": "Calificando una tarjeta en una tableta" }
+        {
+          "h": "De los apuntes de clase al MIR o el ENARM",
+          "p": "Repasar poco cada día rinde más que un fin de semana entero. Arma el mazo durante el curso y acorta los intervalos antes del examen.",
+          "points": [
+            "Pide a la IA un dato por tarjeta a partir de tus apuntes y comprueba cada uno en tu libro.",
+            "Convierte cada pregunta de simulacro que falles en una tarjeta, con el porqué de la respuesta correcta.",
+            "Unas semanas antes del examen, acorta Bien y Fácil para que todo vuelva antes."
+          ],
+          "link": "Cómo funcionan las flashcards hechas con IA"
+        },
+        {
+          "h": "Cada botón muestra la fecha real",
+          "p": "Otra vez, Difícil, Bien y Fácil muestran cuándo vuelve la tarjeta. No hay límite de repasos al día.",
+          "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso",
+          "table": "intervals"
+        },
+        {
+          "h": "Tarjetas grandes en pantalla grande",
+          "p": "Las tarjetas con muchas imágenes se leen mejor en una tableta, con los botones de calificación justo al lado.",
+          "alt": "Calificando una tarjeta en una tableta"
+        }
       ],
+      "table": {
+        "h": "Cómo es una buena tarjeta de medicina",
+        "head": [
+          "Anverso",
+          "Reverso"
+        ],
+        "rows": [
+          [
+            "¿Qué nervio se lesiona en la mano caída?",
+            "Nervio radial"
+          ],
+          [
+            "¿Antídoto en la intoxicación por paracetamol?",
+            "N-acetilcisteína"
+          ],
+          [
+            "¿Signo precoz de hiperpotasemia en el ECG?",
+            "Ondas T altas y picudas"
+          ],
+          [
+            "¿Qué par craneal inerva el recto lateral?",
+            "El VI, el nervio abducens"
+          ]
+        ]
+      },
       "faq": [
-        ["¿Puedo usar mis mazos de Anki de la carrera?", "Sí. Expórtalos como .apkg con multimedia. Texto, imágenes y cloze se importan; el audio y el historial de repasos, no."],
-        ["¿Loopky usa FSRS?", "No. Los intervalos son fijos por botón y tú los defines. Si dependes de FSRS para recordar durante años, Anki es mejor en eso."],
-        ["¿Mis mazos son privados?", "No. Los mazos en Loopky son públicos. Nunca pongas datos de pacientes en una tarjeta."],
-        ["¿Es gratis?", "Sí. Sin anuncios y sin suscripción."]
+        [
+          "¿Para qué exámenes sirve?",
+          "Para cualquiera que premie la memoria: exámenes de la carrera, el MIR en España, el ENARM en México, el ENAM en Perú y el EUNACOM en Chile."
+        ],
+        [
+          "¿Dónde encuentro mazos de Anki de medicina?",
+          "AnkiWeb reúne mazos que comparten otros estudiantes. Cada uno se descarga como .apkg, que abres en Loopky. Revisa las tarjetas: los mazos compartidos tienen errores y se quedan viejos."
+        ],
+        [
+          "¿Puedo usar mis mazos de Anki de la carrera?",
+          "Sí. Expórtalos como .apkg con multimedia. Texto, imágenes y cloze se importan; el audio y el historial de repasos, no."
+        ],
+        [
+          "¿Loopky usa FSRS?",
+          "No. Los intervalos son fijos por botón y tú los defines. Si dependes de FSRS para recordar durante años, Anki es mejor en eso."
+        ],
+        [
+          "¿Mis mazos son privados?",
+          "No. Los mazos en Loopky son públicos. Nunca pongas datos de pacientes en una tarjeta."
+        ],
+        [
+          "¿Es gratis?",
+          "Sí. Sin anuncios y sin suscripción."
+        ]
       ]
     },
     "law-students": {
@@ -201,22 +503,75 @@
       "lead": "Convierte el temario, los artículos y tus apuntes en tarjetas con IA, repásalas en el móvil o la tablet y llega al examen sabiéndote cada artículo.",
       "heroAlt": "",
       "features": [
-        { "t": "Artículos, plazos y jurisprudencia", "d": "Una regla por tarjeta: el artículo, el plazo, la excepción, la sentencia y su doctrina." },
-        { "t": "Un método de estudio con IA", "d": "La IA lee el temario, la ley o tus apuntes y escribe las tarjetas. Tú las revisas antes de publicarlas." },
-        { "t": "Escribe la respuesta", "d": "El modo Escribir te obliga a recordar el artículo, no solo a reconocerlo, como en el examen." },
-        { "t": "Modo tablet", "d": "En la tablet, pantallas de dos paneles ponen la tarjeta junto a los botones de nota y el mazo junto a su lista de tarjetas." }
+        {
+          "t": "Artículos, plazos y jurisprudencia",
+          "d": "Una regla por tarjeta: el artículo, el plazo, la excepción, la sentencia y su doctrina."
+        },
+        {
+          "t": "Un método de estudio con IA",
+          "d": "La IA lee el temario, la ley o tus apuntes y escribe las tarjetas. Tú las revisas antes de publicarlas."
+        },
+        {
+          "t": "Escribe la respuesta",
+          "d": "El modo Escribir te obliga a recordar el artículo, no solo a reconocerlo, como en el examen."
+        },
+        {
+          "t": "Modo tablet",
+          "d": "En la tablet, pantallas de dos paneles ponen la tarjeta junto a los botones de nota y el mazo junto a su lista de tarjetas."
+        }
       ],
       "sections": [
-        { "h": "Un método de estudio con IA para el examen de acceso", "p": "Deja que la IA escriba y que la repetición espaciada se encargue de recordar. Cinco pasos, del temario al día del examen:", "points": ["Dale la fuente a la IA: tus apuntes, una ley del BOE en PDF, sentencias o el programa del examen de acceso.", "Pide una regla por tarjeta: el artículo, el plazo, la excepción y la doctrina del Tribunal Supremo.", "Lee cada tarjeta en la lista que te muestra y compárala con el texto legal antes de publicarla.", "Estudia unos minutos al día. Escribe la respuesta de los artículos que tienes que saber de memoria.", "Convierte en tarjetas nuevas las preguntas que fallas en los test y los simulacros."], "link": "Cómo funcionan las flashcards hechas con IA", "alt": "Creando un mazo en Loopky, con la opción de pedírselo a la IA en primer lugar" },
-        { "h": "Cuenta hacia atrás desde el examen", "p": "Cada botón muestra cuándo vuelve la tarjeta. Unas semanas antes, acorta Bien y Fácil y todo el mazo se aprieta.", "table": "intervals", "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso" },
-        { "h": "Modo tablet para las jornadas largas", "p": "Loopky no es una app de móvil estirada. En una tablet Android o un iPad cambia a pantallas de dos paneles con barra de navegación, y los botones de nota quedan justo al lado de la tarjeta.", "points": ["La cola de hoy junto a tus mazos", "Los detalles de un mazo junto a todas sus tarjetas", "Una biblioteca a cuatro columnas"], "alt": "Calificando una tarjeta en la tablet, con los botones al lado" }
+        {
+          "h": "Un método de estudio con IA para el examen de acceso",
+          "p": "Deja que la IA escriba y que la repetición espaciada se encargue de recordar. Cinco pasos, del temario al día del examen:",
+          "points": [
+            "Dale la fuente a la IA: tus apuntes, una ley del BOE en PDF, sentencias o el programa del examen de acceso.",
+            "Pide una regla por tarjeta: el artículo, el plazo, la excepción y la doctrina del Tribunal Supremo.",
+            "Lee cada tarjeta en la lista que te muestra y compárala con el texto legal antes de publicarla.",
+            "Estudia unos minutos al día. Escribe la respuesta de los artículos que tienes que saber de memoria.",
+            "Convierte en tarjetas nuevas las preguntas que fallas en los test y los simulacros."
+          ],
+          "link": "Cómo funcionan las flashcards hechas con IA",
+          "alt": "Creando un mazo en Loopky, con la opción de pedírselo a la IA en primer lugar"
+        },
+        {
+          "h": "Cuenta hacia atrás desde el examen",
+          "p": "Cada botón muestra cuándo vuelve la tarjeta. Unas semanas antes, acorta Bien y Fácil y todo el mazo se aprieta.",
+          "table": "intervals",
+          "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso"
+        },
+        {
+          "h": "Modo tablet para las jornadas largas",
+          "p": "Loopky no es una app de móvil estirada. En una tablet Android o un iPad cambia a pantallas de dos paneles con barra de navegación, y los botones de nota quedan justo al lado de la tarjeta.",
+          "points": [
+            "La cola de hoy junto a tus mazos",
+            "Los detalles de un mazo junto a todas sus tarjetas",
+            "Una biblioteca a cuatro columnas"
+          ],
+          "alt": "Calificando una tarjeta en la tablet, con los botones al lado"
+        }
       ],
       "faq": [
-        ["¿Puede la IA crear flashcards de leyes y apuntes?", "Sí. Dale a Claude, ChatGPT o Gemini un PDF, tus apuntes o una ley y escribe y publica el mazo. Comprueba cada tarjeta con el texto oficial: la IA se equivoca y las leyes cambian."],
-        ["¿Para qué exámenes sirve?", "Para cualquiera que premie la memoria: los exámenes del grado en Derecho, el examen de acceso a la abogacía y la procura, las oposiciones a judicatura, fiscalía y notarías, y los exámenes de Derecho en Latinoamérica."],
-        ["¿Puedo usar mis mazos de Anki de Derecho?", "Sí. Expórtalos como .apkg con multimedia. Texto, imágenes y cloze se conservan; el audio y el historial de repasos no."],
-        ["¿Mis mazos son privados?", "No. Los mazos en Loopky son públicos. Nunca pongas datos de clientes ni nada confidencial en una tarjeta."],
-        ["¿Es gratis?", "Sí. Sin anuncios y sin suscripción."]
+        [
+          "¿Puede la IA crear flashcards de leyes y apuntes?",
+          "Sí. Dale a Claude, ChatGPT o Gemini un PDF, tus apuntes o una ley y escribe y publica el mazo. Comprueba cada tarjeta con el texto oficial: la IA se equivoca y las leyes cambian."
+        ],
+        [
+          "¿Para qué exámenes sirve?",
+          "Para cualquiera que premie la memoria: los exámenes del grado en Derecho, el examen de acceso a la abogacía y la procura, las oposiciones a judicatura, fiscalía y notarías, y los exámenes de Derecho en Latinoamérica."
+        ],
+        [
+          "¿Puedo usar mis mazos de Anki de Derecho?",
+          "Sí. Expórtalos como .apkg con multimedia. Texto, imágenes y cloze se conservan; el audio y el historial de repasos no."
+        ],
+        [
+          "¿Mis mazos son privados?",
+          "No. Los mazos en Loopky son públicos. Nunca pongas datos de clientes ni nada confidencial en una tarjeta."
+        ],
+        [
+          "¿Es gratis?",
+          "Sí. Sin anuncios y sin suscripción."
+        ]
       ]
     },
     "teachers": {
@@ -230,51 +585,131 @@
       "lead": "Publica un mazo de flashcards una vez. Tus alumnos abren el enlace y lo estudian con repetición espaciada en su propio teléfono.",
       "heroAlt": "Un mazo compartido con sus tarjetas, estadísticas y temas",
       "features": [
-        { "t": "Comparte un enlace", "d": "Cada mazo tiene un enlace web que se abre en la app." },
-        { "t": "Seguir o clonar", "d": "Quien lo sigue recibe tus cambios. Quien lo clona tiene una copia que puede modificar." },
-        { "t": "Escuchar y hablar", "d": "Los mazos de idiomas se leen en voz alta y revisan la pronunciación." },
-        { "t": "Sin anuncios ni rastreo", "d": "Sin analítica y sin recopilar datos de los alumnos." }
+        {
+          "t": "Comparte un enlace",
+          "d": "Cada mazo tiene un enlace web que se abre en la app."
+        },
+        {
+          "t": "Seguir o clonar",
+          "d": "Quien lo sigue recibe tus cambios. Quien lo clona tiene una copia que puede modificar."
+        },
+        {
+          "t": "Escuchar y hablar",
+          "d": "Los mazos de idiomas se leen en voz alta y revisan la pronunciación."
+        },
+        {
+          "t": "Sin anuncios ni rastreo",
+          "d": "Sin analítica y sin recopilar datos de los alumnos."
+        }
       ],
       "sections": [
-        { "h": "Arma el mazo a tu manera", "p": "Escribe las tarjetas, pega una lista de una hoja de cálculo, importa un archivo de Anki o pídele a una IA que las escriba.", "alt": "Pegando una lista de tarjetas en Loopky" },
-        { "h": "Tu perfil es tu curso", "p": "Tu perfil muestra todos los mazos que publicas, así que un solo enlace cubre todo el curso.", "alt": "Un perfil de Loopky con la lista de sus mazos" }
+        {
+          "h": "Arma el mazo a tu manera",
+          "p": "Escribe las tarjetas, pega una lista de una hoja de cálculo, importa un archivo de Anki o pídele a una IA que las escriba.",
+          "alt": "Pegando una lista de tarjetas en Loopky"
+        },
+        {
+          "h": "Tu perfil es tu curso",
+          "p": "Tu perfil muestra todos los mazos que publicas, así que un solo enlace cubre todo el curso.",
+          "alt": "Un perfil de Loopky con la lista de sus mazos"
+        }
       ],
       "faq": [
-        ["¿Mis alumnos necesitan una cuenta de correo?", "No. Entran con una clave Pubky o crean una cuenta en la app."],
-        ["¿Puedo ver el progreso de mis alumnos?", "No. El progreso es de cada alumno y no hay panel para docentes."],
-        ["¿Pueden unirse alumnos con iPhone?", "Sí. Pueden instalar Loopky desde el App Store o abrir la página del mazo en el navegador."]
+        [
+          "¿Mis alumnos necesitan una cuenta de correo?",
+          "No. Entran con una clave Pubky o crean una cuenta en la app."
+        ],
+        [
+          "¿Puedo ver el progreso de mis alumnos?",
+          "No. El progreso es de cada alumno y no hay panel para docentes."
+        ],
+        [
+          "¿Pueden unirse alumnos con iPhone?",
+          "Sí. Pueden instalar Loopky desde el App Store o abrir la página del mazo en el navegador."
+        ]
       ]
     },
     "ai-flashcards": {
-      "title": "Flashcards con IA en Claude, ChatGPT y Gemini, con importación de Anki · Loopky",
+      "title": "Crear flashcards con IA: Claude, ChatGPT o Gemini · Loopky",
       "desc": "Dale a Claude, ChatGPT o Gemini un tema, un PDF, tus apuntes o un mazo de Anki. Escribe y publica flashcards para estudiar en tu teléfono con repetición espaciada. Conector para Claude, plugin para Claude Code y Codex.",
       "crumb": "Flashcards hechas con IA",
       "card": "Flashcards hechas con IA",
       "blurb": "Claude, ChatGPT o Gemini escriben el mazo por ti.",
       "eyebrow": "Creador de flashcards con IA",
-      "h1": "Deja que tu IA escriba las flashcards",
+      "h1": "Crea flashcards con Claude, ChatGPT o Gemini",
       "lead": "Dale a Claude, ChatGPT o Gemini un tema o un archivo. Escribe las tarjetas y publica el mazo en tu teléfono.",
-      "heroAlt": "",
+      "heroAlt": "El mazo terminado en Loopky",
       "features": [
-        { "t": "Cualquier archivo, cualquier tema", "d": "PDFs, diapositivas, hojas de cálculo, una foto de la pizarra, subtítulos o solo una idea." },
-        { "t": "Ve las tarjetas antes", "d": "Tu IA revisa cada tarjeta y te muestra la lista antes de publicar nada." },
-        { "t": "Tu perfil sigue siendo tuyo", "d": "Apruebas el inicio de sesión en tu teléfono. Gestiona mazos y nunca publica ni sigue a nadie." },
-        { "t": "Funciona donde funciona tu IA", "d": "En la app de IA que ya usas, en tu computadora o en el navegador. No tienes que instalar nada." }
+        {
+          "t": "Cualquier archivo, cualquier tema",
+          "d": "PDFs, diapositivas, hojas de cálculo, una foto de la pizarra, subtítulos o solo una idea."
+        },
+        {
+          "t": "Ve las tarjetas antes",
+          "d": "Tu IA revisa cada tarjeta y te muestra la lista antes de publicar nada."
+        },
+        {
+          "t": "Tu perfil sigue siendo tuyo",
+          "d": "Apruebas el inicio de sesión en tu teléfono. Gestiona mazos y nunca publica ni sigue a nadie."
+        },
+        {
+          "t": "Funciona donde funciona tu IA",
+          "d": "En la app de IA que ya usas, en tu computadora o en el navegador. No tienes que instalar nada."
+        }
       ],
-      "promptH": "El prompt",
+      "promptH": "ChatGPT, Gemini y otros: usa el prompt",
       "promptP": "Pega esto en tu IA y completa el tema o adjunta un archivo. Tú apruebas el inicio de sesión en tu teléfono.",
       "sections": [
-        { "h": "Luego estúdialo en tu teléfono", "p": "El mazo aparece en Loopky, listo para la repetición espaciada, con audio en los mazos de idiomas. Revisa si las tarjetas escritas con IA tienen errores.", "alt": "El mazo terminado en Loopky" },
-        { "h": "Nada que instalar", "p": "Tu IA instala Loopky por su cuenta, en macOS o Linux, incluso cuando chateas con ella en el navegador. También sirven Homebrew, un paquete .deb y Docker. En Windows, usa el conector de Loopky para Claude.", "link": "Ver la documentación de la CLI" }
+        {
+          "h": "Flashcards en Claude en tres pasos",
+          "p": "Loopky tiene un conector para Claude, en el navegador, en el escritorio y en el móvil. No hay nada que instalar.",
+          "points": [
+            "En Claude, abre Configuración → Conectores, busca Loopky y conéctalo. Apruebas el inicio de sesión una vez en tu teléfono.",
+            "Pide las tarjetas: \"Haz 30 flashcards con estos apuntes\", con tus apuntes o el tema en el chat.",
+            "Revisa la lista que te muestra Claude, dile que la publique y abre Loopky para estudiar."
+          ],
+          "link": "Abrir Loopky en el directorio de Claude"
+        },
+        {
+          "h": "Luego estúdialo en tu teléfono",
+          "p": "El mazo aparece en Loopky, listo para la repetición espaciada, con audio en los mazos de idiomas. Revisa si las tarjetas escritas con IA tienen errores.",
+          "alt": "Calificando una tarjeta, cada botón muestra su próximo repaso"
+        },
+        {
+          "h": "Nada que instalar",
+          "p": "Tu IA instala Loopky por su cuenta, en macOS o Linux, incluso cuando chateas con ella en el navegador. También sirven Homebrew, un paquete .deb y Docker. En Windows, usa el conector de Loopky para Claude.",
+          "link": "Ver la documentación de la CLI"
+        }
       ],
       "faq": [
-        ["¿Necesito saber programar?", "No. Pega el prompt en tu IA, añade tu tema o archivo, y ella hace cada paso sola. Funciona en apps de chat con IA y en agentes como Claude Code, Codex y Gemini CLI."],
-        ["¿Hay un conector de Loopky para Claude?", "Sí, para Claude en el navegador, la app de escritorio y la app del móvil. Abre Configuración → Conectores, busca Loopky en el directorio de conectores (https://claude.ai/directory/loopky), conéctalo y aprueba el inicio de sesión una vez en Pubky Ring. Después pídele flashcards a Claude. No hay nada que instalar. Solo gestiona mazos y tarjetas de Loopky, recibe las tarjetas por el chat y no desde archivos de tu ordenador, y no puede subir un .apkg de Anki."],
-        ["¿Hay un plugin para Claude Code o Codex?", "Sí. En Claude Code, ejecuta /plugin marketplace add jvsena42/loopky y luego /plugin install loopky@loopky. En Codex, ejecuta codex plugin marketplace add jvsena42/loopky y luego codex plugin add loopky@loopky. Después solo pide flashcards: el plugin conoce cada paso, así que no necesitas prompt."],
-        ["¿La IA puede importar mis mazos de Anki?", "Sí. loopky import deck.apkg importa un paquete de Anki, y --dry-run muestra antes el resultado."],
-        ["¿Qué no puede hacer la herramienta?", "No puede publicar, seguir a personas ni editar tu perfil. Solo gestiona mazos y tarjetas."],
-        ["¿Funciona en Claude Code en la web o en Codex?", "Sí. En Claude Code en la web, el conector de Loopky es el camino fácil: nada que instalar y ningún host que permitir. La CLI también funciona, cuando tu sandbox puede llegar a los hosts de Loopky, que ninguno de los dos deja pasar por defecto: pide al agente que ejecute loopky doctor, que los enumera y dice dónde añadirlos. En Codex, deja desactivada la opción de solo GET/HEAD/OPTIONS. Un sandbox que inspecciona TLS funciona una vez que su certificado se indica con SSL_CERT_FILE."],
-        ["¿Qué archivos puede convertir en tarjetas?", "Todo lo que tu IA pueda leer: PDFs, archivos de Word y PowerPoint, hojas de cálculo, fotos de apuntes, subtítulos y páginas web."]
+        [
+          "¿Necesito saber programar?",
+          "No. Pega el prompt en tu IA, añade tu tema o archivo, y ella hace cada paso sola. Funciona en apps de chat con IA y en agentes como Claude Code, Codex y Gemini CLI."
+        ],
+        [
+          "¿Hay un conector de Loopky para Claude?",
+          "Sí, para Claude en el navegador, la app de escritorio y la app del móvil. Abre Configuración → Conectores, busca Loopky en el directorio de conectores (https://claude.ai/directory/loopky), conéctalo y aprueba el inicio de sesión una vez en Pubky Ring. Después pídele flashcards a Claude. No hay nada que instalar. Solo gestiona mazos y tarjetas de Loopky, recibe las tarjetas por el chat y no desde archivos de tu ordenador, y no puede subir un .apkg de Anki."
+        ],
+        [
+          "¿Hay un plugin para Claude Code o Codex?",
+          "Sí. En Claude Code, ejecuta /plugin marketplace add jvsena42/loopky y luego /plugin install loopky@loopky. En Codex, ejecuta codex plugin marketplace add jvsena42/loopky y luego codex plugin add loopky@loopky. Después solo pide flashcards: el plugin conoce cada paso, así que no necesitas prompt."
+        ],
+        [
+          "¿La IA puede importar mis mazos de Anki?",
+          "Sí. loopky import deck.apkg importa un paquete de Anki, y --dry-run muestra antes el resultado."
+        ],
+        [
+          "¿Qué no puede hacer la herramienta?",
+          "No puede publicar, seguir a personas ni editar tu perfil. Solo gestiona mazos y tarjetas."
+        ],
+        [
+          "¿Funciona en Claude Code en la web o en Codex?",
+          "Sí. En Claude Code en la web, el conector de Loopky es el camino fácil: nada que instalar y ningún host que permitir. La CLI también funciona, cuando tu sandbox puede llegar a los hosts de Loopky, que ninguno de los dos deja pasar por defecto: pide al agente que ejecute loopky doctor, que los enumera y dice dónde añadirlos. En Codex, deja desactivada la opción de solo GET/HEAD/OPTIONS. Un sandbox que inspecciona TLS funciona una vez que su certificado se indica con SSL_CERT_FILE."
+        ],
+        [
+          "¿Qué archivos puede convertir en tarjetas?",
+          "Todo lo que tu IA pueda leer: PDFs, archivos de Word y PowerPoint, hojas de cálculo, fotos de apuntes, subtítulos y páginas web."
+        ]
       ]
     },
     "spaced-repetition": {
@@ -288,18 +723,51 @@
       "lead": "Repasa cada tarjeta justo antes de olvidarla, un poco más tarde cada vez. Con diez minutos al día basta.",
       "heroAlt": "Calificando una tarjeta, cada botón muestra su próximo repaso",
       "features": [
-        { "t": "La curva del olvido", "d": "La memoria se desvanece rápido después de aprender. Cada repaso lo frena." },
-        { "t": "El efecto de espaciado", "d": "Sesiones cortas durante muchos días rinden más que un solo atracón." },
-        { "t": "El efecto de prueba", "d": "Recordar una respuesta la refuerza más que releerla." }
+        {
+          "t": "La curva del olvido",
+          "d": "La memoria se desvanece rápido después de aprender. Cada repaso lo frena."
+        },
+        {
+          "t": "El efecto de espaciado",
+          "d": "Sesiones cortas durante muchos días rinden más que un solo atracón."
+        },
+        {
+          "t": "El efecto de prueba",
+          "d": "Recordar una respuesta la refuerza más que releerla."
+        }
       ],
       "sections": [
-        { "h": "Cómo programa Loopky una tarjeta", "p": "Califícate después de cada tarjeta. Cada botón muestra exactamente cuándo vuelve.", "alt": "La pantalla Hoy de Loopky con la cola del día", "table": "intervals" },
-        { "h": "Tarjetas que se quedan", "p": "Las buenas tarjetas son pequeñas y concretas.", "points": ["Un dato por tarjeta", "Haz una pregunta, no afirmes un dato", "Agrega una frase o una imagen", "Califícate con honestidad"], "alt": "Las tarjetas de un mazo, un dato en cada una" }
+        {
+          "h": "Cómo programa Loopky una tarjeta",
+          "p": "Califícate después de cada tarjeta. Cada botón muestra exactamente cuándo vuelve.",
+          "alt": "La pantalla Hoy de Loopky con la cola del día",
+          "table": "intervals"
+        },
+        {
+          "h": "Tarjetas que se quedan",
+          "p": "Las buenas tarjetas son pequeñas y concretas.",
+          "points": [
+            "Un dato por tarjeta",
+            "Haz una pregunta, no afirmes un dato",
+            "Agrega una frase o una imagen",
+            "Califícate con honestidad"
+          ],
+          "alt": "Las tarjetas de un mazo, un dato en cada una"
+        }
       ],
       "faq": [
-        ["¿Cuántas tarjetas debo estudiar al día?", "Empieza con 10 a 20 tarjetas nuevas y todos tus repasos pendientes. La meta por defecto de Loopky es 10 tarjetas nuevas."],
-        ["¿Es mejor que releer los apuntes?", "Sí. Las investigaciones sobre espaciado y prueba muestran que recordar a intervalos espaciados supera a releer y a estudiar todo de golpe."],
-        ["¿Qué algoritmo usa Loopky?", "Intervalos fijos por botón: menos de 10 minutos, luego 1, 3 y 7 días por defecto, cada uno ajustable hasta 365."]
+        [
+          "¿Cuántas tarjetas debo estudiar al día?",
+          "Empieza con 10 a 20 tarjetas nuevas y todos tus repasos pendientes. La meta por defecto de Loopky es 10 tarjetas nuevas."
+        ],
+        [
+          "¿Es mejor que releer los apuntes?",
+          "Sí. Las investigaciones sobre espaciado y prueba muestran que recordar a intervalos espaciados supera a releer y a estudiar todo de golpe."
+        ],
+        [
+          "¿Qué algoritmo usa Loopky?",
+          "Intervalos fijos por botón: menos de 10 minutos, luego 1, 3 y 7 días por defecto, cada uno ajustable hasta 365."
+        ]
       ]
     },
     "compare": {
@@ -313,32 +781,99 @@
       "lead": "Lo que mejor hace cada una y cuál encaja con tu forma de aprender.",
       "heroAlt": "La pantalla Hoy de Loopky en una tableta",
       "features": [
-        { "t": "Elige Loopky", "d": "Gratis y sin anuncios, con práctica oral, mazos compartidos por enlace, mazos hechos con IA, y tus mazos de Anki vienen contigo." },
-        { "t": "Quédate con Anki", "d": "Si dependes de FSRS, estudio totalmente sin conexión, archivos de audio, LaTeX o plantillas personalizadas." },
-        { "t": "Elige Quizlet", "d": "Si tu clase ya lo usa y prefieres juegos antes que repetición espaciada." }
+        {
+          "t": "Elige Loopky",
+          "d": "Gratis y sin anuncios, con práctica oral, mazos compartidos por enlace, mazos hechos con IA, y tus mazos de Anki vienen contigo."
+        },
+        {
+          "t": "Quédate con Anki",
+          "d": "Si dependes de FSRS, estudio totalmente sin conexión, archivos de audio, LaTeX o plantillas personalizadas."
+        },
+        {
+          "t": "Elige Quizlet",
+          "d": "Si tu clase ya lo usa y prefieres juegos antes que repetición espaciada."
+        }
       ],
       "table": {
         "h": "Lado a lado",
-        "head": ["", "Loopky", "Anki", "Quizlet"],
+        "head": [
+          "",
+          "Loopky",
+          "Anki",
+          "Quizlet"
+        ],
         "rows": [
-          ["Precio", "Gratis, sin anuncios", "Gratis; app de pago en iPhone", "Gratis con anuncios; plan de pago"],
-          ["Abre mazos de Anki", "Sí", "Sí", "No"],
-          ["Programación", "Intervalos fijos que tú defines", "FSRS o SM-2", "Modos de estudio"],
-          ["Lee las tarjetas en voz alta", "Sí, 35 idiomas", "Con configuración", "Sí"],
-          ["Revisión de pronunciación", "Sí", "Con complementos", "No es una función principal"],
-          ["Compartir por enlace", "Sí", "Mazos compartidos en AnkiWeb", "Sí"],
-          ["Estudio totalmente sin conexión", "No", "Sí", "Limitado"],
-          ["Código abierto", "Sí", "Sí", "No"]
+          [
+            "Precio",
+            "Gratis, sin anuncios",
+            "Gratis; app de pago en iPhone",
+            "Gratis con anuncios; plan de pago"
+          ],
+          [
+            "Abre mazos de Anki",
+            "Sí",
+            "Sí",
+            "No"
+          ],
+          [
+            "Programación",
+            "Intervalos fijos que tú defines",
+            "FSRS o SM-2",
+            "Modos de estudio"
+          ],
+          [
+            "Lee las tarjetas en voz alta",
+            "Sí, 35 idiomas",
+            "Con configuración",
+            "Sí"
+          ],
+          [
+            "Revisión de pronunciación",
+            "Sí",
+            "Con complementos",
+            "No es una función principal"
+          ],
+          [
+            "Compartir por enlace",
+            "Sí",
+            "Mazos compartidos en AnkiWeb",
+            "Sí"
+          ],
+          [
+            "Estudio totalmente sin conexión",
+            "No",
+            "Sí",
+            "Limitado"
+          ],
+          [
+            "Código abierto",
+            "Sí",
+            "Sí",
+            "No"
+          ]
         ],
         "note": "Las otras apps cambian con el tiempo. Consulta sus sitios para ver los precios actuales."
       },
       "sections": [
-        { "h": "¿Vienes de Anki?", "p": "Exporta cada mazo como .apkg y ábrelo en Loopky. Texto, imágenes y cloze se importan, y las pantallas grandes tienen diseño de dos paneles.", "alt": "La biblioteca de mazos de Loopky en una tableta" }
+        {
+          "h": "¿Vienes de Anki?",
+          "p": "Exporta cada mazo como .apkg y ábrelo en Loopky. Texto, imágenes y cloze se importan, y las pantallas grandes tienen diseño de dos paneles.",
+          "alt": "La biblioteca de mazos de Loopky en una tableta"
+        }
       ],
       "faq": [
-        ["¿Loopky es mejor que Anki?", "Para muchos, sí. Es más simple, gratis en el teléfono y trae práctica oral y mazos compartidos. Anki tiene FSRS, estudio totalmente sin conexión, audio y LaTeX."],
-        ["¿Cuál es una alternativa gratis a Quizlet?", "Loopky es gratis, sin anuncios ni plan de pago, y usa repetición espaciada."],
-        ["¿Cómo me paso desde Anki?", "Exporta cada mazo de Anki como .apkg con multimedia e impórtalo en Loopky. El historial de repasos empieza de cero."]
+        [
+          "¿Loopky es mejor que Anki?",
+          "Para muchos, sí. Es más simple, gratis en el teléfono y trae práctica oral y mazos compartidos. Anki tiene FSRS, estudio totalmente sin conexión, audio y LaTeX."
+        ],
+        [
+          "¿Cuál es una alternativa gratis a Quizlet?",
+          "Loopky es gratis, sin anuncios ni plan de pago, y usa repetición espaciada."
+        ],
+        [
+          "¿Cómo me paso desde Anki?",
+          "Exporta cada mazo de Anki como .apkg con multimedia e impórtalo en Loopky. El historial de repasos empieza de cero."
+        ]
       ]
     },
     "faq": {
@@ -352,18 +887,54 @@
       "lead": "Cuánto cuesta, dónde funciona, qué importa y adónde van tus datos.",
       "heroAlt": "La pantalla Hoy de Loopky con la cola del día",
       "faq": [
-        ["¿Qué es Loopky?", "Una app de flashcards gratis con repetición espaciada. Creas o importas mazos, estudias unos minutos al día y cada tarjeta vuelve justo antes de que la olvides."],
-        ["¿De verdad es gratis?", "Sí. Sin precio, sin suscripción, sin anuncios y sin compras dentro de la app. El código es abierto con licencia MIT."],
-        ["¿Dónde funciona?", "Android 10 o posterior, en teléfonos y tabletas. En iPhone y iPad, con iOS 18.2 o posterior, desde el App Store. En el Mac también funciona la misma app del App Store. En la computadora, una herramienta de línea de comandos también gestiona los mazos."],
-        ["¿Puedo importar mazos de Anki?", "Sí: .apkg con texto, imágenes y cloze, además de .txt, .csv y listas pegadas. El audio, LaTeX y el historial de repasos no se importan."],
-        ["¿Cómo programa las tarjetas?", "Intervalos fijos por botón: menos de 10 minutos para Otra vez, luego 1, 3 y 7 días por defecto, cada uno ajustable hasta 365."],
-        ["¿Puede leer las tarjetas en voz alta?", "Sí, en 35 idiomas y variantes, y el modo Hablar revisa tu pronunciación."],
-        ["¿Puedo compartir mazos?", "Sí. Publica un mazo y comparte su enlace. Otras personas pueden seguirlo o clonarlo."],
-        ["¿Mis mazos son privados?", "No. Los mazos publicados son públicos y se pueden buscar. Tu progreso de estudio queda bajo tu propia clave."],
-        ["¿Cómo inicio sesión?", "Con una clave Pubky a través de la app Pubky Ring, o creando una cuenta en la app. Sin correo ni contraseña."],
-        ["¿Loopky me rastrea?", "No. Sin analítica, sin telemetría, sin informes de fallos, sin anuncios."],
-        ["¿Funciona sin conexión?", "En parte. Los repasos sin conexión se guardan y se envían después, pero cargar mazos requiere conexión."],
-        ["¿Una IA puede crear mazos por mí?", "Sí. La herramienta de línea de comandos está hecha para agentes de IA como Claude, ChatGPT y Gemini."]
+        [
+          "¿Qué es Loopky?",
+          "Una app de flashcards gratis con repetición espaciada. Creas o importas mazos, estudias unos minutos al día y cada tarjeta vuelve justo antes de que la olvides."
+        ],
+        [
+          "¿De verdad es gratis?",
+          "Sí. Sin precio, sin suscripción, sin anuncios y sin compras dentro de la app. El código es abierto con licencia MIT."
+        ],
+        [
+          "¿Dónde funciona?",
+          "Android 10 o posterior, en teléfonos y tabletas. En iPhone y iPad, con iOS 18.2 o posterior, desde el App Store. En el Mac también funciona la misma app del App Store. En la computadora, una herramienta de línea de comandos también gestiona los mazos."
+        ],
+        [
+          "¿Puedo importar mazos de Anki?",
+          "Sí: .apkg con texto, imágenes y cloze, además de .txt, .csv y listas pegadas. El audio, LaTeX y el historial de repasos no se importan."
+        ],
+        [
+          "¿Cómo programa las tarjetas?",
+          "Intervalos fijos por botón: menos de 10 minutos para Otra vez, luego 1, 3 y 7 días por defecto, cada uno ajustable hasta 365."
+        ],
+        [
+          "¿Puede leer las tarjetas en voz alta?",
+          "Sí, en 35 idiomas y variantes, y el modo Hablar revisa tu pronunciación."
+        ],
+        [
+          "¿Puedo compartir mazos?",
+          "Sí. Publica un mazo y comparte su enlace. Otras personas pueden seguirlo o clonarlo."
+        ],
+        [
+          "¿Mis mazos son privados?",
+          "No. Los mazos publicados son públicos y se pueden buscar. Tu progreso de estudio queda bajo tu propia clave."
+        ],
+        [
+          "¿Cómo inicio sesión?",
+          "Con una clave Pubky a través de la app Pubky Ring, o creando una cuenta en la app. Sin correo ni contraseña."
+        ],
+        [
+          "¿Loopky me rastrea?",
+          "No. Sin analítica, sin telemetría, sin informes de fallos, sin anuncios."
+        ],
+        [
+          "¿Funciona sin conexión?",
+          "En parte. Los repasos sin conexión se guardan y se envían después, pero cargar mazos requiere conexión."
+        ],
+        [
+          "¿Una IA puede crear mazos por mí?",
+          "Sí. La herramienta de línea de comandos está hecha para agentes de IA como Claude, ChatGPT y Gemini."
+        ]
       ]
     }
   }

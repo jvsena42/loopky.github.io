@@ -26,6 +26,8 @@ assets/img/           icon, screenshots, share image
 anki-alternative/ … faq/   the guide pages in English, one per kind of learner
 pt-br/ es/ fr/ de/ it/ ja/ ko/ vi/ zh-hans/ zh-hant/
                       the same guides in the other ten languages
+decks/                a page for each deck chosen in tools/public-decks.mjs, cards included
+assets/js/apkg.js     the .apkg converter on /open-apkg-file/
 tools/guides/*.json   the guides' words, one file per language
 tools/build-guides.mjs  builds the guide pages and sitemap.xml from them
 assets/img/guides/    app screenshots the guides show
@@ -180,7 +182,14 @@ That writes every guide page and `sitemap.xml`. `tools/check.mjs` runs the same
 build in `--check` mode and fails when the output is stale, and it fails when a
 language's JSON drifts from `en.json` (a missing key, a question too few). Adding a
 guide means a slug in `tools/guides.mjs`, a layout entry, and the text in all eleven
-files. The pages carry no script beyond the theme and the language picker.
+files. The pages carry no script beyond the theme and the language picker, apart from
+the copy button beside a prompt and the converter on `/open-apkg-file/`.
+
+That converter (`assets/js/apkg.js`) reads an Anki `.apkg` in the browser and saves its
+text as CSV or TXT. Nothing is uploaded, and the page says so, so keep it that way. It
+unpacks the zip and walks the SQLite file itself, with no library. The newest Anki
+format is zstd-compressed: it opens where the browser can unpack that, and elsewhere
+the page asks for an export with "Support older Anki versions" ticked.
 
 A question asked in some countries only gets a **local guide** instead.
 `LOCAL_GUIDES` in `tools/guides.mjs` holds groups of them: one topic, one page per
@@ -275,6 +284,25 @@ The few words a page adds around the decks (the button, the card count, "other
 languages") live in `tools/learn-english.mjs`, one entry per language. A deck in a
 language with no entry there gets no page, and `tools/check.mjs` notes it. Those
 strings were not written by native speakers; have them read before trusting them.
+
+Each page prints the 200 most common words and the opening phrases of its big deck,
+read from `tools/deck-samples.json`. Somebody who searches for what English words mean
+in Oromo wants that list, not a description of it.
+
+## Deck pages
+
+`/decks/` lists the decks chosen in `tools/public-decks.mjs`, and each has a page of its
+own, `/decks/{slug}/`, in the language it is written in: title, description, and its
+first hundred cards, or every card when it is a list of facts. They exist for the same
+reason as the learn-English pages: `deck/` is `noindex` and answers every deck.
+
+Only the maintainer's own accounts are listed (jvsena42 and Talos). A static page
+outlives a deck its author deletes, so nobody else's deck goes here. Decks built on
+somebody's characters are left out, and so are decks whose cards are only pictures.
+
+`node tools/fetch-decks.mjs` refreshes these too; rebuild after it. In Portuguese and
+Spanish, where the full English course is one of these decks, "Learn English" links to
+that page.
 
 ## Privacy, terms and support
 

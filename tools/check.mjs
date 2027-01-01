@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { stamp, PAGES, GUIDES, ALL_PAGES } from './stamp-assets.mjs';
 import { SLUGS, LOCALES, HOME_FILES, LEGAL, LEGAL_FILES, LOCAL_PAGES, LOCAL_FILES, localeOf } from './guides.mjs';
 import { DECKS_FILE, LANGS, learnFiles, builtLangs } from './learn-english.mjs';
+import { DECK_FILES } from './public-decks.mjs';
 
 const problems = [];
 const notes = [];
@@ -33,11 +34,13 @@ const legal = Object.fromEntries(LEGAL_FILES.map((p) => [p, read(p)]));
    the deck snapshot. */
 const snapshot = JSON.parse(read(DECKS_FILE));
 const learn = Object.fromEntries(learnFiles(snapshot).map((p) => [p, read(p)]));
-const everyPage = { ...pages, ...guides, ...homes, ...legal, ...learn };
+/* The deck hub and one page per deck chosen in tools/public-decks.mjs. */
+const decks = Object.fromEntries(DECK_FILES.map((p) => [p, read(p)]));
+const everyPage = { ...pages, ...guides, ...homes, ...legal, ...learn, ...decks };
 
 /* ---- 1. every script parses ---- */
 
-const scripts = ['assets/js/i18n.js', 'assets/js/discover.js', 'assets/js/app.js', 'assets/js/webmcp.js', 'assets/js/link.js', 'tools/indexnow.mjs', 'tools/a11y-check.mjs', 'tools/fetch-featured.mjs'];
+const scripts = ['assets/js/i18n.js', 'assets/js/discover.js', 'assets/js/app.js', 'assets/js/webmcp.js', 'assets/js/link.js', 'assets/js/apkg.js', 'tools/indexnow.mjs', 'tools/fetch-decks.mjs', 'tools/a11y-check.mjs', 'tools/fetch-featured.mjs'];
 for (const f of scripts) {
   try {
     execFileSync(process.execPath, ['--check', new URL('../' + f, import.meta.url).pathname],
@@ -302,8 +305,8 @@ if (upload && Number(upload[1]) >= 4 && !/include-hidden-files:\s*true/.test(wor
 }
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 /* One home page per language, one guide page per language and guide, and the three
-   English legal pages, and the learn-English pages. */
-const expected = SUPPORTED.length + GUIDES.length + LEGAL_FILES.length + Object.keys(learn).length;
+   English legal pages, the learn-English pages and the deck pages. */
+const expected = SUPPORTED.length + GUIDES.length + LEGAL_FILES.length + Object.keys(learn).length + DECK_FILES.length;
 if (locs.length !== expected) {
   fail(`sitemap.xml lists ${locs.length} URLs, expected ${expected}`);
 }
@@ -326,7 +329,7 @@ if (!canonical) {
     ...locs.map((l) => ['sitemap.xml', l]),
     ...[...sitemap.matchAll(/<xhtml:link[^>]*href="([^"]+)"/g)].map((m) => ['sitemap.xml hreflang', m[1]]),
     ...[...read('robots.txt').matchAll(/^Sitemap:\s*(\S+)/gm)].map((m) => ['robots.txt', m[1]]),
-    ...Object.entries({ ...guides, ...legal, ...learn }).flatMap(([page, src]) => [
+    ...Object.entries({ ...guides, ...legal, ...learn, ...decks }).flatMap(([page, src]) => [
       ...src.matchAll(/<link rel="canonical" href="([^"]+)"/g),
       ...src.matchAll(/<meta property="og:(?:url|image)" content="([^"]+)"/g),
     ].map((m) => [page, m[1]])),
@@ -374,6 +377,19 @@ for (const [page, src] of Object.entries(learn)) {
     if (!src.includes(`hreflang="${code}"`)) fail(`${page} has no hreflang for "${code}"`);
   }
   if ((src.match(/<h1[\s>]/g) ?? []).length !== 1) fail(`${page} should have exactly one <h1>`);
+}
+/* The deck pages too, each in one language, so without alternates. A page without its
+   cards is the description alone, which the noindex deck page already had. */
+for (const [page, src] of Object.entries(decks)) {
+  const url = canonical && canonical + page.replace('index.html', '');
+  const own = /<link rel="canonical" href="([^"]+)"/.exec(src)?.[1];
+  if (own !== url) fail(`${page} has canonical ${own}, expected ${url}`);
+  if (!locs.includes(url)) fail(`sitemap.xml does not list ${url}`);
+  if (/noindex/.test(src)) fail(`${page} must not carry noindex`);
+  if (!/<title>[^<]{10,}<\/title>/.test(src)) fail(`${page} has no real <title>`);
+  if (!/<meta name="description" content="[^"]{20,}">/.test(src)) fail(`${page} has no meta description`);
+  if ((src.match(/<h1[\s>]/g) ?? []).length !== 1) fail(`${page} should have exactly one <h1>`);
+  if (page !== DECK_FILES[0] && (src.match(/<li><b/g) ?? []).length < 20) fail(`${page} prints fewer than 20 cards; run node tools/fetch-decks.mjs`);
 }
 /* A deck whose language has no entry in LANGS gets no page, which is easy to miss. */
 for (const d of snapshot.decks) {
@@ -542,7 +558,7 @@ for (const page of ['deck/index.html', 'profile/index.html', 'recap/index.html']
 
 /* Every indexable page says something on its own. The share pages are noindex and
    are covered by their notes above. */
-for (const [page, src] of Object.entries({ 'index.html': html, ...homes, ...guides, ...legal, ...learn })) {
+for (const [page, src] of Object.entries({ 'index.html': html, ...homes, ...guides, ...legal, ...learn, ...decks })) {
   const n = mainText(src);
   if (n < 300) fail(`${page} has ${n} characters in <main> without JavaScript; a crawler or an assistant reads next to nothing`);
 }

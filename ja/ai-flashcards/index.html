@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI で単語カードを作る：Claude、ChatGPT、Gemini、Anki インポート対応 · Loopky</title>
+<title>AI で単語カードを作成：Claude、ChatGPT、Gemini · Loopky</title>
 <meta name="description" content="トピック、PDF、ノート、Anki デッキを Claude、ChatGPT、Gemini に渡すだけ。AI が単語カードを書いて公開し、スマートフォンで間隔反復を使って学べます。Claude 用のコネクタと、Claude Code・Codex 用のプラグインもあります。">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
@@ -31,14 +31,14 @@
 <meta property="og:site_name" content="Loopky">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:url" content="https://loopky.app/ja/ai-flashcards/">
-<meta property="og:title" content="AI で単語カードを作る：Claude、ChatGPT、Gemini、Anki インポート対応 · Loopky">
+<meta property="og:title" content="AI で単語カードを作成：Claude、ChatGPT、Gemini · Loopky">
 <meta property="og:description" content="トピック、PDF、ノート、Anki デッキを Claude、ChatGPT、Gemini に渡すだけ。AI が単語カードを書いて公開し、スマートフォンで間隔反復を使って学べます。Claude 用のコネクタと、Claude Code・Codex 用のプラグインもあります。">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI で単語カードを作る：Claude、ChatGPT、Gemini、Anki インポート対応 · Loopky">
+<meta name="twitter:title" content="AI で単語カードを作成：Claude、ChatGPT、Gemini · Loopky">
 <meta name="twitter:description" content="トピック、PDF、ノート、Anki デッキを Claude、ChatGPT、Gemini に渡すだけ。AI が単語カードを書いて公開し、スマートフォンで間隔反復を使って学べます。Claude 用のコネクタと、Claude Code・Codex 用のプラグインもあります。">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky、間隔反復で覚える無料の単語カードアプリ">
@@ -62,7 +62,7 @@ function iosShots() {
 }
 </script>
 
-<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+<link rel="stylesheet" href="../../assets/css/style.css?v=12bad7e2">
 
 <script type="application/ld+json">
 {
@@ -71,13 +71,13 @@ function iosShots() {
     {
       "@type": "Article",
       "@id": "https://loopky.app/ja/ai-flashcards/#page",
-      "headline": "単語カードは AI に書かせる",
-      "name": "AI で単語カードを作る：Claude、ChatGPT、Gemini、Anki インポート対応 · Loopky",
+      "headline": "Claude、ChatGPT、Gemini で単語カードを作る",
+      "name": "AI で単語カードを作成：Claude、ChatGPT、Gemini · Loopky",
       "description": "トピック、PDF、ノート、Anki デッキを Claude、ChatGPT、Gemini に渡すだけ。AI が単語カードを書いて公開し、スマートフォンで間隔反復を使って学べます。Claude 用のコネクタと、Claude Code・Codex 用のプラグインもあります。",
       "url": "https://loopky.app/ja/ai-flashcards/",
       "inLanguage": "ja",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-25",
+      "dateModified": "2027-01-01",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -212,7 +212,7 @@ function iosShots() {
 <main id="main">
 
 <section class="ghero">
-  <div class="wrap ghero-in ghero-wide">
+  <div class="wrap ghero-in">
     <div class="ghero-copy">
       <nav class="crumbs" aria-label="Breadcrumb">
         <ol>
@@ -221,7 +221,7 @@ function iosShots() {
         </ol>
       </nav>
       <p class="eyebrow">AI 単語カードメーカー</p>
-      <h1>単語カードは AI に書かせる</h1>
+      <h1>Claude、ChatGPT、Gemini で単語カードを作る</h1>
       <p class="lead">Claude、ChatGPT、Gemini にトピックかファイルを渡すだけ。カードを書いて、スマートフォンにデッキを公開してくれます。</p>
       <div class="cta-row">
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-ja.png" width="175" height="52" alt="Google Play で手に入れよう"></a>
@@ -230,14 +230,7 @@ function iosShots() {
       <p class="fineprint">無料。広告なし。オープンソース。</p>
     </div>
     <div class="ghero-art">
-      <div class="cli-box cli-hero" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
-<span class="p">$</span> loopky login
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --from-file cards.tsv --dry-run --json
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --tag spanish --from-file cards.tsv \
-    --front-lang es-ES --back-lang en-US --listen --speak
-<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky に表示された完成したデッキ" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -270,9 +263,24 @@ function iosShots() {
 </section>
 
 <section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Claude で単語カードを作る3ステップ</h2>
+      <p>Loopky には Claude 用のコネクタがあり、ブラウザ、デスクトップ、スマートフォンで使えます。インストールは不要です。</p>
+      <ul class="ticks">
+        <li>Claude で 設定 → コネクタ を開き、Loopky を探して接続します。ログインの承認はスマートフォンで一度だけです。</li>
+        <li>「このノートから単語カードを30枚作って」と、ノートやトピックをチャットに入れて頼みます。</li>
+        <li>Claude が見せる一覧を確認して公開を頼み、Loopky を開いて学習します。</li>
+      </ul>
+      <p><a class="textlink" href="https://claude.ai/directory/loopky">Claude のディレクトリで Loopky を開く</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap split">
     <div class="split-copy">
-      <h2>プロンプト</h2>
+      <h2>ChatGPT や Gemini などではプロンプトを使う</h2>
       <p>これを AI に貼り付けて、トピックを埋めるかファイルを添付してください。ログインはスマートフォンで承認します。</p>
     </div>
     <div class="split-art">
@@ -305,29 +313,39 @@ Not installed? Read the skill and follow it:
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
+<section class="section section-alt">
+  <div class="wrap split split-rev">
     <div class="split-copy">
       <h2>あとはスマートフォンで学ぶだけ</h2>
       <p>デッキは Loopky に表示され、すぐに間隔反復で学べます。語学デッキには音声もつきます。AI が書いたカードに間違いがないか確認してください。</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky に表示された完成したデッキ" loading="lazy" decoding="async"><script>iosShots()</script>
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="カードを評価する画面。各ボタンに次の復習日が表示される" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="wrap split split-solo">
+<section class="section">
+  <div class="wrap split">
     <div class="split-copy">
       <h2>インストールは AI におまかせ</h2>
       <p>macOS や Linux でも、ブラウザで AI とチャットしているときでも、AI が自分で Loopky をインストールします。Homebrew、.deb パッケージ、Docker もあります。Windows では Claude 用の Loopky コネクタを使ってください。</p>
       <p><a class="textlink" href="https://github.com/jvsena42/loopky/tree/main/cli">CLI のドキュメントを読む</a></p>
     </div>
+    <div class="split-art">
+      <div class="cli-box" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
+<span class="p">$</span> loopky login
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --from-file cards.tsv --dry-run --json
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --tag spanish --from-file cards.tsv \
+    --front-lang es-ES --back-lang en-US --listen --speak
+<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+    </div>
   </div>
 </section>
 
-<section class="section" id="questions">
+<section class="section section-alt" id="questions">
   <div class="wrap">
     <h2>よくある質問</h2>
     <div class="faqlist">
@@ -379,6 +397,7 @@ Not installed? Read the skill and follow it:
     <h2>Loopky についてもっと</h2>
     <nav class="guide-links" aria-label="Loopky についてもっと">
       <a class="card" href="../../ja/anki-alternative/">Anki から移る人へ<span>.apkg デッキを持ち込んで、アドオンは不要に。</span></a>
+      <a class="card" href="../../ja/open-apkg-file/">.apkg ファイルを開く<span>カードを確認、CSV や TXT で保存。</span></a>
       <a class="card" href="../../ja/language-learning/">語学学習者<span>聞いて、言ってみて、ずっと覚えておく。</span></a>
       <a class="card" href="../../ja/study-while-driving/">運転中に学習<span>車でカードを読み上げ、車のボタンで回答。</span></a>
       <a class="card" href="../../ja/medical-students/">医学生<span>医学部のデッキを、画像と穴埋めごと。</span></a>
@@ -406,6 +425,7 @@ Not installed? Read the skill and follow it:
       <a href="https://apps.apple.com/app/id6818114611">App Store</a>
       <a href="https://github.com/jvsena42/loopky">ソースコード</a>
       <a href="../../learn-english/ja/">英語を学ぶ</a>
+      <a href="../../decks/">できあいのデッキ</a>
       <a href="../../privacy/">プライバシー</a>
       <a href="../../terms/">利用規約</a>
       <a href="../../support/">サポート</a>

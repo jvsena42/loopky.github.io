@@ -97,6 +97,16 @@ Neither. It uses fixed intervals per button: Again brings the card back within 1
 Loopky is on Google Play for Android (https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky) and on the App Store for iPhone, iPad and Mac: https://apps.apple.com/app/id6818114611
 
 
+## Open an .apkg file without Anki
+
+Source: https://loopky.app/open-apkg-file/
+
+An `.apkg` is a deck package exported from Anki. It is a zip file holding a small SQLite database with the notes, plus the pictures and audio. A `.colpkg` is the same for a whole collection.
+
+The page has a converter: choose the file and it shows the first notes with every field, then saves the text of all of them, with tags, as CSV (opens in Excel and Google Sheets) or as tab separated TXT. It runs in the browser and nothing is uploaded. It does not export pictures or audio. Files in the newest Anki format open where the browser can decompress Zstandard; elsewhere, export again from Anki with "Support older Anki versions" ticked.
+
+To study an `.apkg` on a phone, open it in Loopky (Android, iPhone, iPad) and pick the front and back fields. Text, images and cloze come across; audio and review history do not. For TXT or CSV lists no `.apkg` is needed: Loopky imports them directly.
+
 ## Flashcards that talk back, for learning a language
 
 Source: https://loopky.app/language-learning/
