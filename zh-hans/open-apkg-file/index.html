@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>在线打开 .apkg 文件，转换成 CSV 或 TXT · Loopky</title>
+<meta name="description" content="不用安装 Anki，就能查看 .apkg 文件里的卡片，并保存为 CSV 或 TXT。免费，文件不会离开你的设备。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/zh-hans/open-apkg-file/">
+<link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/">
+<link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/">
+<link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:url" content="https://loopky.app/zh-hans/open-apkg-file/">
+<meta property="og:title" content="在线打开 .apkg 文件，转换成 CSV 或 TXT · Loopky">
+<meta property="og:description" content="不用安装 Anki，就能查看 .apkg 文件里的卡片，并保存为 CSV 或 TXT。免费，文件不会离开你的设备。">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="在线打开 .apkg 文件，转换成 CSV 或 TXT · Loopky">
+<meta name="twitter:description" content="不用安装 Anki，就能查看 .apkg 文件里的卡片，并保存为 CSV 或 TXT。免费，文件不会离开你的设备。">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky，一款免费的间隔重复记忆卡应用">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=12bad7e2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/zh-hans/open-apkg-file/#page",
+      "headline": "不用 Anki 也能打开 .apkg 文件",
+      "name": "在线打开 .apkg 文件，转换成 CSV 或 TXT · Loopky",
+      "description": "不用安装 Anki，就能查看 .apkg 文件里的卡片，并保存为 CSV 或 TXT。免费，文件不会离开你的设备。",
+      "url": "https://loopky.app/zh-hans/open-apkg-file/",
+      "inLanguage": "zh-Hans",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/zh-hans/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "打开 .apkg 文件",
+          "item": "https://loopky.app/zh-hans/open-apkg-file/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/zh-hans/open-apkg-file/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": ".apkg 文件是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "记忆卡应用 Anki 的卡组包，里面有一个或多个卡组，以及笔记、图片和音频。.colpkg 是同样的格式，装的是整个收藏。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "在 Android 或 iPhone 上怎么打开 .apkg？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "可以用 Loopky、AnkiDroid 或 AnkiMobile 打开。Loopky 在两个平台上都免费，卡片会从头开始。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "能把 TXT 或 CSV 变成记忆卡吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "能。Loopky 可以直接导入 .txt 和 .csv 文件，也可以粘贴列表，不需要先做成 .apkg。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "会保留图片和音频吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。转换会保存所有字段的文字和标签。想保留图片，请把 .apkg 导入 Loopky。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">语言</span>
+        <select id="lang-select">
+          <option value="../../open-apkg-file/" data-lang="en">English</option>
+          <option value="../../pt-br/open-apkg-file/" data-lang="pt-BR">Português</option>
+          <option value="../../es/open-apkg-file/" data-lang="es">Español</option>
+          <option value="../../fr/open-apkg-file/" data-lang="fr">Français</option>
+          <option value="../../de/open-apkg-file/" data-lang="de">Deutsch</option>
+          <option value="../../it/open-apkg-file/" data-lang="it">Italiano</option>
+          <option value="../../ja/open-apkg-file/" data-lang="ja">日本語</option>
+          <option value="../../ko/open-apkg-file/" data-lang="ko">한국어</option>
+          <option value="../../vi/open-apkg-file/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/open-apkg-file/" data-lang="zh-Hans" selected>简体中文</option>
+          <option value="../../zh-hant/open-apkg-file/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>获取应用</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">打开 .apkg 文件</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">.apkg 查看与转换</p>
+      <h1>不用 Anki 也能打开 .apkg 文件</h1>
+      <p class="lead">.apkg 是从 Anki 导出的记忆卡组。你可以在这里查看卡片，转换成 CSV 或 TXT，或者在手机上学习。</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hans.png" width="175" height="52" alt="去商店下载 Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-zh-Hans.svg" width="156" height="52" alt="App Store 下载"></a>
+      </div>
+      <p class="fineprint">免费。没有广告。开源。</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot" src="../../assets/img/guides/phone-decks.webp" data-ios-src="../../assets/img/guides/phone-decks-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 的卡组库，带有「从 Anki 导入」按钮" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="converter">
+  <div class="wrap">
+    <h2>把 .apkg 转换成 CSV 或 TXT</h2>
+    <p>选择文件即可。文件只在你的浏览器里读取，不会上传到任何地方。</p>
+    <div class="card apkg" id="apkg" data-reading="正在读取文件…" data-found="找到的笔记数：{n}。下面是最前面的几条。" data-field="字段 {n}" data-tags="标签" data-new="这个文件用的是最新的 Anki 格式，你的浏览器打不开。请在 Anki 中勾选「Support older Anki versions」后重新导出。" data-bad="这似乎不是 Anki 卡组，或者文件已损坏。">
+      <label class="apkg-pick"><span>选择 .apkg 文件</span><input type="file" id="apkg-file" accept=".apkg,.colpkg"></label>
+      <p id="apkg-status" role="status">还没有选择文件。需要启用 JavaScript。</p>
+      <div class="cta-row" id="apkg-out" hidden>
+        <button type="button" class="btn" id="apkg-csv">下载 CSV</button>
+        <button type="button" class="btn btn-ghost" id="apkg-txt">下载 TXT</button>
+      </div>
+      <div class="dtable-wrap" id="apkg-preview" tabindex="0" role="region" aria-label="文件里最前面的卡片" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">👀</span>
+        <h2 class="h3">先看到卡片</h2>
+        <p>最前面的笔记会显示在页面上，所有字段都在。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">📄</span>
+        <h2 class="h3">CSV 或 TXT</h2>
+        <p>CSV 可以用 Excel 和 Google 表格打开。TXT 用制表符分隔，可以直接粘贴到别的应用。</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">🔒</span>
+        <h2 class="h3">不会上传</h2>
+        <p>全部由浏览器处理，卡组始终留在你的设备上。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>在手机上学习 .apkg</h2>
+      <p>安装 Loopky，用它打开 .apkg，选好正面和背面字段。文字、图片和填空都会带过来；音频和复习记录不会。</p>
+      <p><a class="textlink" href="../anki-alternative/">从 Anki 能带过来什么</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>.apkg 里面有什么</h2>
+      <p>它其实是一个 zip 文件：一个存放笔记的小型数据库，加上图片和音频。转换时取出的是笔记的文字，图片和声音仍留在 .apkg 里。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>常见问题</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>.apkg 文件是什么？</summary>
+        <p>记忆卡应用 Anki 的卡组包，里面有一个或多个卡组，以及笔记、图片和音频。.colpkg 是同样的格式，装的是整个收藏。</p>
+      </details>
+      <details class="card">
+        <summary>在 Android 或 iPhone 上怎么打开 .apkg？</summary>
+        <p>可以用 Loopky、AnkiDroid 或 AnkiMobile 打开。Loopky 在两个平台上都免费，卡片会从头开始。</p>
+      </details>
+      <details class="card">
+        <summary>能把 TXT 或 CSV 变成记忆卡吗？</summary>
+        <p>能。Loopky 可以直接导入 .txt 和 .csv 文件，也可以粘贴列表，不需要先做成 .apkg。</p>
+      </details>
+      <details class="card">
+        <summary>会保留图片和音频吗？</summary>
+        <p>不会。转换会保存所有字段的文字和标签。想保留图片，请把 .apkg 导入 Loopky。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>每天几分钟就够了。</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hans.png" width="175" height="52" alt="去商店下载 Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-zh-Hans.svg" width="156" height="52" alt="App Store 下载"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>更多关于 Loopky</h2>
+    <nav class="guide-links" aria-label="更多关于 Loopky">
+      <a class="card" href="../../zh-hans/anki-alternative/">从 Anki 转过来<span>带上你的 .apkg 卡组，不再需要插件。</span></a>
+      <a class="card" href="../../zh-hans/language-learning/">语言学习者<span>听每个词，跟着说，牢牢记住。</span></a>
+      <a class="card" href="../../zh-hans/study-while-driving/">开车时学习<span>在车里朗读卡片，用车上的按键作答。</span></a>
+      <a class="card" href="../../zh-hans/medical-students/">医学生<span>你的医学院卡组，图片和填空都在。</span></a>
+      <a class="card" href="../../zh-hans/law-students/">法学生与法考<span>法条、案例和法考，用 AI 做卡。</span></a>
+      <a class="card" href="../../zh-hans/teachers/">老师和学习小组<span>发布一次卡组，发一个链接。</span></a>
+      <a class="card" href="../../zh-hans/ai-flashcards/">AI 制作的记忆卡<span>让 Claude、ChatGPT 或 Gemini 替你写卡组。</span></a>
+      <a class="card" href="../../zh-hans/spaced-repetition/">什么是间隔重复？<span>原理是什么，以及如何写出记得住的卡片。</span></a>
+      <a class="card" href="../../zh-hans/compare/">Loopky、Anki 还是 Quizlet？<span>哪个记忆卡应用适合哪类学习者。</span></a>
+      <a class="card" href="../../zh-hans/faq/">问题与解答<span>价格、平台、隐私、Anki 和登录。</span></a>
+      <a class="card" href="../../zh-hans/gongwuyuan-kaoshi/">公务员考试<span>法条、常识和错题，都变成卡片。</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">首页</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">源代码</a>
+      <a href="../../learn-english/zh-hans/">学英语</a>
+      <a href="../../decks/">现成卡组</a>
+      <a href="../../privacy/">隐私</a>
+      <a href="../../terms/">条款</a>
+      <a href="../../support/">支持</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">基于 Pubky 构建。MIT 许可。</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+</script>
+<script src="../../assets/js/apkg.js?v=c19b13cb"></script>
+</body>
+</html>

@@ -1,0 +1,799 @@
+{
+  "decks": [
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "icvetu0ujilj",
+      "title": "Inglês: O deck definitivo para brasileiros",
+      "description": "4.374 cartões português → inglês em ordem de frequência: você aprende primeiro o que mais aparece na vida real, e não o que vem primeiro no dicionário. \n\nAs 1.000 primeiras palavras já cobrem ~80% do inglês falado; o deck todo cobre de A1 a C1.\n\nAlém de palavras, traz as frases prontas, phrasal verbs, collocations e falsos cognatos que fazem o brasileiro travar. \n\n20 cartões por dia e você termina em 6 a 8 meses.",
+      "card_count": 4374,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1791288973157
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "es2026a",
+      "title": "Espanhol: O deck definitivo para brasileiros",
+      "description": "4.913 cartões português → espanhol, do básico ao avançado, em ordem de importância.\n\nPalavras, expressões e frases misturadas. Todo substantivo vem com artigo.\n\nInclui os falsos cognatos e as diferenças de gênero que mais confundem brasileiros. Base: espanhol latino-americano, com as variantes da Espanha e da Argentina quando mudam.\n\n797 cartões com foto.",
+      "card_count": 4913,
+      "front_lang": "pt-BR",
+      "back_lang": "es-MX",
+      "tags": [
+        "language",
+        "portuguese",
+        "spanish",
+        "español"
+      ],
+      "updated_at": 1791288959826
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "fr2026a",
+      "title": "Francês: O deck definitivo para brasileiros",
+      "description": "4.679 cartões português → francês em ordem de importância: você aprende primeiro o que mais aparece na vida real, e não o que vem primeiro no dicionário.\n\nAs 1.000 primeiras palavras já cobrem cerca de 80% do francês falado; 2.500 chegam a uns 92%. O deck todo vai de A1 a C1 — o vocabulário de quem conversa, vê filme sem legenda e trabalha em francês.\n\nAlém de palavras soltas, traz as frases prontas, os verbos pronominais, os conectores de discurso e as expressões que ninguém traduz palavra por palavra — mais os falsos cognatos que fazem o brasileiro travar: librairie é livraria, sale é sujo, attendre é esperar, car é ônibus.\n\nTodo substantivo vem com artigo, porque em francês o gênero é parte da palavra. Mais de 110 cartas cuidam do que o português não avisa: liaison, elisão, letras mudas, gênero pelo sufixo, concordância do particípio e os números 70, 80 e 90.\n\n639 cartas de coisas concretas trazem foto.\n\n20 cartões por dia e você termina em 8 meses.",
+      "card_count": 4679,
+      "front_lang": "pt-BR",
+      "back_lang": "fr-FR",
+      "tags": [
+        "language",
+        "portuguese",
+        "french"
+      ],
+      "updated_at": 1791288966864
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "alemao-brasileiros",
+      "title": "Alemão: O deck definitivo para brasileiros",
+      "description": "4.590 cartões português → alemão, de A1 a C1\n\nPrimeiro as frases de sobrevivência e as palavras mais usadas, depois vocabulário por tema, expressões prontas e conversas do dia a dia\n\nTraz os falsos cognatos que confundem o brasileiro: Mappe é pasta, Gymnasium é colégio, eventuell é talvez\n\nTodo substantivo vem com artigo, porque em alemão o gênero (der, die, das) é parte da palavra.\n\n20 cartões por dia e você termina em 8 meses.",
+      "card_count": 4590,
+      "front_lang": "pt-BR",
+      "back_lang": "de-DE",
+      "tags": [
+        "language",
+        "portuguese",
+        "german"
+      ],
+      "updated_at": 1791294315002
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "2jfggykjkj3q",
+      "title": "Italiano: O deck definitivo para brasileiros",
+      "description": "4.736 cartões português → italiano em ordem de frequência\n\nAs 1.000 primeiras palavras já cobrem cerca de 80% do italiano falado; o deck todo cobre de A1 a C1\n\nAlém de palavras soltas, traz as frases prontas e as combinações fixas que ninguém traduz palavra por palavra, mais os falsos cognatos que fazem o brasileiro travar: burro é manteiga, palestra é academia\n\nTodo substantivo vem com artigo, porque em italiano o gênero é parte da palavra.\n\n20 cartões por dia e você termina em 8 meses.",
+      "card_count": 4736,
+      "front_lang": "pt-BR",
+      "back_lang": "it-IT",
+      "tags": [
+        "language",
+        "portuguese",
+        "italian"
+      ],
+      "updated_at": 1796466439468
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "japones-brasileiros",
+      "title": "Japonês: O deck definitivo para brasileiros",
+      "description": "4.365 cartões português → japonês, do zero ao JLPT N3\n\nComeça pelo hiragana e pelo katakana, sinal por sinal, e segue com 75 frases de sobrevivência. Depois vêm as palavras mais usadas, em ordem de frequência, misturadas com frases do dia a dia\n\nCada palavra vem escrita como os japoneses escrevem, com a leitura em hiragana entre parênteses: 猫（ねこ）. A nota diz quando a forma é formal, humilde ou informal\n\n255 cartões com foto.\n\n20 cartões por dia e você termina em 7 meses.",
+      "card_count": 4365,
+      "front_lang": "pt-BR",
+      "back_lang": "ja-JP",
+      "tags": [
+        "language",
+        "portuguese",
+        "japanese"
+      ],
+      "updated_at": 1793382597153
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "coreano-brasileiros",
+      "title": "Coreano: O deck definitivo para brasileiros",
+      "description": "4.481 cartões português → coreano, do zero ao intermediário\n\nComeça pelo hangul, letra por letra, e segue com 75 frases de sobrevivência. Depois vêm as palavras mais usadas, em ordem de frequência, misturadas com frases do dia a dia\n\nAs frases usam o estilo educado (해요체). A nota diz quando a forma é formal, honorífica ou informal, e qual sistema de números a carta pede\n\n195 cartões com foto.\n\n20 cartões por dia e você termina em 7 meses.",
+      "card_count": 4481,
+      "front_lang": "pt-BR",
+      "back_lang": "ko-KR",
+      "tags": [
+        "language",
+        "portuguese",
+        "korean"
+      ],
+      "updated_at": 1793385686551
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "mandarim-brasileiros",
+      "title": "Mandarim: O deck definitivo para brasileiros",
+      "description": "4.704 cartões português → mandarim, do zero ao HSK 4\n\nComeça por 41 caracteres básicos, um por um, e segue com 75 frases de sobrevivência. Depois vêm as palavras do HSK 3.0 (níveis 1 a 4), em ordem de frequência, misturadas com frases do dia a dia\n\nTudo em caracteres simplificados, com o pinyin entre parênteses: 猫（māo）. A nota diz quando a forma é formal, escrita ou coloquial\n\n185 cartões com foto.\n\n20 cartões por dia e você termina em 8 meses.",
+      "card_count": 4704,
+      "front_lang": "pt-BR",
+      "back_lang": "zh-CN",
+      "tags": [
+        "language",
+        "portuguese",
+        "chinese"
+      ],
+      "updated_at": 1793388662117
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "russo-brasileiros",
+      "title": "Russo: O deck definitivo para brasileiros",
+      "description": "4.618 cartões português → russo, de A1 a C1\n\nComeça pelo alfabeto cirílico, letra por letra, e segue com frases de sobrevivência, as palavras mais usadas, vocabulário por tema, expressões prontas e conversas do dia a dia\n\nTraz o que o português não avisa: frases sem o verbo ser, \"у меня есть\" no lugar de ter, os casos e os verbos de movimento. E os falsos cognatos: магазин é loja, фамилия é sobrenome, батон é pão\n\nTodo verbo vem com seu par perfectivo; substantivo em ь vem com o gênero.\n\n657 cartões de coisas concretas trazem foto.\n\n20 cartões por dia e você termina em 8 meses.\n\nCapa: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons",
+      "card_count": 4618,
+      "front_lang": "pt-BR",
+      "back_lang": "ru-RU",
+      "tags": [
+        "language",
+        "portuguese",
+        "russian"
+      ],
+      "updated_at": 1791294325101
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "polones-brasileiros",
+      "title": "Polonês: O deck definitivo para brasileiros",
+      "description": "4.607 cartões português → polonês, de A1 a C1\n\nComeça pelas letras que o português não tem (ą, ę, ł, sz, cz, rz) e segue com frases de sobrevivência, as palavras mais usadas, vocabulário por tema, expressões prontas e conversas do dia a dia\n\nTraz os casos, os verbos de movimento e os falsos cognatos: droga é estrada, baton é chocolate, lunatyk é sonâmbulo\n\nTodo verbo vem com seu par perfectivo; o gênero aparece quando a terminação engana.\n\n649 cartões de coisas concretas trazem foto.\n\n20 cartões por dia e você termina em 8 meses.\n\nCapa: Andrzej Otrębski, CC BY-SA 4.0, via Wikimedia Commons",
+      "card_count": 4607,
+      "front_lang": "pt-BR",
+      "back_lang": "pl-PL",
+      "tags": [
+        "language",
+        "portuguese",
+        "polish"
+      ],
+      "updated_at": 1791294245230
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "holandes-brasileiros",
+      "title": "Holandês: O deck definitivo para brasileiros",
+      "description": "4.731 cartões português → holandês, de A1 a C1\n\nComeça pelos sons que o português não tem (g, ui, ij, eu, vogais curtas e longas) e segue com frases de sobrevivência, as palavras mais usadas, vocabulário por tema, expressões prontas e conversas do dia a dia\n\nTraz a ordem das palavras, os diminutivos, a vida na Holanda e os falsos cognatos: dom é burro, duur é caro, de gang é corredor\n\nTodo substantivo vem com de ou het; verbo irregular vem com passado e particípio.\n\n647 cartões de coisas concretas trazem foto.\n\n20 cartões por dia e você termina em 8 meses.\n\nCapa: Lucas Hirschegger, CC BY-SA 3.0, via Wikimedia Commons",
+      "card_count": 4731,
+      "front_lang": "pt-BR",
+      "back_lang": "nl-NL",
+      "tags": [
+        "language",
+        "portuguese",
+        "dutch"
+      ],
+      "updated_at": 1791295726075
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "latim-completo-para-brasileiros",
+      "title": "Latim Completo para Brasileiros",
+      "description": "🏛️ Um curso de latim do zero, na ordem das lições: pronúncia, casos, as 5 declinações, as 4 conjugações, pronomes, preposições, números e o vocabulário essencial.\n📜 Entre parênteses, as palavras portuguesas que vieram de cada termo.\n⚖️ Expressões que ainda usamos: carpe diem, habeas corpus, data venia…\n💡 Curiosidades: de onde vêm denegrir, salário, ônibus, segunda-feira — e mitos desfeitos.",
+      "card_count": 472,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "latim",
+        "etimologia",
+        "portugues",
+        "linguas-classicas",
+        "gramatica"
+      ],
+      "updated_at": 1793355965662
+    },
+    {
+      "author": "1kzgu8sshfqyaqqbm8hkxww18juw6mms8rszs1e8hrg8sy4uasio",
+      "id": "esperanto-brasileiros",
+      "title": "Esperanto: O deck definitivo para brasileiros",
+      "description": "4.906 cartões português → esperanto, do zero ao avançado, em ordem de frequência.\n\nComeça com 72 frases de sobrevivência e segue pelas 2.800 palavras mais usadas, com frases prontas logo depois das palavras que usam.\n\nO esperanto é regular: substantivo termina em -o, adjetivo em -a, advérbio em -e, verbo em -i. mal- inverte (bona, malbona).\n\nDigite a resposta nos dois sentidos; ĉ ĝ ĥ ĵ ŝ ŭ contam.\n\nPronúncia em AFI (IPA), como no Wiktionary: ˈ marca a sílaba tônica, sempre a penúltima.",
+      "card_count": 4906,
+      "front_lang": "pt-BR",
+      "back_lang": "eo",
+      "tags": [
+        "esperanto",
+        "idiomas",
+        "language",
+        "portuguese",
+        "eo"
+      ],
+      "updated_at": 1798821089502
+    },
+    {
+      "author": "1kzgu8sshfqyaqqbm8hkxww18juw6mms8rszs1e8hrg8sy4uasio",
+      "id": "guaranibr01",
+      "title": "Guarani do Paraguai: palavras e frases essenciais",
+      "description": "Guarani paraguaio para brasileiros: 1.376 cartões. Começa com 41 frases de sobrevivência e segue pelas palavras mais frequentes, cada frase logo após as palavras que usa. Frases reais e uns 40 cartões de jopara, a mistura com espanhol falada no Paraguai. Cada resposta traz a pronúncia escrita: MAIÚSCULA é a sílaba tônica, x = ch, dj = j, rr = h aspirado, ' = pausa glótica, y = vogal entre i e u falada no fundo da garganta, til = nasal. Digite a resposta, nos dois sentidos.",
+      "card_count": 1376,
+      "front_lang": "pt-BR",
+      "back_lang": "gn",
+      "tags": [
+        "guarani",
+        "paraguay",
+        "paraguai",
+        "idiomas",
+        "language",
+        "portuguese",
+        "gn"
+      ],
+      "updated_at": 1793888760958
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "medeng2026a",
+      "title": "Inglês para medicina e enfermagem",
+      "description": "1210 cartões português → inglês para quem trabalha na saúde: clínica geral, enfermagem e especialidades.\n\nAnatomia, exames, medicação, procedimentos e emergência — mais o que costuma faltar: siglas de prontuário (NPO, PRN, BID, DNR), falsos cognatos que derrubam brasileiro (ambulatório não é \"ambulance\"; UTI em inglês é infecção urinária) e 200 frases de anamnese, de round e passagem de plantão, e de conversa com paciente.",
+      "card_count": 1210,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "medicine",
+        "nursing",
+        "healthcare",
+        "🩺",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1788717676180
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "viageming2026a",
+      "title": "Inglês para viajar de avião",
+      "description": "551 cartões português → inglês para brasileiros que vão viajar de avião: comprar a passagem, reservar o hotel, despachar a mala, raio-X, imigração, alfândega, a bordo e a esteira de bagagem.\n\nE o que ninguém ensina: voo atrasado, cancelado, overbooking (\"I was bumped\"), mala extraviada e o PIR, os avisos sonoros e as placas do aeroporto. Com as pegadinhas: é \"I missed my flight\", não \"I lost\"; luggage não tem plural.\n\n114 cartões com foto.",
+      "card_count": 551,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "travel",
+        "airport",
+        "flight",
+        "hotel",
+        "✈️",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1789402041000
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "pacienteing2026a",
+      "title": "Inglês para ir ao médico no exterior",
+      "description": "365 cartões português → inglês para brasileiros que precisam ir ao médico no exterior, de viagem ou morando fora.\n\nDo agendamento à farmácia: sintomas, como descrever a dor, histórico, exames, remédios e emergência — em palavras e frases prontas (\"It hurts here\", \"Do you take my insurance?\"). E as pegadinhas: paracetamol é acetaminophen nos EUA; constipated é prisão de ventre.\n\n117 cartões têm foto.",
+      "card_count": 365,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "health",
+        "travel",
+        "expat",
+        "🏥",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1789402023172
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "edfis2026a",
+      "title": "Inglês para educação física e esporte",
+      "description": "486 cartões português → inglês para quem trabalha com movimento, com foco no personal trainer.\n\nO inglês de comando na sessão (\"Brace your core\", \"Two more and you're done\"), a montagem do treino (superset, drop set, one-rep max, deload, split), equipamento, exercícios, anatomia, lesões e nutrição — mais o lado comercial que ninguém ensina: aula experimental, pacote de aulas, remarcar, atestado. Também treinador, dança e natação.",
+      "card_count": 486,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "fitness",
+        "sports",
+        "education",
+        "personal-trainer",
+        "🏋️",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1789402079198
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "obraing2026a",
+      "title": "Inglês para a construção civil",
+      "description": "226 cartões português → inglês para quem trabalha em obra: eletricista, técnico em eletrotécnica, refrigeração e ar-condicionado, pedreiro, encanador, carpinteiro, marceneiro, soldador e pintor.\n\nFerramentas, materiais, fixadores, elétrica, hidráulica, HVAC, EPI e segurança — mais as frases que você realmente usa no canteiro: \"the breaker tripped\", \"there's a leak here\", \"turn off the power first\".\n\n152 cartões têm foto, então você aprende a palavra junto com o objeto.\n\n15 cartões por dia e você termina em duas semanas.",
+      "card_count": 226,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "construction",
+        "trades",
+        "obra",
+        "🏗️",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1788694239841
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-hotelaria",
+      "title": "Inglês para Hotelaria",
+      "description": "🛎️ Inglês para profissionais de hotelaria: recepção, reservas, governança, manutenção e atendimento ao hóspede — e o que os hóspedes dizem.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 132,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "hospitality",
+        "hotel",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793110147960
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-restaurantes",
+      "title": "Inglês para Restaurantes e Cafés",
+      "description": "🍽️ Inglês para profissionais de restaurantes, cafés e bares: salão, cardápio, bar, cozinha, pedidos e pagamento — e o que os clientes dizem.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 181,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "hospitality",
+        "restaurant",
+        "cafe",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793110086516
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-turismo",
+      "title": "Inglês para Turismo e Hospitalidade",
+      "description": "✈️ Inglês para profissionais de turismo: agência de viagens, aeroporto e companhia aérea, transfer, eventos, resorts e cruzeiros — e o que os viajantes dizem.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 96,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "tourism",
+        "travel",
+        "hospitality",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793111307478
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-guia-turismo",
+      "title": "Inglês para Guias de Turismo",
+      "description": "🗺️ Inglês para guias de turismo: roteiros, pontos turísticos, ingressos, segurança e condução de grupos — e o que os turistas perguntam.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 83,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "tourism",
+        "tour-guide",
+        "hospitality",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793111258196
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-varejo",
+      "title": "Inglês para Vendas e Varejo",
+      "description": "🛍️ Inglês para vendedores e profissionais de loja: atendimento, tamanhos, provador, promoções, pagamento, trocas e devoluções — e o que os clientes dizem.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 87,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "retail",
+        "sales",
+        "shopping",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793111290189
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-beleza",
+      "title": "Inglês para Salão, Barbearia e Spa",
+      "description": "💇 Inglês para profissionais de salão de beleza, barbearia e spa: cortes, cor, barba, unhas, estética, massagem e agendamento — e o que os clientes pedem.\n🎧 Ouça cada frase e responda falando.",
+      "card_count": 89,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "beauty",
+        "salon",
+        "barbershop",
+        "spa",
+        "language",
+        "portuguese",
+        "english"
+      ],
+      "updated_at": 1793111274212
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "primeiras-palavras-en",
+      "title": "Primeiras palavras em inglês",
+      "description": "Primeiras palavras em inglês para crianças: animais, comidas, objetos, natureza, transportes, cores, números e partes do corpo, cada uma com foto. Fotos em domínio público ou CC0, via Openverse e Wikimedia Commons.",
+      "card_count": 78,
+      "front_lang": "pt-BR",
+      "back_lang": "en-US",
+      "tags": [
+        "kids",
+        "vocabulary",
+        "english",
+        "portuguese",
+        "language"
+      ],
+      "updated_at": 1791220659011
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "en54r3h0jl8f",
+      "title": "Capitais Brasileiras",
+      "description": "As 26 capitais estaduais e o Distrito Federal: leia o nome da unidade federativa e lembre da sua capital. Cobre as cinco regiões do Brasil.",
+      "card_count": 27,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "geografia",
+        "capitais",
+        "estados",
+        "🇧🇷"
+      ],
+      "updated_at": 1788008801763
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "fj0nmr7avk9r",
+      "title": "Regiões Brasileiras",
+      "description": "A qual das cinco regiões do Brasil pertence cada unidade federativa: Norte, Nordeste, Centro-Oeste, Sudeste ou Sul. 27 cartas, uma para cada estado e para o Distrito Federal.",
+      "card_count": 27,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "geografia",
+        "regioes",
+        "estados",
+        "🇧🇷"
+      ],
+      "updated_at": 1788013823392
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "0vnrm0dtcczy",
+      "title": "Presidentes do Brasil",
+      "description": "Todos os presidentes do Brasil desde a Proclamação da República, em 1889, até 2026. Leia o nome completo e lembre dos períodos de mandato. Quem governou mais de uma vez aparece em uma única carta, com todos os mandatos reunidos.",
+      "card_count": 36,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "historia",
+        "presidentes",
+        "politica",
+        "🇧🇷"
+      ],
+      "updated_at": 1787942933648
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "za35g7s8pddx",
+      "title": "Biomas e Sub-ecossistemas Brasileiros",
+      "description": "Os seis biomas brasileiros e os sub-ecossistemas que os compõem. Cada carta traz as características e a região do ecossistema; nos sub-biomas, também a qual bioma principal ele pertence.",
+      "card_count": 24,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "geografia",
+        "biomas",
+        "ecologia",
+        "natureza",
+        "🇧🇷"
+      ],
+      "updated_at": 1787940716748
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "3z0ajoq6dkd4",
+      "title": "Lendas Brasileiras",
+      "description": "As criaturas e histórias do folclore brasileiro: reconheça a lenda pela ilustração e lembre o que ela conta. Do Saci ao Boto-cor-de-rosa, do Curupira à Iara.",
+      "card_count": 24,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "folclore",
+        "lendas",
+        "cultura",
+        "mitologia",
+        "🇧🇷"
+      ],
+      "updated_at": 1788026834919
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "m3gq5y57hpqi",
+      "title": "Comidas Brasileiras",
+      "description": "Pratos típicos das cinco regiões do Brasil: reconheça a comida pela foto e lembre de onde ela vem e do que é feita. Do tacacá paraense ao barreado do litoral do Paraná.",
+      "card_count": 26,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "brasil",
+        "comida",
+        "culinaria",
+        "gastronomia",
+        "cultura",
+        "🇧🇷"
+      ],
+      "updated_at": 1788020872265
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ingles-hispanohablantes",
+      "title": "Inglés: El mazo definitivo para hispanohablantes",
+      "description": "5.425 tarjetas español → inglés en orden de frecuencia: primero lo que más se usa en la vida real.\n\nEmpieza con 77 frases de supervivencia y mezcla palabras con frases: cada expresión aparece justo después de las palabras que la forman. Las 3.000 palabras más comunes cubren cerca del 95 % del inglés hablado.\n\nIncluye los falsos amigos y los errores típicos del hispanohablante: actually no es actualmente; «tengo 20 años» es I am 20.\n\nMás de 400 tarjetas con foto. 20 tarjetas al día y terminas en 9 meses.\n\nPortada: Frank Schulenburg, CC BY-SA 4.0, vía Wikimedia Commons",
+      "card_count": 5425,
+      "front_lang": "es-MX",
+      "back_lang": "en-US",
+      "tags": [
+        "inglés",
+        "language",
+        "spanish",
+        "english"
+      ],
+      "updated_at": 1791586911067
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "frances-hispanohablantes",
+      "title": "Francés: El mazo definitivo para hispanohablantes",
+      "description": "4.470 tarjetas español → francés en orden de importancia: primero lo que más se usa en la vida real\n\nDe A1 a C1: frases hechas, verbos pronominales, conectores y los falsos amigos del hispanohablante: large es ancho, constipé es estreñido, la colle es el pegamento\n\nTodo sustantivo lleva artículo. Hay tarjetas para lo que el español no avisa: liaison, letras mudas, vocales nasales y los números 70, 80 y 90.\n\n631 tarjetas con foto. 20 al día y terminas en 8 meses.",
+      "card_count": 4470,
+      "front_lang": "es-MX",
+      "back_lang": "fr-FR",
+      "tags": [
+        "language",
+        "spanish",
+        "french"
+      ],
+      "updated_at": 1793198114963
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "portugues-hispanohablantes",
+      "title": "Portugués: El mazo definitivo para hispanohablantes",
+      "description": "4.714 tarjetas español → portugués de Brasil, en orden de importancia\n\nEmpieza por los sonidos que el español no tiene (ão, nh, lh, vocales abiertas y cerradas) y sigue con frases de supervivencia y las palabras más usadas, mezcladas con frases del día a día\n\nIncluye los falsos amigos que más confunden: esquisito es raro, grávida es embarazada, oficina es taller\n\n791 tarjetas con foto. 20 al día y terminas en 8 meses.\n\nPortada: Nico Kaiser, CC BY 2.0, vía Wikimedia Commons",
+      "card_count": 4714,
+      "front_lang": "es-MX",
+      "back_lang": "pt-BR",
+      "tags": [
+        "language",
+        "spanish",
+        "portuguese"
+      ],
+      "updated_at": 1793198082250
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "italiano-hispanohablantes",
+      "title": "Italiano: El mazo definitivo para hispanohablantes",
+      "description": "4.756 tarjetas español → italiano en orden de frecuencia, de A1 a C1\n\nPalabras sueltas y frases hechas mezcladas, más los falsos amigos que traban al hispanohablante: burro es mantequilla, caldo es caliente, salire es subir\n\nTodo sustantivo lleva artículo, porque en italiano el género es parte de la palabra.\n\n357 tarjetas con foto. 20 al día y terminas en 8 meses.\n\nPortada: FeaturedPics, CC BY-SA 4.0, vía Wikimedia Commons",
+      "card_count": 4756,
+      "front_lang": "es-MX",
+      "back_lang": "it-IT",
+      "tags": [
+        "language",
+        "spanish",
+        "italian"
+      ],
+      "updated_at": 1793198098362
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "aleman-hispanohablantes",
+      "title": "Alemán: El mazo definitivo para hispanohablantes",
+      "description": "4.606 tarjetas español → alemán, de A1 a C1\n\nPrimero las frases de supervivencia y las palabras más usadas, después vocabulario por tema, expresiones hechas y conversaciones del día a día\n\nIncluye los falsos amigos del hispanohablante: Mappe es carpeta, Gymnasium es liceo, Rente es pensión, Tapete es papel tapiz\n\nTodo sustantivo lleva artículo, porque en alemán el género (der, die, das) es parte de la palabra.\n\n20 tarjetas al día y terminas en 8 meses.",
+      "card_count": 4606,
+      "front_lang": "es-MX",
+      "back_lang": "de-DE",
+      "tags": [
+        "language",
+        "spanish",
+        "german"
+      ],
+      "updated_at": 1793198131349
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "japones-hispanohablantes",
+      "title": "Japonés: El mazo definitivo para hispanohablantes",
+      "description": "4.370 tarjetas español → japonés, de cero al JLPT N3\n\nEmpieza por el hiragana y el katakana, signo por signo, y sigue con frases de supervivencia. Después vienen las palabras más usadas, en orden de frecuencia, mezcladas con frases del día a día\n\nCada palabra va escrita como la escriben los japoneses, con la lectura en hiragana entre paréntesis: 猫（ねこ）. La nota dice cuándo la forma es formal, humilde o informal\n\n127 tarjetas con foto. 20 al día y terminas en 8 meses.",
+      "card_count": 4370,
+      "front_lang": "es-MX",
+      "back_lang": "ja-JP",
+      "tags": [
+        "language",
+        "spanish",
+        "japanese"
+      ],
+      "updated_at": 1793198203367
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "coreano-hispanohablantes",
+      "title": "Coreano: El mazo definitivo para hispanohablantes",
+      "description": "4.493 tarjetas español → coreano, de cero a intermedio\n\nEmpieza por el hangul, letra por letra, con sonidos explicados para hispanohablantes, y sigue con frases de supervivencia. Después vienen las palabras más usadas, en orden de frecuencia, mezcladas con frases del día a día\n\nLas frases usan el estilo cortés (해요체). La nota dice cuándo la forma es formal, honorífica o informal, y qué sistema de números pide la tarjeta\n\n20 tarjetas al día y terminas en 8 meses.",
+      "card_count": 4493,
+      "front_lang": "es-MX",
+      "back_lang": "ko-KR",
+      "tags": [
+        "language",
+        "spanish",
+        "korean"
+      ],
+      "updated_at": 1793198218222
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "mandarin-hispanohablantes",
+      "title": "Mandarín: El mazo definitivo para hispanohablantes",
+      "description": "4.704 tarjetas español → mandarín, de cero al HSK 4\n\nEmpieza por 41 caracteres básicos, uno por uno, y sigue con frases de supervivencia. Después vienen las palabras del HSK 3.0 (niveles 1 a 4), en orden de frecuencia, mezcladas con frases del día a día\n\nTodo en caracteres simplificados, con el pinyin entre paréntesis: 猫（māo）. La nota dice cuándo la forma es formal, escrita o coloquial\n\n20 tarjetas al día y terminas en 8 meses.",
+      "card_count": 4704,
+      "front_lang": "es-MX",
+      "back_lang": "zh-CN",
+      "tags": [
+        "language",
+        "spanish",
+        "chinese"
+      ],
+      "updated_at": 1793198233805
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "ruso-hispanohablantes",
+      "title": "Ruso: El mazo definitivo para hispanohablantes",
+      "description": "4.612 tarjetas español → ruso, de A1 a C1\n\nEmpieza por el alfabeto cirílico, letra por letra, y sigue con frases de supervivencia, las palabras más usadas, vocabulario por tema y conversaciones\n\nTrae lo que el español no avisa: frases sin el verbo ser, «у меня есть» en lugar de tener, los casos y los verbos de movimiento. Y los falsos amigos: магазин es tienda, фамилия es apellido, фарш es carne molida\n\n653 tarjetas con foto. 20 al día y terminas en 8 meses.",
+      "card_count": 4612,
+      "front_lang": "es-MX",
+      "back_lang": "ru-RU",
+      "tags": [
+        "language",
+        "spanish",
+        "russian"
+      ],
+      "updated_at": 1793198187390
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "polaco-hispanohablantes",
+      "title": "Polaco: El mazo definitivo para hispanohablantes",
+      "description": "4.590 tarjetas español → polaco, de A1 a C1\n\nEmpieza por las letras que el español no tiene (ą, ę, ł, sz, cz, rz) y sigue con frases de supervivencia, las palabras más usadas, vocabulario por tema y conversaciones\n\nTrae los casos, los verbos de movimiento y los falsos amigos: droga es camino, data es fecha, ropa es petróleo\n\n645 tarjetas con foto. 20 al día y terminas en 8 meses.\n\nPortada: Andrzej Otrębski, CC BY-SA 4.0, vía Wikimedia Commons",
+      "card_count": 4590,
+      "front_lang": "es-MX",
+      "back_lang": "pl-PL",
+      "tags": [
+        "language",
+        "spanish",
+        "polish"
+      ],
+      "updated_at": 1793198171301
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "neerlandes-hispanohablantes",
+      "title": "Neerlandés: El mazo definitivo para hispanohablantes",
+      "description": "4.747 tarjetas español → neerlandés, de A1 a C1\n\nEmpieza por los sonidos que el español no tiene (g, ui, ij, eu, vocales cortas y largas) y sigue con frases de supervivencia, las palabras más usadas, vocabulario por tema y conversaciones\n\nIncluye los falsos amigos: mantel es abrigo, de pan es la sartén, de kantine es el comedor\n\nTodo sustantivo lleva de o het.\n\n644 tarjetas con foto. 20 al día y terminas en 8 meses.\n\nPortada: Lucas Hirschegger, CC BY-SA 3.0, vía Wikimedia Commons",
+      "card_count": 4747,
+      "front_lang": "es-MX",
+      "back_lang": "nl-NL",
+      "tags": [
+        "language",
+        "spanish",
+        "dutch"
+      ],
+      "updated_at": 1793198148568
+    },
+    {
+      "author": "1kzgu8sshfqyaqqbm8hkxww18juw6mms8rszs1e8hrg8sy4uasio",
+      "id": "coreano-hangul-es",
+      "title": "Coreano para principiantes: hangul desde cero",
+      "description": "Para hispanohablantes que empiezan de cero. Aprende el alfabeto coreano paso a paso: las vocales y consonantes básicas, las consonantes dobles y las vocales compuestas. Después lee sílabas con y sin consonante final, palabras que ya conoces (커피, 피자, 택시), vocabulario básico, los números en los dos sistemas y frases para sobrevivir. Con audio, práctica de pronunciación, escritura y ambas direcciones.",
+      "card_count": 175,
+      "front_lang": "es-ES",
+      "back_lang": "ko-KR",
+      "tags": [
+        "korean",
+        "hangul",
+        "beginner",
+        "spanish-speakers",
+        "language",
+        "spanish"
+      ],
+      "updated_at": 1798478645815
+    },
+    {
+      "author": "1kzgu8sshfqyaqqbm8hkxww18juw6mms8rszs1e8hrg8sy4uasio",
+      "id": "koreanisch-hangul-de",
+      "title": "Koreanisch für Anfänger: Hangul und Grundwortschatz",
+      "description": "Für deutschsprachige Anfänger. Zuerst lernst du Hangul: alle Grundvokale und -konsonanten, die doppelten Konsonanten und die zusammengesetzten Vokale, dann das Lesen von Silbenblöcken mit und ohne Endkonsonant. Danach folgen wichtige Alltagsausdrücke und rund 120 Grundwörter: Zahlen in beiden Systemen, Essen, Orte, Zeit, Verben und Adjektive. Mit Vorlesen, Aussprache-Check, Tippen und beiden Richtungen.",
+      "card_count": 227,
+      "front_lang": "de-DE",
+      "back_lang": "ko-KR",
+      "tags": [
+        "korean",
+        "hangul",
+        "beginner",
+        "german-speakers",
+        "language",
+        "german"
+      ],
+      "updated_at": 1794419233800
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "7zejl6x74zbx",
+      "title": "Flags of the World",
+      "description": "Every sovereign state's flag as an emoji, answered by the country's name. 198 countries, Afghanistan to Zimbabwe.\n\nCountry list from the Ultimate Geography project, flags from ISO 3166-1 codes. Partially recognized states are left out: they have no standard flag emoji.",
+      "card_count": 198,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "geography",
+        "flags",
+        "countries",
+        "world"
+      ],
+      "updated_at": 1787926149489
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "cc6eosp7w16z",
+      "title": "Ultimate Geography: Countries and Capitals",
+      "description": "Every sovereign state and territory paired with its capital city, from the community-maintained Ultimate Geography project. 219 country-to-capital cards spanning Europe, Africa, Asia, the Americas and Oceania.\n\nSource: https://ankiweb.net/shared/info/2109889812",
+      "card_count": 219,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "geography",
+        "capitals",
+        "countries",
+        "world"
+      ],
+      "updated_at": 1787918809358
+    },
+    {
+      "author": "3jubjyq4fkh4dq38exrpuo8we6xta8a6rhxnjjzyoo7j4r3f4rjo",
+      "id": "888nkvv3stjt",
+      "title": "Math Symbols",
+      "description": "Common mathematical symbols: the symbol on the front, its meaning and a worked example on the back.",
+      "card_count": 50,
+      "front_lang": null,
+      "back_lang": null,
+      "tags": [
+        "math",
+        "symbols",
+        "notation"
+      ],
+      "updated_at": 1788480234572
+    }
+  ]
+}

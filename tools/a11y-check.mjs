@@ -49,6 +49,9 @@ const PAGES = [
   { path: 'zh-hant/teachers/', lang: 'zh-Hant' },
   { path: 'learn-english/', lang: 'en' },
   { path: 'learn-english/ar/', lang: 'ar' },
+  { path: 'open-apkg-file/', lang: 'en' },
+  { path: 'decks/', lang: 'en' },
+  { path: 'decks/alemao-para-brasileiros/', lang: 'pt-BR' },
   { path: 'privacy/', lang: 'en' },
   { path: 'support/', lang: 'en' },
 ];

@@ -63,7 +63,24 @@
         "language",
         "arabic"
       ],
-      "updated_at": 1793169907472
+      "updated_at": 1793609159272
+    },
+    {
+      "id": "coreano-hangul-es",
+      "title": "Coreano para principiantes: hangul desde cero",
+      "description": "Para hispanohablantes que empiezan de cero. Aprende el alfabeto coreano paso a paso: las vocales y consonantes básicas, las consonantes dobles y las vocales compuestas. Después lee sílabas con y sin consonante final, palabras que ya conoces (커피, 피자, 택시), vocabulario básico, los números en los dos sistemas y frases para sobrevivir. Con audio, práctica de pronunciación, escritura y ambas direcciones.",
+      "card_count": 175,
+      "front_lang": "es-ES",
+      "back_lang": "ko-KR",
+      "tags": [
+        "korean",
+        "hangul",
+        "beginner",
+        "spanish-speakers",
+        "language",
+        "spanish"
+      ],
+      "updated_at": 1798478645815
     },
     {
       "id": "english3000-am",
@@ -80,7 +97,7 @@
         "language",
         "am"
       ],
-      "updated_at": 1793171948943
+      "updated_at": 1793609148698
     },
     {
       "id": "english3000-ar",
@@ -97,7 +114,7 @@
         "language",
         "arabic"
       ],
-      "updated_at": 1793171898945
+      "updated_at": 1793609156216
     },
     {
       "id": "english3000-bn",
@@ -114,7 +131,75 @@
         "language",
         "bengali"
       ],
-      "updated_at": 1793396360112
+      "updated_at": 1793609189314
+    },
+    {
+      "id": "english3000-cs",
+      "title": "Angličtina: 3 000 nejužitečnějších slov a frází",
+      "description": "Základní angličtina pro Čechy: 3 000 nejčastějších slov z filmů a seriálů (úrovně A1 až B2) a asi 1 800 frází z běžného života. Začneš zhruba 60 frázemi pro přežití, pak půjdou slova podle četnosti a každá fráze až po slovech, která obsahuje. Audio, výslovnost i psaní, obousměrně.",
+      "card_count": 4691,
+      "front_lang": "cs-CZ",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "czech-speakers",
+        "language",
+        "czech"
+      ],
+      "updated_at": 1793621935231
+    },
+    {
+      "id": "english3000-de",
+      "title": "Englisch: Die 3.000 nützlichsten Wörter und Redewendungen",
+      "description": "Das wichtigste Englisch für Deutschsprachige: die 3.000 häufigsten Wörter aus Filmen und Serien (Niveau A1 bis B2) und rund 1.800 Alltagssätze. Du beginnst mit etwa 60 Überlebenssätzen, danach folgen die Wörter nach Häufigkeit, jeder Satz nach den Wörtern, die er enthält. Mit Audio, Aussprache- und Tippkontrolle, in beide Richtungen.",
+      "card_count": 4691,
+      "front_lang": "de-DE",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "german-speakers",
+        "language",
+        "german"
+      ],
+      "updated_at": 1793621758963
+    },
+    {
+      "id": "english3000-el",
+      "title": "Αγγλικά: οι 3.000 πιο χρήσιμες λέξεις και φράσεις",
+      "description": "Τα απαραίτητα αγγλικά για Έλληνες: οι 3.000 συχνότερες λέξεις από ταινίες και σειρές (επίπεδα Α1 έως Β2) και περίπου 1.800 φράσεις της καθημερινότητας. Ξεκινάς με περίπου 60 φράσεις επιβίωσης και συνεχίζεις με λέξεις κατά συχνότητα· κάθε φράση έρχεται μετά τις λέξεις που χρησιμοποιεί. Ήχος, προφορά και έλεγχος πληκτρολόγησης, προς τις δύο κατευθύνσεις.",
+      "card_count": 4691,
+      "front_lang": "el-GR",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "greek-speakers",
+        "language",
+        "greek"
+      ],
+      "updated_at": 1793621909667
+    },
+    {
+      "id": "english3000-fr",
+      "title": "Anglais : les 3 000 mots et expressions les plus utiles",
+      "description": "L'anglais essentiel pour francophones : les 3 000 mots les plus fréquents des films et séries (niveaux A1 à B2) et environ 1 800 phrases du quotidien. Tu commences par une soixantaine de phrases de survie, puis les mots par fréquence, chaque phrase arrivant après les mots qu'elle utilise. Audio, prononciation et vérification à l'écrit, dans les deux sens.",
+      "card_count": 4691,
+      "front_lang": "fr-FR",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "french-speakers",
+        "language",
+        "french"
+      ],
+      "updated_at": 1793621784187
     },
     {
       "id": "english3000-ha",
@@ -148,7 +233,24 @@
         "language",
         "hindi"
       ],
-      "updated_at": 1793396336292
+      "updated_at": 1793609193861
+    },
+    {
+      "id": "english3000-hu",
+      "title": "Angol: a 3000 leghasznosabb szó és kifejezés",
+      "description": "Alapvető angol magyaranyanyelvűeknek: filmekből és sorozatokból a 3000 leggyakoribb szó (A1–B2 szint) és kb. 1800 mindennapi kifejezés. Kb. 60 túlélőmondattal indul, utána gyakorisági sorrendben jönnek a szavak, a kifejezések pedig mindig a bennük szereplő szavak után. Hanganyag, kiejtés- és gépelésellenőrzés, mindkét irányban.",
+      "card_count": 4691,
+      "front_lang": "hu-HU",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "hungarian-speakers",
+        "language",
+        "hungarian"
+      ],
+      "updated_at": 1793621985419
     },
     {
       "id": "english3000-id",
@@ -165,7 +267,7 @@
         "language",
         "indonesian"
       ],
-      "updated_at": 1793396433241
+      "updated_at": 1793609198664
     },
     {
       "id": "english3000-ig",
@@ -185,6 +287,23 @@
       "updated_at": 1793190298639
     },
     {
+      "id": "english3000-it",
+      "title": "Inglese: le 3.000 parole e frasi più utili",
+      "description": "Inglese essenziale per chi parla italiano: le 3.000 parole più frequenti nei film e nelle serie (livelli A1–B2) e circa 1.800 frasi di uso quotidiano. Si parte con una sessantina di frasi di sopravvivenza, poi le parole in ordine di frequenza, con ogni frase dopo le parole che usa. Audio, pronuncia e verifica scrivendo, in entrambe le direzioni.",
+      "card_count": 4691,
+      "front_lang": "it-IT",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "italian-speakers",
+        "language",
+        "italian"
+      ],
+      "updated_at": 1793621809291
+    },
+    {
       "id": "english3000-ja",
       "title": "英語:最も役立つ3,000語とフレーズ",
       "description": "日本語話者のための必須英語です。映画やドラマで頻出の3,000語(A1〜B2レベル)と、日常で使える約1,800のフレーズを収録しています。最初に約60のサバイバルフレーズ、続いて頻度順に単語を学び、各フレーズは使われる単語を覚えた後に登場します。音声、発音チェック、タイピングチェックに対応し、英語から日本語、日本語から英語の両方向で学べます。",
@@ -199,7 +318,7 @@
         "language",
         "japanese"
       ],
-      "updated_at": 1793396383612
+      "updated_at": 1793609203204
     },
     {
       "id": "english3000-ko",
@@ -216,7 +335,24 @@
         "language",
         "korean"
       ],
-      "updated_at": 1793396407285
+      "updated_at": 1793609207807
+    },
+    {
+      "id": "english3000-nl",
+      "title": "Engels: de 3.000 nuttigste woorden en zinnen",
+      "description": "Essentieel Engels voor Nederlandstaligen: de 3.000 meest gebruikte woorden uit films en series (niveau A1 tot B2) plus zo'n 1.800 alledaagse zinnen. Je begint met ongeveer 60 overlevingszinnen, daarna volgen de woorden op frequentie en elke zin pas na de woorden die erin zitten. Met audio, uitspraak en typecontroles, in beide richtingen.",
+      "card_count": 4691,
+      "front_lang": "nl-NL",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "dutch-speakers",
+        "language",
+        "dutch"
+      ],
+      "updated_at": 1793621859235
     },
     {
       "id": "english3000-om",
@@ -236,6 +372,57 @@
       "updated_at": 1793190092119
     },
     {
+      "id": "english3000-pl",
+      "title": "Angielski: 3000 najprzydatniejszych słów i zwrotów",
+      "description": "Niezbędny angielski dla Polaków: 3000 najczęstszych słów z filmów i seriali (poziomy A1–B2) oraz około 1800 codziennych zwrotów. Zaczynasz od ok. 60 zwrotów ratunkowych, potem słowa według częstotliwości, a każdy zwrot pojawia się po słowach, których używa. Nagrania audio, sprawdzanie wymowy i pisowni, nauka w obu kierunkach.",
+      "card_count": 4691,
+      "front_lang": "pl-PL",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "polish-speakers",
+        "language",
+        "polish"
+      ],
+      "updated_at": 1793621834651
+    },
+    {
+      "id": "english3000-ro",
+      "title": "Engleză: cele mai utile 3.000 de cuvinte și expresii",
+      "description": "Engleză esențială pentru vorbitorii de română: cele mai frecvente 3.000 de cuvinte din filme și seriale (nivelurile A1–B2) și circa 1.800 de expresii de zi cu zi. Începi cu aproximativ 60 de expresii de supraviețuire, apoi înveți cuvintele în ordinea frecvenței, iar fiecare expresie vine după cuvintele pe care le folosește. Audio, pronunție și verificări prin scriere, în ambele direcții.",
+      "card_count": 4691,
+      "front_lang": "ro-RO",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "romanian-speakers",
+        "language",
+        "romanian"
+      ],
+      "updated_at": 1793621884159
+    },
+    {
+      "id": "english3000-sv",
+      "title": "Engelska: de 3 000 mest användbara orden och fraserna",
+      "description": "Grundläggande engelska för dig som har svenska som modersmål: de 3 000 vanligaste orden från film och serier (nivå A1–B2) och cirka 1 800 vardagsfraser. Du börjar med ett sextiotal överlevnadsfraser, sedan kommer orden i frekvensordning och varje fras efter de ord den innehåller. Med ljud, uttal och skrivkontroll, åt båda hållen.",
+      "card_count": 4691,
+      "front_lang": "sv-SE",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "swedish-speakers",
+        "language",
+        "swedish"
+      ],
+      "updated_at": 1793621960284
+    },
+    {
       "id": "english3000-sw",
       "title": "Kiingereza: maneno na misemo 3,000 muhimu zaidi",
       "description": "Kiingereza cha msingi kwa wasemaji wa Kiswahili: maneno 3,000 yanayotumika zaidi kwenye filamu na tamthilia (viwango A1 hadi B2) na misemo takriban 1,800 ya kila siku. Unaanza na misemo 60 ya kujiokoa, kisha maneno kwa mpangilio wa matumizi, na kila msemo baada ya maneno unayotumia. Sauti, matamshi na mazoezi ya kuandika, pande zote mbili.",
@@ -250,7 +437,7 @@
         "language",
         "swahili"
       ],
-      "updated_at": 1793171924168
+      "updated_at": 1793609174063
     },
     {
       "id": "english3000-th",
@@ -267,7 +454,24 @@
         "language",
         "thai"
       ],
-      "updated_at": 1793396480972
+      "updated_at": 1793609212414
+    },
+    {
+      "id": "english3000-tr",
+      "title": "İngilizce: En Faydalı 3.000 Kelime ve İfade",
+      "description": "Türkçe konuşanlar için temel İngilizce: film ve dizilerde en sık geçen 3.000 kelime (A1–B2 seviyeleri) ve günlük hayattan yaklaşık 1.800 ifade. Önce yaklaşık 60 hayatta kalma ifadesiyle başlarsın, sonra kelimeler sıklık sırasına göre gelir; her ifade, içindeki kelimelerden sonra öğretilir. Ses, telaffuz ve yazma kontrolleri var; kartlar iki yönde de çalışır.",
+      "card_count": 4691,
+      "front_lang": "tr-TR",
+      "back_lang": "en-US",
+      "tags": [
+        "english",
+        "vocabulary",
+        "europe",
+        "turkish-speakers",
+        "language",
+        "turkish"
+      ],
+      "updated_at": 1793622010450
     },
     {
       "id": "english3000-ur",
@@ -284,7 +488,7 @@
         "language",
         "urdu"
       ],
-      "updated_at": 1793396504642
+      "updated_at": 1793609216965
     },
     {
       "id": "english3000-vi",
@@ -301,7 +505,7 @@
         "language",
         "vietnamese"
       ],
-      "updated_at": 1793396457067
+      "updated_at": 1793609221693
     },
     {
       "id": "english3000-yo",
@@ -318,7 +522,7 @@
         "language",
         "yo"
       ],
-      "updated_at": 1793190041740
+      "updated_at": 1793609166646
     },
     {
       "id": "english3000-zh",
@@ -335,7 +539,7 @@
         "language",
         "chinese"
       ],
-      "updated_at": 1793396312708
+      "updated_at": 1793609226286
     },
     {
       "id": "english3000-zu",
@@ -352,7 +556,41 @@
         "language",
         "zulu"
       ],
-      "updated_at": 1793171974190
+      "updated_at": 1793609181989
+    },
+    {
+      "id": "esperanto-brasileiros",
+      "title": "Esperanto: O deck definitivo para brasileiros",
+      "description": "4.906 cartões português → esperanto, do zero ao avançado, em ordem de frequência.\n\nComeça com 72 frases de sobrevivência e segue pelas 2.800 palavras mais usadas, com frases prontas logo depois das palavras que usam.\n\nO esperanto é regular: substantivo termina em -o, adjetivo em -a, advérbio em -e, verbo em -i. mal- inverte (bona, malbona).\n\nDigite a resposta nos dois sentidos; ĉ ĝ ĥ ĵ ŝ ŭ contam.\n\nPronúncia em AFI (IPA), como no Wiktionary: ˈ marca a sílaba tônica, sempre a penúltima.",
+      "card_count": 4906,
+      "front_lang": "pt-BR",
+      "back_lang": "eo",
+      "tags": [
+        "esperanto",
+        "idiomas",
+        "language",
+        "portuguese",
+        "eo"
+      ],
+      "updated_at": 1798821089502
+    },
+    {
+      "id": "guaranibr01",
+      "title": "Guarani do Paraguai: palavras e frases essenciais",
+      "description": "Guarani paraguaio para brasileiros: 1.376 cartões. Começa com 41 frases de sobrevivência e segue pelas palavras mais frequentes, cada frase logo após as palavras que usa. Frases reais e uns 40 cartões de jopara, a mistura com espanhol falada no Paraguai. Cada resposta traz a pronúncia escrita: MAIÚSCULA é a sílaba tônica, x = ch, dj = j, rr = h aspirado, ' = pausa glótica, y = vogal entre i e u falada no fundo da garganta, til = nasal. Digite a resposta, nos dois sentidos.",
+      "card_count": 1376,
+      "front_lang": "pt-BR",
+      "back_lang": "gn",
+      "tags": [
+        "guarani",
+        "paraguay",
+        "paraguai",
+        "idiomas",
+        "language",
+        "portuguese",
+        "gn"
+      ],
+      "updated_at": 1793888760958
     },
     {
       "id": "hausa-basics",
@@ -384,7 +622,24 @@
         "language",
         "ig"
       ],
-      "updated_at": 1793170215054
+      "updated_at": 1793609162012
+    },
+    {
+      "id": "koreanisch-hangul-de",
+      "title": "Koreanisch für Anfänger: Hangul und Grundwortschatz",
+      "description": "Für deutschsprachige Anfänger. Zuerst lernst du Hangul: alle Grundvokale und -konsonanten, die doppelten Konsonanten und die zusammengesetzten Vokale, dann das Lesen von Silbenblöcken mit und ohne Endkonsonant. Danach folgen wichtige Alltagsausdrücke und rund 120 Grundwörter: Zahlen in beiden Systemen, Essen, Orte, Zeit, Verben und Adjektive. Mit Vorlesen, Aussprache-Check, Tippen und beiden Richtungen.",
+      "card_count": 227,
+      "front_lang": "de-DE",
+      "back_lang": "ko-KR",
+      "tags": [
+        "korean",
+        "hangul",
+        "beginner",
+        "german-speakers",
+        "language",
+        "german"
+      ],
+      "updated_at": 1794419233800
     },
     {
       "id": "oromo-basics",
@@ -400,7 +655,7 @@
         "language",
         "om"
       ],
-      "updated_at": 1793170329395
+      "updated_at": 1793609151791
     },
     {
       "id": "swahili-basics",
@@ -416,7 +671,7 @@
         "language",
         "swahili"
       ],
-      "updated_at": 1793169964380
+      "updated_at": 1793609177180
     },
     {
       "id": "yoruba-basics",
@@ -432,7 +687,7 @@
         "language",
         "yo"
       ],
-      "updated_at": 1793170139408
+      "updated_at": 1793609169650
     },
     {
       "id": "zulu-basics",
@@ -448,7 +703,7 @@
         "language",
         "zulu"
       ],
-      "updated_at": 1793170273851
+      "updated_at": 1793609184939
     }
   ]
 }

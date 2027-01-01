@@ -41,6 +41,9 @@ const PAGES = [
   /* The learn-English hub, a right-to-left page, and the longest titles: Oromo's
      and Igbo's run past sixty characters. */
   'learn-english/', 'learn-english/ar/', 'learn-english/om/', 'learn-english/ig/', 'learn-english/am/',
+  /* The deck hub, a course with long answers, one in a script without spaces, and facts
+     whose backs are whole paragraphs. */
+  'decks/', 'decks/alemao-para-brasileiros/', 'decks/japones-para-brasileiros/', 'decks/biomas-do-brasil/',
   /* The privacy policy carries the one wide table outside the guides. */
   ...LEGAL_FILES.map((f) => f.replace('index.html', '')),
 ];

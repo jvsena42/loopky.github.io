@@ -7,7 +7,7 @@
  */
 
 export const SLUGS = [
-  'anki-alternative', 'language-learning', 'study-while-driving', 'medical-students',
+  'anki-alternative', 'open-apkg-file', 'language-learning', 'study-while-driving', 'medical-students',
   'law-students', 'teachers', 'ai-flashcards', 'spaced-repetition', 'compare', 'faq',
 ];
 

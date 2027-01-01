@@ -3,7 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://loopky.app/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -60,7 +60,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -79,7 +79,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -117,7 +117,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -136,7 +136,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -174,7 +174,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -193,7 +193,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/"/>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://loopky.app/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -231,7 +231,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -250,7 +250,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -269,7 +269,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -288,7 +288,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -307,7 +307,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -326,7 +326,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -345,7 +345,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -364,7 +364,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -383,7 +383,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -402,7 +402,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/anki-alternative/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/anki-alternative/"/>
@@ -420,8 +420,217 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/anki-alternative/"/>
   </url>
   <url>
+    <loc>https://loopky.app/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/pt-br/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/es/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/fr/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/de/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/it/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/ja/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/ko/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/vi/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/zh-hans/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/zh-hant/open-apkg-file/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/"/>
+  </url>
+  <url>
     <loc>https://loopky.app/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -440,7 +649,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -459,7 +668,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -478,7 +687,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -497,7 +706,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -516,7 +725,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -535,7 +744,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -554,7 +763,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -573,7 +782,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -592,7 +801,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -611,7 +820,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/language-learning/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/language-learning/"/>
@@ -630,7 +839,7 @@
   </url>
   <url>
     <loc>https://loopky.app/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -649,7 +858,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -668,7 +877,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -687,7 +896,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -706,7 +915,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -725,7 +934,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -744,7 +953,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -763,7 +972,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -782,7 +991,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -801,7 +1010,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -820,7 +1029,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/study-while-driving/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/study-while-driving/"/>
@@ -839,7 +1048,7 @@
   </url>
   <url>
     <loc>https://loopky.app/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -858,7 +1067,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -877,7 +1086,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -896,7 +1105,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -915,7 +1124,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -934,7 +1143,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -953,7 +1162,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -972,7 +1181,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -991,7 +1200,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -1010,7 +1219,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -1029,7 +1238,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/medical-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/medical-students/"/>
@@ -1048,7 +1257,7 @@
   </url>
   <url>
     <loc>https://loopky.app/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1067,7 +1276,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1086,7 +1295,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1105,7 +1314,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1124,7 +1333,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1143,7 +1352,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1162,7 +1371,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1181,7 +1390,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1200,7 +1409,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1219,7 +1428,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1238,7 +1447,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/law-students/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/law-students/"/>
@@ -1257,7 +1466,7 @@
   </url>
   <url>
     <loc>https://loopky.app/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1276,7 +1485,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1295,7 +1504,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1314,7 +1523,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1333,7 +1542,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1352,7 +1561,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1371,7 +1580,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1390,7 +1599,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1409,7 +1618,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1428,7 +1637,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1447,7 +1656,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/teachers/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/teachers/"/>
@@ -1466,7 +1675,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1485,7 +1694,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1504,7 +1713,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1523,7 +1732,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1542,7 +1751,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1561,7 +1770,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1580,7 +1789,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1599,7 +1808,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1618,7 +1827,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1637,7 +1846,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1656,7 +1865,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/ai-flashcards/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/ai-flashcards/"/>
@@ -1675,7 +1884,7 @@
   </url>
   <url>
     <loc>https://loopky.app/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1694,7 +1903,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1713,7 +1922,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1732,7 +1941,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1751,7 +1960,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1770,7 +1979,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1789,7 +1998,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1808,7 +2017,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1827,7 +2036,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1846,7 +2055,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1865,7 +2074,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/spaced-repetition/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/spaced-repetition/"/>
@@ -1884,7 +2093,7 @@
   </url>
   <url>
     <loc>https://loopky.app/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1903,7 +2112,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1922,7 +2131,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1941,7 +2150,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1960,7 +2169,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1979,7 +2188,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -1998,7 +2207,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -2017,7 +2226,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -2036,7 +2245,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -2055,7 +2264,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -2074,7 +2283,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/compare/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/compare/"/>
@@ -2093,7 +2302,7 @@
   </url>
   <url>
     <loc>https://loopky.app/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2112,7 +2321,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2131,7 +2340,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2150,7 +2359,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2169,7 +2378,7 @@
   </url>
   <url>
     <loc>https://loopky.app/de/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2188,7 +2397,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2207,7 +2416,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2226,7 +2435,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2245,7 +2454,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2264,7 +2473,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2283,7 +2492,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/faq/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/faq/"/>
@@ -2302,7 +2511,7 @@
   </url>
   <url>
     <loc>https://loopky.app/pt-br/concurso-publico/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2318,7 +2527,7 @@
   </url>
   <url>
     <loc>https://loopky.app/es/oposiciones/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2334,7 +2543,7 @@
   </url>
   <url>
     <loc>https://loopky.app/fr/concours-fonction-publique/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2350,7 +2559,7 @@
   </url>
   <url>
     <loc>https://loopky.app/it/concorsi-pubblici/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2366,7 +2575,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ja/koumuin-shiken/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2382,7 +2591,7 @@
   </url>
   <url>
     <loc>https://loopky.app/ko/gongmuwon-siheom/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2398,7 +2607,7 @@
   </url>
   <url>
     <loc>https://loopky.app/vi/thi-cong-chuc/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2414,7 +2623,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hans/gongwuyuan-kaoshi/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2430,7 +2639,7 @@
   </url>
   <url>
     <loc>https://loopky.app/zh-hant/gongzhi-kaoshi/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/concurso-publico/"/>
@@ -2446,7 +2655,7 @@
   </url>
   <url>
     <loc>https://loopky.app/learn-english/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2470,10 +2679,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/sw/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2497,10 +2717,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ha/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2524,10 +2755,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/yo/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2551,10 +2793,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ig/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2578,10 +2831,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/am/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2605,10 +2869,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/om/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2632,10 +2907,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/zu/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2659,10 +2945,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ar/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2686,10 +2983,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/hi/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2713,10 +3021,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ur/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2740,10 +3059,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/bn/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2767,10 +3097,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/id/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2794,10 +3135,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/th/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2821,10 +3173,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/vi/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2848,10 +3211,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/zh-hans/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2875,10 +3249,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ja/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2902,10 +3287,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ko/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2929,10 +3325,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/ru/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2956,10 +3363,21 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
   </url>
   <url>
     <loc>https://loopky.app/learn-english/uk/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
@@ -2983,6 +3401,729 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/de/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/fr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/it/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/nl/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/pl/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/cs/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/ro/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/hu/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/el/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/tr/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/learn-english/sv/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://loopky.app/learn-english/"/>
+    <xhtml:link rel="alternate" hreflang="sw" href="https://loopky.app/learn-english/sw/"/>
+    <xhtml:link rel="alternate" hreflang="ha" href="https://loopky.app/learn-english/ha/"/>
+    <xhtml:link rel="alternate" hreflang="yo" href="https://loopky.app/learn-english/yo/"/>
+    <xhtml:link rel="alternate" hreflang="ig" href="https://loopky.app/learn-english/ig/"/>
+    <xhtml:link rel="alternate" hreflang="am" href="https://loopky.app/learn-english/am/"/>
+    <xhtml:link rel="alternate" hreflang="om" href="https://loopky.app/learn-english/om/"/>
+    <xhtml:link rel="alternate" hreflang="zu" href="https://loopky.app/learn-english/zu/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://loopky.app/learn-english/ar/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://loopky.app/learn-english/hi/"/>
+    <xhtml:link rel="alternate" hreflang="ur" href="https://loopky.app/learn-english/ur/"/>
+    <xhtml:link rel="alternate" hreflang="bn" href="https://loopky.app/learn-english/bn/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://loopky.app/learn-english/id/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://loopky.app/learn-english/th/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://loopky.app/learn-english/vi/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/learn-english/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://loopky.app/learn-english/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://loopky.app/learn-english/ko/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://loopky.app/learn-english/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://loopky.app/learn-english/uk/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://loopky.app/learn-english/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://loopky.app/learn-english/fr/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://loopky.app/learn-english/it/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://loopky.app/learn-english/nl/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://loopky.app/learn-english/pl/"/>
+    <xhtml:link rel="alternate" hreflang="cs" href="https://loopky.app/learn-english/cs/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://loopky.app/learn-english/ro/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://loopky.app/learn-english/hu/"/>
+    <xhtml:link rel="alternate" hreflang="el" href="https://loopky.app/learn-english/el/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://loopky.app/learn-english/tr/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://loopky.app/learn-english/sv/"/>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/espanhol-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/frances-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/alemao-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/italiano-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/japones-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/coreano-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/mandarim-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/russo-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/polones-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/holandes-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/latim-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/esperanto-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/guarani-para-brasileiros/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-medicina-e-enfermagem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-viagem/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-ir-ao-medico/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-educacao-fisica/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-construcao-civil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-hotelaria/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-restaurantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-turismo/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-guias-de-turismo/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-vendas/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-salao-de-beleza/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-criancas/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/capitais-do-brasil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/regioes-do-brasil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/presidentes-do-brasil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/biomas-do-brasil/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/lendas-brasileiras/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/comidas-brasileiras/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ingles-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/frances-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/portugues-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/italiano-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/aleman-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/japones-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/coreano-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/mandarin-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/ruso-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/polaco-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/neerlandes-para-hispanohablantes/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/hangul-desde-cero/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/hangul-lernen/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/flags-of-the-world/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/countries-and-capitals/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://loopky.app/decks/math-symbols/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://loopky.app/privacy/</loc>

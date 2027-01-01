@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI flashcard maker for Claude, ChatGPT and Gemini, with Anki import · Loopky</title>
+<title>Create flashcards with Claude, ChatGPT or Gemini · Loopky</title>
 <meta name="description" content="Give Claude, ChatGPT or Gemini a topic, a PDF, your notes or an Anki deck. It writes and publishes flashcards you study on your phone with spaced repetition. Connector for Claude, plugin for Claude Code and Codex.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
@@ -31,14 +31,14 @@
 <meta property="og:site_name" content="Loopky">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://loopky.app/ai-flashcards/">
-<meta property="og:title" content="AI flashcard maker for Claude, ChatGPT and Gemini, with Anki import · Loopky">
+<meta property="og:title" content="Create flashcards with Claude, ChatGPT or Gemini · Loopky">
 <meta property="og:description" content="Give Claude, ChatGPT or Gemini a topic, a PDF, your notes or an Anki deck. It writes and publishes flashcards you study on your phone with spaced repetition. Connector for Claude, plugin for Claude Code and Codex.">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky, a free flashcards app with spaced repetition">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI flashcard maker for Claude, ChatGPT and Gemini, with Anki import · Loopky">
+<meta name="twitter:title" content="Create flashcards with Claude, ChatGPT or Gemini · Loopky">
 <meta name="twitter:description" content="Give Claude, ChatGPT or Gemini a topic, a PDF, your notes or an Anki deck. It writes and publishes flashcards you study on your phone with spaced repetition. Connector for Claude, plugin for Claude Code and Codex.">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky, a free flashcards app with spaced repetition">
@@ -62,7 +62,7 @@ function iosShots() {
 }
 </script>
 
-<link rel="stylesheet" href="../assets/css/style.css?v=b132f4be">
+<link rel="stylesheet" href="../assets/css/style.css?v=12bad7e2">
 
 <script type="application/ld+json">
 {
@@ -71,13 +71,13 @@ function iosShots() {
     {
       "@type": "Article",
       "@id": "https://loopky.app/ai-flashcards/#page",
-      "headline": "Let your AI write the flashcards",
-      "name": "AI flashcard maker for Claude, ChatGPT and Gemini, with Anki import · Loopky",
+      "headline": "Create flashcards with Claude, ChatGPT or Gemini",
+      "name": "Create flashcards with Claude, ChatGPT or Gemini · Loopky",
       "description": "Give Claude, ChatGPT or Gemini a topic, a PDF, your notes or an Anki deck. It writes and publishes flashcards you study on your phone with spaced repetition. Connector for Claude, plugin for Claude Code and Codex.",
       "url": "https://loopky.app/ai-flashcards/",
       "inLanguage": "en",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-25",
+      "dateModified": "2027-01-01",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -212,7 +212,7 @@ function iosShots() {
 <main id="main">
 
 <section class="ghero">
-  <div class="wrap ghero-in ghero-wide">
+  <div class="wrap ghero-in">
     <div class="ghero-copy">
       <nav class="crumbs" aria-label="Breadcrumb">
         <ol>
@@ -221,7 +221,7 @@ function iosShots() {
         </ol>
       </nav>
       <p class="eyebrow">AI flashcard maker</p>
-      <h1>Let your AI write the flashcards</h1>
+      <h1>Create flashcards with Claude, ChatGPT or Gemini</h1>
       <p class="lead">Give Claude, ChatGPT or Gemini a topic or a file. It writes the cards and publishes the deck to your phone.</p>
       <div class="cta-row">
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../assets/img/badges/google-play-en.png" width="175" height="52" alt="Get it on Google Play"></a>
@@ -230,14 +230,7 @@ function iosShots() {
       <p class="fineprint">Free. No ads. Open source.</p>
     </div>
     <div class="ghero-art">
-      <div class="cli-box cli-hero" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
-<span class="p">$</span> loopky login
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --from-file cards.tsv --dry-run --json
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --tag spanish --from-file cards.tsv \
-    --front-lang es-ES --back-lang en-US --listen --speak
-<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+      <img class="shot" src="../assets/img/guides/phone-deck.webp" data-ios-src="../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="The finished deck in Loopky" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -270,9 +263,24 @@ function iosShots() {
 </section>
 
 <section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Make flashcards in Claude, in three steps</h2>
+      <p>Loopky has a connector for Claude, in the browser, on the desktop and on the phone. There is nothing to install.</p>
+      <ul class="ticks">
+        <li>In Claude, open Settings → Connectors, find Loopky and connect it. You approve the sign-in once on your phone.</li>
+        <li>Ask for cards: &quot;Make 30 flashcards from these notes&quot;, with your notes or topic in the chat.</li>
+        <li>Check the list Claude shows you, tell it to publish, and open Loopky to study.</li>
+      </ul>
+      <p><a class="textlink" href="https://claude.ai/directory/loopky">Open Loopky in the Claude directory</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap split">
     <div class="split-copy">
-      <h2>The prompt</h2>
+      <h2>ChatGPT, Gemini and others: use the prompt</h2>
       <p>Paste this into your AI, then fill in the topic or attach a file. You approve the sign-in on your phone.</p>
     </div>
     <div class="split-art">
@@ -305,29 +313,39 @@ Not installed? Read the skill and follow it:
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
+<section class="section section-alt">
+  <div class="wrap split split-rev">
     <div class="split-copy">
       <h2>Then study it on your phone</h2>
       <p>The deck shows up in Loopky, ready for spaced repetition, with audio for language decks. Check AI written cards for mistakes.</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../assets/img/guides/phone-deck.webp" data-ios-src="../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="The finished deck in Loopky" loading="lazy" decoding="async"><script>iosShots()</script>
+      <img class="shot" src="../assets/img/guides/phone-answer.webp" data-ios-src="../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Grading a card, each button showing its next review" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="wrap split split-solo">
+<section class="section">
+  <div class="wrap split">
     <div class="split-copy">
       <h2>Nothing for you to install</h2>
       <p>Your AI installs Loopky by itself, on macOS or Linux, even when you chat with it in the browser. Homebrew, a .deb package and Docker work too. On Windows, use the Loopky connector for Claude.</p>
       <p><a class="textlink" href="https://github.com/jvsena42/loopky/tree/main/cli">Read the CLI docs</a></p>
     </div>
+    <div class="split-art">
+      <div class="cli-box" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
+<span class="p">$</span> loopky login
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --from-file cards.tsv --dry-run --json
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --tag spanish --from-file cards.tsv \
+    --front-lang es-ES --back-lang en-US --listen --speak
+<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+    </div>
   </div>
 </section>
 
-<section class="section" id="questions">
+<section class="section section-alt" id="questions">
   <div class="wrap">
     <h2>Questions</h2>
     <div class="faqlist">
@@ -379,6 +397,7 @@ Not installed? Read the skill and follow it:
     <h2>More about Loopky</h2>
     <nav class="guide-links" aria-label="More about Loopky">
       <a class="card" href="../anki-alternative/">Coming from Anki<span>Bring your .apkg decks and leave the add-ons behind.</span></a>
+      <a class="card" href="../open-apkg-file/">Open an .apkg file<span>See its cards, or save them as CSV or TXT.</span></a>
       <a class="card" href="../language-learning/">Language learners<span>Hear each word, say it back, keep it for good.</span></a>
       <a class="card" href="../study-while-driving/">Study while driving<span>Cards read aloud in the car, answered with its buttons.</span></a>
       <a class="card" href="../medical-students/">Medical students<span>Your med school decks, with images and cloze.</span></a>
@@ -405,6 +424,7 @@ Not installed? Read the skill and follow it:
       <a href="https://apps.apple.com/app/id6818114611">App Store</a>
       <a href="https://github.com/jvsena42/loopky">Source code</a>
       <a href="../learn-english/">Learn English</a>
+      <a href="../decks/">Ready-made decks</a>
       <a href="../privacy/">Privacy</a>
       <a href="../terms/">Terms</a>
       <a href="../support/">Support</a>

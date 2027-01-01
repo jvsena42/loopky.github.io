@@ -25,6 +25,9 @@ import { legalPage, legalLastmod } from './legal.mjs';
 import { stampFor } from './stamp-assets.mjs';
 import { AUTHOR, DECKS_FILE, HUB, learnPath, decksFor, builtLangs } from './learn-english.mjs';
 import { FEATURED_FILE } from './fetch-featured.mjs';
+import {
+  DECK_PAGES, DECK_UI, DECKS_HUB, ENGLISH_COURSE, PUBLIC_DECKS_FILE, SAMPLES_FILE, deckPath, deckKey,
+} from './public-decks.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), 'utf8');
@@ -101,6 +104,11 @@ const TERM_LAW = [
 ];
 
 const LAYOUT = {
+  'open-apkg-file': {
+    hero: P('phone-decks'), icons: ['👀', '📄', '🔒'],
+    sections: [{ link: '../anki-alternative/' }, {}],
+    published: '2027-01-01', tool: true,
+  },
   'anki-alternative': {
     hero: P('phone-decks'), icons: ['📥', '🧩', '🔗', '💻'],
     sections: [T('tablet-decks'), { terminal: TERM_IMPORT }, P('phone-paste')],
@@ -117,7 +125,8 @@ const LAYOUT = {
   },
   'medical-students': {
     hero: T('tablet-deck'), icons: ['🖼️', '⏱️', '🤖', '👥'],
-    sections: [P('phone-answer-medical'), T('tablet-answer')],
+    sections: [{ link: '../ai-flashcards/' }, P('phone-answer-medical'), T('tablet-answer')],
+    tableAfter: 0,
   },
   'law-students': {
     /* No law deck in the screenshots yet, so the hero is the command an AI runs. The
@@ -130,9 +139,11 @@ const LAYOUT = {
     sections: [P('phone-paste'), P('phone-profile')],
   },
   'ai-flashcards': {
-    hero: { terminal: TERM_AI }, icons: ['📂', '👀', '🔒', '☁️'],
-    sections: [P('phone-deck'), { link: `${GH}/tree/main/cli` }],
-    prompt: true,
+    /* Claude's connector first: it is the route with nothing to install. The command
+       line comes last, where it read as a page for programmers when it was the hero. */
+    hero: P('phone-deck'), icons: ['📂', '👀', '🔒', '☁️'],
+    sections: [{ link: 'https://claude.ai/directory/loopky' }, P('phone-answer'), { terminal: TERM_AI, link: `${GH}/tree/main/cli` }],
+    prompt: true, promptAfter: 0,
   },
   'spaced-repetition': {
     hero: P('phone-answer'), icons: ['📉', '📅', '🧠'],
@@ -375,6 +386,27 @@ ${AI_APPS.map(([id, name]) => `          <a class="ai-app" data-ai="${id}" href=
 </section>`;
   if (L.prompt && L.promptAfter === undefined) blocks.push(promptBlock());
 
+  /* The .apkg converter, drawn by assets/js/apkg.js. It leads the page: it is what
+     people came for. Without JavaScript the note inside says so. */
+  if (L.tool) {
+    const t = p.tool;
+    blocks.unshift(`<section class="${open()}" id="converter">
+  <div class="wrap">
+    <h2>${esc(t.h)}</h2>
+    <p>${esc(t.p)}</p>
+    <div class="card apkg" id="apkg" data-reading="${esc(t.reading)}" data-found="${esc(t.found)}" data-field="${esc(t.field)}" data-tags="${esc(t.tags)}" data-new="${esc(t.errNew)}" data-bad="${esc(t.errBad)}">
+      <label class="apkg-pick"><span>${esc(t.pick)}</span><input type="file" id="apkg-file" accept=".apkg,.colpkg"></label>
+      <p id="apkg-status" role="status">${esc(t.idle)}</p>
+      <div class="cta-row" id="apkg-out" hidden>
+        <button type="button" class="btn" id="apkg-csv">${esc(t.csv)}</button>
+        <button type="button" class="btn btn-ghost" id="apkg-txt">${esc(t.txt)}</button>
+      </div>
+      <div class="dtable-wrap" id="apkg-preview" tabindex="0" role="region" aria-label="${esc(t.preview)}" hidden></div>
+    </div>
+  </div>
+</section>`);
+  }
+
   (p.sections ?? []).forEach((s, i) => {
     const art = L.sections[i] ?? {};
     const picture = art.terminal ? terminal(art.terminal, false)
@@ -561,6 +593,7 @@ ${others}
       <a href="${APP_STORE}">App Store</a>
       <a href="${GH}">${esc(ui.source)}</a>
       <a href="${prefix}${learnHref(locale)}">${esc(tr('foot.learn'))}</a>
+      <a href="${prefix}${DECKS_HUB}">${esc(tr('foot.decks'))}</a>
       <a href="${prefix}privacy/">${esc(ui.privacy)}</a>
       <a href="${prefix}terms/">${esc(ui.terms)}</a>
       <a href="${prefix}support/">${esc(ui.support)}</a>
@@ -593,7 +626,7 @@ ${others}
   if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
-${L.prompt ? COPY_SCRIPT : ''}</script>
+${L.prompt ? COPY_SCRIPT : ''}</script>${L.tool ? `\n<script src="${prefix}assets/js/apkg.js?v=${stampFor('assets/js/apkg.js')}"></script>` : ''}
 </body>
 </html>
 `;
@@ -706,9 +739,11 @@ const learnUrl = (l) => SITE + (l ? learnPath(l) : HUB);
    their language's page when it has one, the hub otherwise. */
 const learnHref = (locale) => {
   const own = LEARN.find((l) => l.code === locale.code);
-  return own ? learnPath(own) : HUB;
+  if (own) return learnPath(own);
+  const course = DECK_PAGES.find((d) => d.slug === ENGLISH_COURSE[locale.code]);
+  return course ? deckPath(course) : HUB;
 };
-const deckUrl = (id) => `${SITE}deck/?author=${AUTHOR}&id=${encodeURIComponent(id)}`;
+const deckUrl = (id, author = AUTHOR) => `${SITE}deck/?author=${author}&id=${encodeURIComponent(id)}`;
 
 /* A dash between two things is a hyphen and one between clauses a comma: the site
    writes neither dash, and the decks' own descriptions sometimes do. */
@@ -729,7 +764,14 @@ const LEARN_ALTERNATES = [
   ...LEARN.map((l) => `<link rel="alternate" hreflang="${l.code}" href="${learnUrl(l)}">`),
 ].join('\n');
 
-function learnShell({ lang, dir, title, desc, self, og, prefix, ld, body, crumbs, cta }) {
+/* The first cards of a deck, as the page prints them: what you learn, then what it
+   means. The cards are the author's words, so they are escaped and nothing more. */
+const samples = JSON.parse(read(SAMPLES_FILE));
+const cardList = (pairs, lang, answerLang) => `<ul class="wordlist">
+${pairs.map(([term, meaning]) => `      <li><b${answerLang ? ` lang="${answerLang}" dir="auto"` : ' dir="auto"'}>${esc(undash(term))}</b><span${lang ? ` lang="${lang}"` : ''} dir="auto">${esc(undash(meaning))}</span></li>`).join('\n')}
+    </ul>`;
+
+function learnShell({ lang, dir, title, desc, self, og, prefix, ld, body, crumbs, cta, alternates = LEARN_ALTERNATES }) {
   return `<!doctype html>
 <html lang="${lang}"${dir ? ` dir="${dir}"` : ''}>
 <head>
@@ -741,8 +783,7 @@ function learnShell({ lang, dir, title, desc, self, og, prefix, ld, body, crumbs
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
 <meta name="apple-itunes-app" content="app-id=6818114611">
-<link rel="canonical" href="${self}">
-${LEARN_ALTERNATES}
+<link rel="canonical" href="${self}">${alternates ? '\n' + alternates : ''}
 <link rel="icon" href="${prefix}assets/img/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="${prefix}assets/img/logo.png">
 
@@ -822,6 +863,7 @@ ${body}
     </p>
     <nav class="footlinks">
       <a href="${prefix}">loopky.app</a>
+      <a href="${prefix}${DECKS_HUB}">Decks</a>
       <a href="${PLAY}">Google Play</a>
       <a href="${APP_STORE}">App Store</a>
       <a href="${prefix}privacy/">Privacy</a>
@@ -864,7 +906,7 @@ function learnPage(l) {
       </div>
       <p class="fineprint">${esc(l.free)}</p>`;
 
-  const more = rest.length ? `<section class="section section-alt">
+  const more = rest.length ? `<section class="section">
   <div class="wrap">
     <div class="grid-feat">
 ${rest.map((d) => `      <article class="card feat">
@@ -878,6 +920,26 @@ ${rest.map((d) => `      <article class="card feat">
 </section>
 
 ` : '';
+
+  /* The words themselves: someone who searches for what English words mean in their
+     language is looking for this list, not for a description of it. */
+  const { phrases, words: top } = samples[`${AUTHOR}/${lead.id}`];
+  const lists = `<section class="section">
+  <div class="wrap">
+    <h2>${esc(l.words)}</h2>
+    ${cardList(top.map(([a, b]) => [b, a]), '', 'en')}
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>${esc(l.phrases)}</h2>
+    ${cardList(phrases.map(([a, b]) => [b, a]), '', 'en')}
+    <p class="wordlist-more"><a class="btn btn-lg" href="${esc(deckUrl(lead.id))}"><span>${esc(l.start)}</span></a></p>
+  </div>
+</section>
+
+`;
 
   const others = `<section class="section">
   <div class="wrap">
@@ -909,7 +971,7 @@ ${LEARN.filter((o) => o !== l).map((o) =>
 
   return learnShell({
     lang: l.code, dir: l.rtl ? 'rtl' : '', title, desc: undash(lead.description), self, og: l.og,
-    prefix, ld, cta, body: more + others,
+    prefix, ld, cta, body: lists + more + others,
     crumbs: [['Loopky', prefix], ['Learn English', '../'], [l.crumb]],
   });
 }
@@ -956,6 +1018,155 @@ ${LEARN.map((l) => `      <a class="card" href="${l.dir}/" hreflang="${l.code}">
   });
 }
 
+/* ---------------------------------------------------------------- deck pages */
+
+const manifests = Object.fromEntries(JSON.parse(read(PUBLIC_DECKS_FILE)).decks.map((d) => [deckKey(d), d]));
+const num = (lang, n) => new Intl.NumberFormat(lang).format(n);
+/* The decks a language has a page for; the picker on a page lists its own first. */
+const DECK_LANGS = Object.keys(DECK_UI).filter((c) => DECK_PAGES.some((d) => d.lang === c));
+const deckLang = (code) => LOCALES.find((l) => l.code === code);
+/* A description is short paragraphs; a line that only names a source is the author's
+   note to themselves, and a leading emoji is decoration. */
+const paragraphs = (text) => undash(text).split(/\n+/).map((x) => x.replace(/^[\p{Extended_Pictographic}\uFE0F\s]+/u, '').trim())
+  .filter((x) => x && !/^Source: /.test(x));
+/* What a result shows under the title: whole sentences while they fit. */
+function summary(d, ui) {
+  const lead = ui.cards.replace('{n}', num(d.lang, d.card_count));
+  let out = '';
+  for (const s of paragraphs(d.description).join(' ').split(/(?<=[.!?:;])\s+/)) {
+    if (out && (out + ' ' + s).length > 155) break;
+    out = out ? out + ' ' + s : s;
+  }
+  return out.length >= 50 ? out.replace(/[:;]$/, '.') : `${out} ${lead}.`.trim();
+}
+const deckLinks = (decks, prefix) => decks.map((d) => {
+  const m = manifests[deckKey(d)];
+  return `      <a class="card" href="${prefix}${deckPath(d)}">${esc(undash(m.title))}<span>${esc(DECK_UI[d.lang].cards.replace('{n}', num(d.lang, m.card_count)))}</span></a>`;
+}).join('\n');
+
+function deckPage(d) {
+  const m = { ...manifests[deckKey(d)], lang: d.lang };
+  const ui = DECK_UI[d.lang];
+  const locale = deckLang(d.lang);
+  const gui = dicts[d.lang].ui;
+  const self = SITE + deckPath(d);
+  const prefix = '../../';
+  const total = ui.cards.replace('{n}', num(d.lang, m.card_count));
+  const name = undash(m.title);
+  const title = `${name} (${total}) · Loopky`;
+  const desc = summary(m, ui);
+  const { cards } = samples[deckKey(d)];
+  const open = `<a class="btn btn-lg" href="${esc(deckUrl(d.id, d.author))}"><span>${esc(ui.open)}</span></a>`;
+
+  const cta = `      <p class="eyebrow">${esc(total)}</p>
+      <h1>${esc(name)}</h1>
+${paragraphs(m.description).map((x, i) => `      <p${i ? '' : ' class="lead"'}>${esc(x)}</p>`).join('\n')}
+      <div class="cta-row">
+        ${open}
+        ${badges(prefix, locale.code, gui.play, gui.ios)}
+      </div>
+      <p class="fineprint">${esc(gui.free)}</p>`;
+
+  /* On a language deck the answer is the word being learned, so it goes first. */
+  const course = d.topic !== 'knowledge';
+  const pairs = course ? cards.map(([a, b]) => [b, a]) : cards;
+  const whole = cards.length >= m.card_count;
+  const body = `<section class="section section-alt">
+  <div class="wrap">
+    <h2>${esc((whole ? ui.all : ui.first).replace('{n}', num(d.lang, cards.length)))}</h2>
+    ${cardList(pairs, '', course && m.back_lang ? m.back_lang : '')}
+    <p class="wordlist-more">${open}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>${esc(ui.more)}</h2>
+    <nav class="guide-links" aria-label="${esc(ui.more)}">
+${deckLinks([...DECK_PAGES.filter((x) => x !== d && x.lang === d.lang && x.topic === d.topic),
+    ...DECK_PAGES.filter((x) => x.lang === d.lang && x.topic !== d.topic)].slice(0, 15), prefix)}
+      <a class="card" href="../">${esc(ui.hub)}<span>${esc(ui.cards.replace('{n}', num(d.lang, DECK_TOTAL)))}</span></a>
+${['anki-alternative', 'ai-flashcards'].map((slug) => `      <a class="card" href="${prefix}${guidePath(locale, slug)}">${esc(words(locale, slug).card)}<span>${esc(words(locale, slug).blurb)}</span></a>`).join('\n')}
+    </nav>
+  </div>
+</section>`;
+
+  const ld = [
+    {
+      '@type': 'WebPage', '@id': self + '#page', url: self, name: title, description: desc, inLanguage: d.lang,
+      isPartOf: { '@id': SITE + '#website' }, about: { '@id': SITE + '#app' },
+      mainEntity: {
+        '@type': 'LearningResource', name, description: paragraphs(m.description).join(' '),
+        url: deckUrl(d.id, d.author), inLanguage: d.lang, learningResourceType: 'Flashcards',
+        isAccessibleForFree: true, provider: { '@id': SITE + '#org' },
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Loopky', item: homeUrl(locale) },
+        { '@type': 'ListItem', position: 2, name: ui.hub, item: SITE + DECKS_HUB },
+        { '@type': 'ListItem', position: 3, name, item: self },
+      ],
+    },
+  ];
+  return learnShell({
+    lang: d.lang, dir: '', title, desc, self, og: locale.og, prefix, ld, cta, body, alternates: '',
+    crumbs: [['Loopky', prefix + (locale.dir ? locale.dir + '/' : '')], [ui.hub, '../'], [name]],
+  });
+}
+const DECK_TOTAL = DECK_PAGES.reduce((n, d) => n + manifests[deckKey(d)].card_count, 0);
+
+function decksHub() {
+  const self = SITE + DECKS_HUB;
+  const prefix = '../';
+  const title = 'Free flashcard decks: languages, English for work, geography · Loopky';
+  const desc = `${DECK_PAGES.length} free flashcard decks with ${num('en', DECK_TOTAL)} cards: full language courses for Portuguese and ` +
+    'Spanish speakers, English for work, capitals, flags and more. Read the cards here, study them in the app.';
+  const cta = `      <p class="eyebrow">Ready-made decks</p>
+      <h1>Free flashcard decks to start with</h1>
+      <p class="lead">${esc(desc)}</p>
+      <div class="cta-row">
+        ${badges(prefix, 'en', 'Get it on Google Play', 'Download on the App Store')}
+      </div>
+      <p class="fineprint">Free. No ads. Open source.</p>`;
+  const body = DECK_LANGS.map((code, i) => `<section class="section${i % 2 ? '' : ' section-alt'}" lang="${code}">
+  <div class="wrap">
+    <h2>${esc(deckLang(code).name)}</h2>
+    <nav class="guide-links" aria-label="${esc(deckLang(code).name)}">
+${deckLinks(DECK_PAGES.filter((d) => d.lang === code), prefix)}
+    </nav>
+  </div>
+</section>`).join('\n\n') + `
+
+<section class="section${DECK_LANGS.length % 2 ? '' : ' section-alt'}">
+  <div class="wrap">
+    <h2>Learn English in your own language</h2>
+    <nav class="guide-links" aria-label="Learn English in your own language">
+${LEARN.map((l) => `      <a class="card" href="${prefix}${learnPath(l)}" hreflang="${l.code}"><bdi lang="${l.code}">${esc(l.name)}</bdi><span>${esc(l.en)}</span></a>`).join('\n')}
+    </nav>
+  </div>
+</section>`;
+  const ld = [
+    {
+      '@type': 'CollectionPage', '@id': self + '#page', url: self, name: title, description: desc, inLanguage: 'en',
+      isPartOf: { '@id': SITE + '#website' }, about: { '@id': SITE + '#app' },
+      hasPart: DECK_PAGES.map((d) => ({ '@type': 'WebPage', url: SITE + deckPath(d), name: undash(manifests[deckKey(d)].title), inLanguage: d.lang })),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Loopky', item: SITE },
+        { '@type': 'ListItem', position: 2, name: 'Ready-made decks', item: self },
+      ],
+    },
+  ];
+  return learnShell({
+    lang: 'en', dir: '', title, desc, self, og: 'en_US', prefix, ld, cta, body, alternates: '',
+    crumbs: [['Loopky', prefix], ['Ready-made decks']],
+  });
+}
+
 /* ---------------------------------------------------------------- sitemap */
 
 function sitemap(lastmodOf) {
@@ -966,8 +1177,7 @@ function sitemap(lastmodOf) {
     <loc>${loc}</loc>
     <lastmod>${lastmod}</lastmod>
     <changefreq>${freq}</changefreq>
-    <priority>${prio}</priority>
-${alts}
+    <priority>${prio}</priority>${alts ? '\n' + alts : ''}
   </url>`;
   const homes = LOCALES.map((l) => entry(homeUrl(l), homeAlts, 'weekly', l.dir ? '0.9' : '1.0',
     lastmodOf((l.dir ? l.dir + '/' : '') + 'index.html')));
@@ -996,10 +1206,12 @@ ${alts}
     .map((l) => '    ' + l.replace('<link ', '<xhtml:link ').replace(/>$/, '/>')).join('\n');
   const learn = [null, ...LEARN].map((l) => entry(learnUrl(l), learnAlts, 'monthly', l ? '0.7' : '0.8',
     lastmodOf((l ? learnPath(l) : HUB) + 'index.html')));
+  /* One language each, so no alternates. */
+  const decks = [DECKS_HUB, ...DECK_PAGES.map(deckPath)].map((path) => entry(SITE + path, '', 'monthly', '0.7', lastmodOf(path + 'index.html')));
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${[...homes, ...guides, ...local, ...learn, ...legal].join('\n')}
+${[...homes, ...guides, ...local, ...learn, ...decks, ...legal].join('\n')}
 </urlset>
 `;
 }
@@ -1013,6 +1225,8 @@ export function build() {
   for (const l of LOCALES.filter((x) => x.dir)) pages.set(l.dir + '/index.html', homePage(l));
   pages.set(HUB + 'index.html', learnHub());
   for (const l of LEARN) pages.set(learnPath(l) + 'index.html', learnPage(l));
+  pages.set(DECKS_HUB + 'index.html', decksHub());
+  for (const d of DECK_PAGES) pages.set(deckPath(d) + 'index.html', deckPage(d));
 
   /* index.html is written by hand, apart from the featured decks in Discover, so it
      is dated from the file as it stands with those filled in. */

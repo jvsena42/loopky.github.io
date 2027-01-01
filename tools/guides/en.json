@@ -19,12 +19,32 @@
     "yes": "Yes",
     "no": "No",
     "intervals": {
-      "head": ["Button", "Next review", "You can set it"],
+      "head": [
+        "Button",
+        "Next review",
+        "You can set it"
+      ],
       "rows": [
-        ["Again", "Under 10 minutes", "No"],
-        ["Hard", "1 day", "1 to 365 days"],
-        ["Good", "3 days", "1 to 365 days"],
-        ["Easy", "7 days", "1 to 365 days"]
+        [
+          "Again",
+          "Under 10 minutes",
+          "No"
+        ],
+        [
+          "Hard",
+          "1 day",
+          "1 to 365 days"
+        ],
+        [
+          "Good",
+          "3 days",
+          "1 to 365 days"
+        ],
+        [
+          "Easy",
+          "7 days",
+          "1 to 365 days"
+        ]
       ]
     }
   },
@@ -40,35 +60,169 @@
       "lead": "Loopky opens your .apkg files, then adds listening, speaking, sharing and AI written cards. No add-ons, no cost.",
       "heroAlt": "Loopky's deck library with the Import from Anki button",
       "features": [
-        { "t": "Your decks come along", "d": "Text, images and cloze deletions import from .apkg, .txt and .csv files." },
-        { "t": "No add-ons needed", "d": "Text to speech and a pronunciation check are built in, in 35 languages." },
-        { "t": "Share by link", "d": "Publish a deck and anyone can follow it or clone it." },
-        { "t": "Tablet and desktop", "d": "Two-pane layouts on tablets, and a command line tool for bulk deck work." }
+        {
+          "t": "Your decks come along",
+          "d": "Text, images and cloze deletions import from .apkg, .txt and .csv files."
+        },
+        {
+          "t": "No add-ons needed",
+          "d": "Text to speech and a pronunciation check are built in, in 35 languages."
+        },
+        {
+          "t": "Share by link",
+          "d": "Publish a deck and anyone can follow it or clone it."
+        },
+        {
+          "t": "Tablet and desktop",
+          "d": "Two-pane layouts on tablets, and a command line tool for bulk deck work."
+        }
       ],
       "sections": [
-        { "h": "Made for big screens", "p": "On a tablet, Loopky uses real two-pane layouts: today's queue beside your decks, a deck beside its cards. Android tablets now, iPad with the iOS app.", "alt": "Loopky's deck library on a tablet, four columns wide" },
-        { "h": "Manage decks from your computer", "p": "The Loopky command line tool runs on macOS and Linux. On Windows, use the Loopky connector for Claude.", "points": ["Create, edit and delete decks", "Add, edit and remove cards in bulk", "Import .apkg and TSV files from disk", "Script it, or let an AI agent do it"] },
-        { "h": "Move a deck in a minute", "p": "In Anki, export the deck as .apkg with media. Open it in Loopky and pick the front and back fields. Only have a list? Paste it.", "alt": "Pasting a word list into Loopky, with the separator detected" }
+        {
+          "h": "Made for big screens",
+          "p": "On a tablet, Loopky uses real two-pane layouts: today's queue beside your decks, a deck beside its cards. Android tablets now, iPad with the iOS app.",
+          "alt": "Loopky's deck library on a tablet, four columns wide"
+        },
+        {
+          "h": "Manage decks from your computer",
+          "p": "The Loopky command line tool runs on macOS and Linux. On Windows, use the Loopky connector for Claude.",
+          "points": [
+            "Create, edit and delete decks",
+            "Add, edit and remove cards in bulk",
+            "Import .apkg and TSV files from disk",
+            "Script it, or let an AI agent do it"
+          ]
+        },
+        {
+          "h": "Move a deck in a minute",
+          "p": "In Anki, export the deck as .apkg with media. Open it in Loopky and pick the front and back fields. Only have a list? Paste it.",
+          "alt": "Pasting a word list into Loopky, with the separator detected"
+        }
       ],
       "table": {
         "h": "What comes over from Anki",
-        "head": ["From Anki", "In Loopky"],
+        "head": [
+          "From Anki",
+          "In Loopky"
+        ],
         "rows": [
-          ["Text and fields", "Yes, you pick the front and back"],
-          ["Images", "Yes"],
-          ["Cloze deletions", "Yes, one card per deletion"],
-          ["Reversed cards", "Yes"],
-          ["Audio", "No, use built in text to speech"],
-          ["LaTeX", "Shown as source"],
-          ["Review history", "No, cards start fresh"]
+          [
+            "Text and fields",
+            "Yes, you pick the front and back"
+          ],
+          [
+            "Images",
+            "Yes"
+          ],
+          [
+            "Cloze deletions",
+            "Yes, one card per deletion"
+          ],
+          [
+            "Reversed cards",
+            "Yes"
+          ],
+          [
+            "Audio",
+            "No, use built in text to speech"
+          ],
+          [
+            "LaTeX",
+            "Shown as source"
+          ],
+          [
+            "Review history",
+            "No, cards start fresh"
+          ]
         ],
         "note": "Newest .anki21b files: export again with \"Support older Anki versions\" ticked."
       },
       "faq": [
-        ["Can Loopky fully replace Anki?", "For most learners, yes. Check first if you rely on audio files, LaTeX, custom card templates or FSRS."],
-        ["Does Loopky use FSRS?", "No. Each grade button has a fixed interval that you set, from 1 to 365 days."],
-        ["Is it free?", "Yes. No ads, no subscription, and open source under the MIT license."],
-        ["Is there an iPhone app?", "Yes. Loopky is on the App Store for iPhone and iPad, and on Google Play for Android."]
+        [
+          "Can Loopky fully replace Anki?",
+          "For most learners, yes. Check first if you rely on audio files, LaTeX, custom card templates or FSRS."
+        ],
+        [
+          "Does Loopky use FSRS?",
+          "No. Each grade button has a fixed interval that you set, from 1 to 365 days."
+        ],
+        [
+          "Is it free?",
+          "Yes. No ads, no subscription, and open source under the MIT license."
+        ],
+        [
+          "Is there an iPhone app?",
+          "Yes. Loopky is on the App Store for iPhone and iPad, and on Google Play for Android."
+        ]
+      ]
+    },
+    "open-apkg-file": {
+      "title": "Open an .apkg file online, convert it to CSV or TXT · Loopky",
+      "desc": "See what is inside an Anki .apkg file without installing Anki, and save its cards as CSV or TXT. Free, and the file never leaves your device.",
+      "crumb": "Open an .apkg file",
+      "card": "Open an .apkg file",
+      "blurb": "See its cards, or save them as CSV or TXT.",
+      "eyebrow": ".apkg viewer and converter",
+      "h1": "Open an .apkg file without Anki",
+      "lead": "An .apkg is a flashcard deck exported from Anki. Read its cards here, convert them to CSV or TXT, or study the deck on your phone.",
+      "heroAlt": "Loopky's deck library with the Import from Anki button",
+      "tool": {
+        "h": "Convert .apkg to CSV or TXT",
+        "p": "Choose the file. It is read in your browser and is not uploaded anywhere.",
+        "pick": "Choose an .apkg file",
+        "idle": "No file chosen yet. This needs JavaScript.",
+        "reading": "Reading the file…",
+        "found": "Notes found: {n}. The first ones are below.",
+        "field": "Field {n}",
+        "tags": "Tags",
+        "csv": "Download CSV",
+        "txt": "Download TXT",
+        "preview": "The first cards in the file",
+        "errNew": "This file uses the newest Anki format, which your browser cannot open. In Anki, export it again with \"Support older Anki versions\" ticked.",
+        "errBad": "This does not look like an Anki deck, or the file is damaged."
+      },
+      "features": [
+        {
+          "t": "See the cards first",
+          "d": "The first notes show up on the page, with every field."
+        },
+        {
+          "t": "CSV or TXT",
+          "d": "CSV opens in Excel and Google Sheets. TXT is separated by tabs, ready to paste into another app."
+        },
+        {
+          "t": "Nothing is uploaded",
+          "d": "Your browser does the work, so the deck stays on your device."
+        }
+      ],
+      "sections": [
+        {
+          "h": "Study the .apkg on your phone",
+          "p": "Install Loopky, open the .apkg with it, and pick the front and back fields. Text, images and cloze come across; audio and review history do not.",
+          "link": "What comes over from Anki"
+        },
+        {
+          "h": "What is inside an .apkg",
+          "p": "It is a zip file: a small database with the notes, plus the pictures and audio. The converter takes the text of the notes. Pictures and sounds stay in the .apkg."
+        }
+      ],
+      "faq": [
+        [
+          "What is an .apkg file?",
+          "A deck package from Anki, the flashcards app. It holds one or more decks with their notes, pictures and audio. A .colpkg is the same thing for a whole collection."
+        ],
+        [
+          "How do I open an .apkg on Android or iPhone?",
+          "Open it in Loopky, or in AnkiDroid or AnkiMobile. Loopky is free on both, and the cards start fresh."
+        ],
+        [
+          "Can I turn a TXT or CSV into flashcards?",
+          "Yes. Loopky imports .txt and .csv files directly, and you can paste a list too. You do not need to make an .apkg first."
+        ],
+        [
+          "Does the converter keep images and audio?",
+          "No. It saves the text of every field and the tags. To keep the images, import the .apkg into Loopky."
+        ]
       ]
     },
     "language-learning": {
@@ -82,20 +236,53 @@
       "lead": "Hear every word, say it out loud, and let spaced repetition bring it back right before you forget.",
       "heroAlt": "A study card with Listen and Speak buttons",
       "features": [
-        { "t": "Listen", "d": "Every card is read aloud in its own language." },
-        { "t": "Speak", "d": "Say the answer and Loopky checks your pronunciation." },
-        { "t": "Type", "d": "Type the answer to practise spelling and accents." },
-        { "t": "Both directions", "d": "Reverse cards train you from and into the language." }
+        {
+          "t": "Listen",
+          "d": "Every card is read aloud in its own language."
+        },
+        {
+          "t": "Speak",
+          "d": "Say the answer and Loopky checks your pronunciation."
+        },
+        {
+          "t": "Type",
+          "d": "Type the answer to practise spelling and accents."
+        },
+        {
+          "t": "Both directions",
+          "d": "Reverse cards train you from and into the language."
+        }
       ],
       "sections": [
-        { "h": "35 languages and variants", "p": "Each side of a deck has its own language, from Japanese to Brazilian Portuguese. The voices come from your phone, and recordings are never stored.", "alt": "Grading a card, each button showing its next review" },
-        { "h": "A vocabulary deck in a minute", "p": "Paste a word list from your notes or a spreadsheet. Loopky finds the separator and makes the cards. Or ask an AI to write the deck.", "alt": "Pasting a word list into Loopky" },
-        { "h": "Decks other learners made", "p": "Discover lists public decks by language and topic. Follow one, or clone it and make it yours.", "alt": "The Discover tab on a tablet" }
+        {
+          "h": "35 languages and variants",
+          "p": "Each side of a deck has its own language, from Japanese to Brazilian Portuguese. The voices come from your phone, and recordings are never stored.",
+          "alt": "Grading a card, each button showing its next review"
+        },
+        {
+          "h": "A vocabulary deck in a minute",
+          "p": "Paste a word list from your notes or a spreadsheet. Loopky finds the separator and makes the cards. Or ask an AI to write the deck.",
+          "alt": "Pasting a word list into Loopky"
+        },
+        {
+          "h": "Decks other learners made",
+          "p": "Discover lists public decks by language and topic. Follow one, or clone it and make it yours.",
+          "alt": "The Discover tab on a tablet"
+        }
       ],
       "faq": [
-        ["Does Loopky check my pronunciation?", "Yes. Speak mode uses your device's speech recognition to grade the answer. Loopky does not store or upload the recording."],
-        ["Is it good for Japanese, Chinese or Korean?", "Yes. All three are supported for listening and speaking, and Type mode works with your phone's keyboard."],
-        ["How is it different from Duolingo?", "Duolingo teaches a fixed course. In Loopky you choose or build the decks, and spaced repetition decides when each card returns."]
+        [
+          "Does Loopky check my pronunciation?",
+          "Yes. Speak mode uses your device's speech recognition to grade the answer. Loopky does not store or upload the recording."
+        ],
+        [
+          "Is it good for Japanese, Chinese or Korean?",
+          "Yes. All three are supported for listening and speaking, and Type mode works with your phone's keyboard."
+        ],
+        [
+          "How is it different from Duolingo?",
+          "Duolingo teaches a fixed course. In Loopky you choose or build the decks, and spaced repetition decides when each card returns."
+        ]
       ]
     },
     "study-while-driving": {
@@ -145,26 +332,65 @@
       ],
       "table": {
         "h": "What each button does",
-        "head": ["Button", "While you hear the question", "After the answer"],
+        "head": [
+          "Button",
+          "While you hear the question",
+          "After the answer"
+        ],
         "rows": [
-          ["Next", "Hear the answer", "You knew it"],
-          ["Next, twice", "Hear the answer", "It was easy"],
-          ["Previous", "Hear the question again", "You didn't know it"],
-          ["Previous, twice", "Hear the question again", "Hear the card again"],
-          ["Play or pause", "Pause, or carry on", "Pause, or carry on"]
+          [
+            "Next",
+            "Hear the answer",
+            "You knew it"
+          ],
+          [
+            "Next, twice",
+            "Hear the answer",
+            "It was easy"
+          ],
+          [
+            "Previous",
+            "Hear the question again",
+            "You didn't know it"
+          ],
+          [
+            "Previous, twice",
+            "Hear the question again",
+            "Hear the card again"
+          ],
+          [
+            "Play or pause",
+            "Pause, or carry on",
+            "Pause, or carry on"
+          ]
         ],
         "note": "If you press nothing, Loopky moves on and the card stays due."
       },
       "faq": [
-        ["What do I need?", "An Android phone with Loopky 1.20 or later, and a car with Android Auto. Sign in on the phone once, and the car uses the same account."],
-        ["Which decks work?", "Decks with both languages set, because Loopky needs to know which voice to use. You can set them when you edit a deck."],
-        ["Does it work on iPhone?", "Not in the car. Loopky runs on iPhone, but it does not support CarPlay."],
-        ["Will it keep me awake?", "No. It makes a dull drive more interesting, but no app replaces sleep. If you are sleepy, stop somewhere safe and rest."],
-        ["Is it safe to use while driving?", "It is made to be used by ear, but the road comes first. Choose the deck before you leave, and pause whenever driving needs all your attention."]
+        [
+          "What do I need?",
+          "An Android phone with Loopky 1.20 or later, and a car with Android Auto. Sign in on the phone once, and the car uses the same account."
+        ],
+        [
+          "Which decks work?",
+          "Decks with both languages set, because Loopky needs to know which voice to use. You can set them when you edit a deck."
+        ],
+        [
+          "Does it work on iPhone?",
+          "Not in the car. Loopky runs on iPhone, but it does not support CarPlay."
+        ],
+        [
+          "Will it keep me awake?",
+          "No. It makes a dull drive more interesting, but no app replaces sleep. If you are sleepy, stop somewhere safe and rest."
+        ],
+        [
+          "Is it safe to use while driving?",
+          "It is made to be used by ear, but the road comes first. Choose the deck before you leave, and pause whenever driving needs all your attention."
+        ]
       ]
     },
     "medical-students": {
-      "title": "Flashcards for medical students and med school · Loopky",
+      "title": "Medical flashcards: study for the USMLE and med school · Loopky",
       "desc": "Free spaced repetition flashcards for medical students. Import your Anki decks with images and cloze, study on phone or tablet, and share decks with your class.",
       "crumb": "Medical students",
       "card": "Medical students",
@@ -174,20 +400,96 @@
       "lead": "Bring your Anki decks with their images and cloze, review between lectures, and tighten every interval before exams.",
       "heroAlt": "A deck on a tablet, its stats beside the full card list",
       "features": [
-        { "t": "Images and cloze", "d": "Anatomy, histology and ECG cards keep their pictures. Cloze becomes one card per deletion." },
-        { "t": "Intervals you set", "d": "Shorten Good and Easy before an exam and the whole deck tightens." },
-        { "t": "Cards from lecture notes", "d": "An AI agent can turn your notes into a deck through the command line." },
-        { "t": "Share with your class", "d": "Send one link. Classmates follow it or clone their own copy." }
+        {
+          "t": "Images and cloze",
+          "d": "Anatomy, histology and ECG cards keep their pictures. Cloze becomes one card per deletion."
+        },
+        {
+          "t": "Intervals you set",
+          "d": "Shorten Good and Easy before an exam and the whole deck tightens."
+        },
+        {
+          "t": "Cards from lecture notes",
+          "d": "An AI agent can turn your notes into a deck through the command line."
+        },
+        {
+          "t": "Share with your class",
+          "d": "Send one link. Classmates follow it or clone their own copy."
+        }
       ],
       "sections": [
-        { "h": "Every button shows the real date", "p": "Again, Hard, Good and Easy each show when the card comes back. There is no cap on daily reviews.", "alt": "Grading a card, each button showing its next review", "table": "intervals" },
-        { "h": "Big cards on a big screen", "p": "Image-heavy cards read best on a tablet, with the grade buttons right beside the card.", "alt": "Grading a card on a tablet" }
+        {
+          "h": "From lecture notes to board exams",
+          "p": "Small daily reviews beat one long weekend. Build the deck as the course goes, then tighten it before the exam.",
+          "points": [
+            "Ask an AI for one fact per card from your lecture notes, and check each one against your textbook.",
+            "Turn every practice question you miss into a card, with the reason the right answer is right.",
+            "A few weeks before the exam, shorten Good and Easy so everything comes back sooner."
+          ],
+          "link": "How AI flashcards work"
+        },
+        {
+          "h": "Every button shows the real date",
+          "p": "Again, Hard, Good and Easy each show when the card comes back. There is no cap on daily reviews.",
+          "alt": "Grading a card, each button showing its next review",
+          "table": "intervals"
+        },
+        {
+          "h": "Big cards on a big screen",
+          "p": "Image-heavy cards read best on a tablet, with the grade buttons right beside the card.",
+          "alt": "Grading a card on a tablet"
+        }
       ],
+      "table": {
+        "h": "What a good medical card looks like",
+        "head": [
+          "Front",
+          "Back"
+        ],
+        "rows": [
+          [
+            "Which nerve is injured in wrist drop?",
+            "Radial nerve"
+          ],
+          [
+            "Antidote for paracetamol (acetaminophen) overdose?",
+            "N-acetylcysteine"
+          ],
+          [
+            "Early ECG sign of hyperkalaemia?",
+            "Tall, peaked T waves"
+          ],
+          [
+            "Which cranial nerve supplies the lateral rectus?",
+            "VI, the abducens nerve"
+          ]
+        ]
+      },
       "faq": [
-        ["Can I use my med school Anki decks?", "Yes. Export them as .apkg with media. Text, images and cloze come across; audio and review history do not."],
-        ["Does Loopky use FSRS?", "No. Intervals are fixed per button and you set them. If you rely on FSRS for years-long retention, Anki is stronger there."],
-        ["Are my decks private?", "No. Decks on Loopky are public. Never put patient information on a card."],
-        ["Is it free?", "Yes. No ads and no subscription."]
+        [
+          "Which exams is it for?",
+          "Any exam that rewards recall: course finals, the USMLE Step 1 and Step 2 CK, COMLEX, the UKMLA applied knowledge test and the MCCQE."
+        ],
+        [
+          "Where do I find medical Anki decks?",
+          "AnkiWeb lists decks other students share. Each downloads as an .apkg, which you open in Loopky. Check the cards: shared decks carry mistakes and age."
+        ],
+        [
+          "Can I use my med school Anki decks?",
+          "Yes. Export them as .apkg with media. Text, images and cloze come across; audio and review history do not."
+        ],
+        [
+          "Does Loopky use FSRS?",
+          "No. Intervals are fixed per button and you set them. If you rely on FSRS for years-long retention, Anki is stronger there."
+        ],
+        [
+          "Are my decks private?",
+          "No. Decks on Loopky are public. Never put patient information on a card."
+        ],
+        [
+          "Is it free?",
+          "Yes. No ads and no subscription."
+        ]
       ]
     },
     "law-students": {
@@ -201,22 +503,75 @@
       "lead": "Turn statutes, case briefs and your outlines into cards with AI, review them on your phone or tablet, and walk into the bar exam knowing every element.",
       "heroAlt": "",
       "features": [
-        { "t": "Rules, elements and cases", "d": "One rule per card: the elements of a tort, a holding, a statute and its exceptions." },
-        { "t": "An AI study method", "d": "Your AI reads the outline or the statute and writes the cards. You check them before they are published." },
-        { "t": "Type the answer", "d": "Type mode makes you write the rule out, not just recognise it, the way the essays ask." },
-        { "t": "Tablet mode", "d": "On a tablet, two-pane layouts put the card beside the grade buttons and a deck beside its card list." }
+        {
+          "t": "Rules, elements and cases",
+          "d": "One rule per card: the elements of a tort, a holding, a statute and its exceptions."
+        },
+        {
+          "t": "An AI study method",
+          "d": "Your AI reads the outline or the statute and writes the cards. You check them before they are published."
+        },
+        {
+          "t": "Type the answer",
+          "d": "Type mode makes you write the rule out, not just recognise it, the way the essays ask."
+        },
+        {
+          "t": "Tablet mode",
+          "d": "On a tablet, two-pane layouts put the card beside the grade buttons and a deck beside its card list."
+        }
       ],
       "sections": [
-        { "h": "An AI study method for the bar exam", "p": "Let AI do the writing and spaced repetition do the remembering. Five steps, from the outline to exam day:", "points": ["Give your AI the source: your outline, a statute as a PDF, case briefs or the bar exam's subject list.", "Ask for one rule per card: the element, the exception, the case and its holding.", "Read every card in the list it shows you and check it against the primary source before it is published.", "Study a few minutes a day. Type the answer for the rules you must write out on the MEE.", "Turn the MBE practice questions you miss into new cards."], "link": "How AI flashcards work", "alt": "Creating a deck in Loopky, with Ask your AI as the first option" },
-        { "h": "Count back from exam day", "p": "Every button shows when the card comes back. A few weeks out, shorten Good and Easy and the whole deck tightens before the bar.", "table": "intervals", "alt": "Grading a card, each button showing its next review" },
-        { "h": "Tablet mode for long study days", "p": "Loopky is not a stretched phone app. On an Android tablet or an iPad it switches to two-pane layouts with a navigation rail, and the grade buttons sit right beside the card.", "points": ["Today's queue beside your decks", "A deck's details beside its full card list", "A library four columns wide"], "alt": "Grading a card on a tablet, the buttons beside the card" }
+        {
+          "h": "An AI study method for the bar exam",
+          "p": "Let AI do the writing and spaced repetition do the remembering. Five steps, from the outline to exam day:",
+          "points": [
+            "Give your AI the source: your outline, a statute as a PDF, case briefs or the bar exam's subject list.",
+            "Ask for one rule per card: the element, the exception, the case and its holding.",
+            "Read every card in the list it shows you and check it against the primary source before it is published.",
+            "Study a few minutes a day. Type the answer for the rules you must write out on the MEE.",
+            "Turn the MBE practice questions you miss into new cards."
+          ],
+          "link": "How AI flashcards work",
+          "alt": "Creating a deck in Loopky, with Ask your AI as the first option"
+        },
+        {
+          "h": "Count back from exam day",
+          "p": "Every button shows when the card comes back. A few weeks out, shorten Good and Easy and the whole deck tightens before the bar.",
+          "table": "intervals",
+          "alt": "Grading a card, each button showing its next review"
+        },
+        {
+          "h": "Tablet mode for long study days",
+          "p": "Loopky is not a stretched phone app. On an Android tablet or an iPad it switches to two-pane layouts with a navigation rail, and the grade buttons sit right beside the card.",
+          "points": [
+            "Today's queue beside your decks",
+            "A deck's details beside its full card list",
+            "A library four columns wide"
+          ],
+          "alt": "Grading a card on a tablet, the buttons beside the card"
+        }
       ],
       "faq": [
-        ["Can AI make flashcards from my outlines and statutes?", "Yes. Give Claude, ChatGPT or Gemini a PDF, your notes or a statute and it writes and publishes the deck. Check every card against the primary source: AI makes mistakes, and the law changes."],
-        ["Which exams is it for?", "Any exam that rewards recall: law school finals, the MBE and MEE of the Uniform Bar Exam, state bar exams, the NextGen bar, and the SQE in England and Wales."],
-        ["Can I use my Anki law decks?", "Yes. Export them as .apkg with media. Text, images and cloze come across; audio and review history do not."],
-        ["Are my decks private?", "No. Decks on Loopky are public. Never put client information or anything confidential on a card."],
-        ["Is it free?", "Yes. No ads and no subscription."]
+        [
+          "Can AI make flashcards from my outlines and statutes?",
+          "Yes. Give Claude, ChatGPT or Gemini a PDF, your notes or a statute and it writes and publishes the deck. Check every card against the primary source: AI makes mistakes, and the law changes."
+        ],
+        [
+          "Which exams is it for?",
+          "Any exam that rewards recall: law school finals, the MBE and MEE of the Uniform Bar Exam, state bar exams, the NextGen bar, and the SQE in England and Wales."
+        ],
+        [
+          "Can I use my Anki law decks?",
+          "Yes. Export them as .apkg with media. Text, images and cloze come across; audio and review history do not."
+        ],
+        [
+          "Are my decks private?",
+          "No. Decks on Loopky are public. Never put client information or anything confidential on a card."
+        ],
+        [
+          "Is it free?",
+          "Yes. No ads and no subscription."
+        ]
       ]
     },
     "teachers": {
@@ -230,51 +585,131 @@
       "lead": "Publish a flashcard deck once. Students open the link and study it with spaced repetition on their own phones.",
       "heroAlt": "A shared deck with its cards, stats and topics",
       "features": [
-        { "t": "Share one link", "d": "Every deck has a web link that opens in the app." },
-        { "t": "Follow or clone", "d": "Following gets your edits. Cloning gives students a copy they can change." },
-        { "t": "Listening and speaking", "d": "Language decks read aloud and check pronunciation." },
-        { "t": "No ads, no tracking", "d": "No analytics, and no student data collected." }
+        {
+          "t": "Share one link",
+          "d": "Every deck has a web link that opens in the app."
+        },
+        {
+          "t": "Follow or clone",
+          "d": "Following gets your edits. Cloning gives students a copy they can change."
+        },
+        {
+          "t": "Listening and speaking",
+          "d": "Language decks read aloud and check pronunciation."
+        },
+        {
+          "t": "No ads, no tracking",
+          "d": "No analytics, and no student data collected."
+        }
       ],
       "sections": [
-        { "h": "Build the deck your way", "p": "Type the cards, paste a list from a spreadsheet, import an Anki file, or have an AI write them.", "alt": "Pasting a list of cards into Loopky" },
-        { "h": "Your profile is your course", "p": "Your profile lists every deck you publish, so one link covers the whole term.", "alt": "A Loopky profile listing its decks" }
+        {
+          "h": "Build the deck your way",
+          "p": "Type the cards, paste a list from a spreadsheet, import an Anki file, or have an AI write them.",
+          "alt": "Pasting a list of cards into Loopky"
+        },
+        {
+          "h": "Your profile is your course",
+          "p": "Your profile lists every deck you publish, so one link covers the whole term.",
+          "alt": "A Loopky profile listing its decks"
+        }
       ],
       "faq": [
-        ["Do students need an email account?", "No. They sign in with a Pubky key, or create an account in the app."],
-        ["Can I see my students' progress?", "No. Progress belongs to each student, and there is no teacher dashboard."],
-        ["Can students on iPhone join?", "Yes. They can get Loopky on the App Store, or open the deck page in a browser."]
+        [
+          "Do students need an email account?",
+          "No. They sign in with a Pubky key, or create an account in the app."
+        ],
+        [
+          "Can I see my students' progress?",
+          "No. Progress belongs to each student, and there is no teacher dashboard."
+        ],
+        [
+          "Can students on iPhone join?",
+          "Yes. They can get Loopky on the App Store, or open the deck page in a browser."
+        ]
       ]
     },
     "ai-flashcards": {
-      "title": "AI flashcard maker for Claude, ChatGPT and Gemini, with Anki import · Loopky",
+      "title": "Create flashcards with Claude, ChatGPT or Gemini · Loopky",
       "desc": "Give Claude, ChatGPT or Gemini a topic, a PDF, your notes or an Anki deck. It writes and publishes flashcards you study on your phone with spaced repetition. Connector for Claude, plugin for Claude Code and Codex.",
       "crumb": "Flashcards made by AI",
       "card": "Flashcards made by AI",
       "blurb": "Claude, ChatGPT or Gemini write the deck for you.",
       "eyebrow": "AI flashcard maker",
-      "h1": "Let your AI write the flashcards",
+      "h1": "Create flashcards with Claude, ChatGPT or Gemini",
       "lead": "Give Claude, ChatGPT or Gemini a topic or a file. It writes the cards and publishes the deck to your phone.",
-      "heroAlt": "",
+      "heroAlt": "The finished deck in Loopky",
       "features": [
-        { "t": "Any file, any topic", "d": "PDFs, slides, spreadsheets, a photo of the whiteboard, subtitles or just an idea." },
-        { "t": "See the cards first", "d": "Your AI checks every card and shows you the list before anything is published." },
-        { "t": "Your profile stays yours", "d": "You approve the sign-in on your phone. It manages decks and never posts or follows anyone." },
-        { "t": "Works where your AI works", "d": "In the AI app you already use, on your computer or in the browser. Nothing for you to install." }
+        {
+          "t": "Any file, any topic",
+          "d": "PDFs, slides, spreadsheets, a photo of the whiteboard, subtitles or just an idea."
+        },
+        {
+          "t": "See the cards first",
+          "d": "Your AI checks every card and shows you the list before anything is published."
+        },
+        {
+          "t": "Your profile stays yours",
+          "d": "You approve the sign-in on your phone. It manages decks and never posts or follows anyone."
+        },
+        {
+          "t": "Works where your AI works",
+          "d": "In the AI app you already use, on your computer or in the browser. Nothing for you to install."
+        }
       ],
-      "promptH": "The prompt",
+      "promptH": "ChatGPT, Gemini and others: use the prompt",
       "promptP": "Paste this into your AI, then fill in the topic or attach a file. You approve the sign-in on your phone.",
       "sections": [
-        { "h": "Then study it on your phone", "p": "The deck shows up in Loopky, ready for spaced repetition, with audio for language decks. Check AI written cards for mistakes.", "alt": "The finished deck in Loopky" },
-        { "h": "Nothing for you to install", "p": "Your AI installs Loopky by itself, on macOS or Linux, even when you chat with it in the browser. Homebrew, a .deb package and Docker work too. On Windows, use the Loopky connector for Claude.", "link": "Read the CLI docs" }
+        {
+          "h": "Make flashcards in Claude, in three steps",
+          "p": "Loopky has a connector for Claude, in the browser, on the desktop and on the phone. There is nothing to install.",
+          "points": [
+            "In Claude, open Settings → Connectors, find Loopky and connect it. You approve the sign-in once on your phone.",
+            "Ask for cards: \"Make 30 flashcards from these notes\", with your notes or topic in the chat.",
+            "Check the list Claude shows you, tell it to publish, and open Loopky to study."
+          ],
+          "link": "Open Loopky in the Claude directory"
+        },
+        {
+          "h": "Then study it on your phone",
+          "p": "The deck shows up in Loopky, ready for spaced repetition, with audio for language decks. Check AI written cards for mistakes.",
+          "alt": "Grading a card, each button showing its next review"
+        },
+        {
+          "h": "Nothing for you to install",
+          "p": "Your AI installs Loopky by itself, on macOS or Linux, even when you chat with it in the browser. Homebrew, a .deb package and Docker work too. On Windows, use the Loopky connector for Claude.",
+          "link": "Read the CLI docs"
+        }
       ],
       "faq": [
-        ["Do I need to know how to code?", "No. Paste the prompt into your AI, add your topic or file, and it does every step itself. It works in AI chat apps and in agents like Claude Code, Codex and Gemini CLI."],
-        ["Is there a Loopky connector for Claude?", "Yes, for Claude in the browser, the desktop app and the phone app. Open Settings → Connectors, find Loopky in the connector directory (https://claude.ai/directory/loopky), connect it, and approve the sign-in once in Pubky Ring. Then ask Claude for flashcards. There is nothing to install. It only manages Loopky decks and cards, takes the cards from the chat rather than from files on your computer, and cannot upload an Anki .apkg."],
-        ["Is there a plugin for Claude Code or Codex?", "Yes. In Claude Code, run /plugin marketplace add jvsena42/loopky, then /plugin install loopky@loopky. In Codex, run codex plugin marketplace add jvsena42/loopky, then codex plugin add loopky@loopky. Then just ask for flashcards: the plugin knows every step, so you need no prompt."],
-        ["Can the AI import my Anki decks?", "Yes. loopky import deck.apkg imports an Anki package, and --dry-run shows the result first."],
-        ["What can the tool not do?", "It cannot post, follow people or edit your profile. It only manages decks and cards."],
-        ["Does it work in Claude Code on the web or Codex?", "Yes. In Claude Code on the web, the Loopky connector is the easy route: nothing to install and no hosts to allow. The CLI works too, once your sandbox can reach Loopky's hosts, which neither lets through by default: have the agent run loopky doctor, which lists them and says where to add them. In Codex, leave the GET/HEAD/OPTIONS-only option off. A sandbox that inspects TLS works once its certificate is named with SSL_CERT_FILE."],
-        ["What files can it turn into cards?", "Anything your AI can read: PDFs, Word and PowerPoint files, spreadsheets, photos of notes, subtitles and web pages."]
+        [
+          "Do I need to know how to code?",
+          "No. Paste the prompt into your AI, add your topic or file, and it does every step itself. It works in AI chat apps and in agents like Claude Code, Codex and Gemini CLI."
+        ],
+        [
+          "Is there a Loopky connector for Claude?",
+          "Yes, for Claude in the browser, the desktop app and the phone app. Open Settings → Connectors, find Loopky in the connector directory (https://claude.ai/directory/loopky), connect it, and approve the sign-in once in Pubky Ring. Then ask Claude for flashcards. There is nothing to install. It only manages Loopky decks and cards, takes the cards from the chat rather than from files on your computer, and cannot upload an Anki .apkg."
+        ],
+        [
+          "Is there a plugin for Claude Code or Codex?",
+          "Yes. In Claude Code, run /plugin marketplace add jvsena42/loopky, then /plugin install loopky@loopky. In Codex, run codex plugin marketplace add jvsena42/loopky, then codex plugin add loopky@loopky. Then just ask for flashcards: the plugin knows every step, so you need no prompt."
+        ],
+        [
+          "Can the AI import my Anki decks?",
+          "Yes. loopky import deck.apkg imports an Anki package, and --dry-run shows the result first."
+        ],
+        [
+          "What can the tool not do?",
+          "It cannot post, follow people or edit your profile. It only manages decks and cards."
+        ],
+        [
+          "Does it work in Claude Code on the web or Codex?",
+          "Yes. In Claude Code on the web, the Loopky connector is the easy route: nothing to install and no hosts to allow. The CLI works too, once your sandbox can reach Loopky's hosts, which neither lets through by default: have the agent run loopky doctor, which lists them and says where to add them. In Codex, leave the GET/HEAD/OPTIONS-only option off. A sandbox that inspects TLS works once its certificate is named with SSL_CERT_FILE."
+        ],
+        [
+          "What files can it turn into cards?",
+          "Anything your AI can read: PDFs, Word and PowerPoint files, spreadsheets, photos of notes, subtitles and web pages."
+        ]
       ]
     },
     "spaced-repetition": {
@@ -288,18 +723,51 @@
       "lead": "Review each card right before you would forget it, a little later each time. Ten minutes a day is enough.",
       "heroAlt": "Grading a card, each button showing its next review",
       "features": [
-        { "t": "The forgetting curve", "d": "Memory fades fast after learning. Each review slows it down." },
-        { "t": "The spacing effect", "d": "Short sessions over many days beat one long cram." },
-        { "t": "The testing effect", "d": "Recalling an answer strengthens it more than rereading it." }
+        {
+          "t": "The forgetting curve",
+          "d": "Memory fades fast after learning. Each review slows it down."
+        },
+        {
+          "t": "The spacing effect",
+          "d": "Short sessions over many days beat one long cram."
+        },
+        {
+          "t": "The testing effect",
+          "d": "Recalling an answer strengthens it more than rereading it."
+        }
       ],
       "sections": [
-        { "h": "How Loopky schedules a card", "p": "Grade yourself after each card. Every button shows exactly when the card comes back.", "alt": "Loopky's Today screen with the daily queue", "table": "intervals" },
-        { "h": "Cards that stick", "p": "Good cards are small and specific.", "points": ["One fact per card", "Ask a question, do not state a fact", "Add a sentence or a picture", "Grade yourself honestly"], "alt": "A deck's cards, one fact each" }
+        {
+          "h": "How Loopky schedules a card",
+          "p": "Grade yourself after each card. Every button shows exactly when the card comes back.",
+          "alt": "Loopky's Today screen with the daily queue",
+          "table": "intervals"
+        },
+        {
+          "h": "Cards that stick",
+          "p": "Good cards are small and specific.",
+          "points": [
+            "One fact per card",
+            "Ask a question, do not state a fact",
+            "Add a sentence or a picture",
+            "Grade yourself honestly"
+          ],
+          "alt": "A deck's cards, one fact each"
+        }
       ],
       "faq": [
-        ["How many cards should I study a day?", "Start with 10 to 20 new cards and all your due reviews. Loopky's default goal is 10 new cards."],
-        ["Is it better than rereading notes?", "Yes. Research on spacing and testing shows recall at spaced intervals beats rereading and cramming."],
-        ["What algorithm does Loopky use?", "Fixed intervals per button: under 10 minutes, then 1, 3 and 7 days by default, each adjustable up to 365."]
+        [
+          "How many cards should I study a day?",
+          "Start with 10 to 20 new cards and all your due reviews. Loopky's default goal is 10 new cards."
+        ],
+        [
+          "Is it better than rereading notes?",
+          "Yes. Research on spacing and testing shows recall at spaced intervals beats rereading and cramming."
+        ],
+        [
+          "What algorithm does Loopky use?",
+          "Fixed intervals per button: under 10 minutes, then 1, 3 and 7 days by default, each adjustable up to 365."
+        ]
       ]
     },
     "compare": {
@@ -313,32 +781,99 @@
       "lead": "What each one does best, and which one fits the way you learn.",
       "heroAlt": "Loopky's Today screen on a tablet",
       "features": [
-        { "t": "Pick Loopky", "d": "Free with no ads, speaking practice, sharing by link, AI built decks, and your Anki decks come along." },
-        { "t": "Stay with Anki", "d": "If you depend on FSRS, full offline study, audio files, LaTeX or custom templates." },
-        { "t": "Pick Quizlet", "d": "If your class already uses it and you want games more than spaced repetition." }
+        {
+          "t": "Pick Loopky",
+          "d": "Free with no ads, speaking practice, sharing by link, AI built decks, and your Anki decks come along."
+        },
+        {
+          "t": "Stay with Anki",
+          "d": "If you depend on FSRS, full offline study, audio files, LaTeX or custom templates."
+        },
+        {
+          "t": "Pick Quizlet",
+          "d": "If your class already uses it and you want games more than spaced repetition."
+        }
       ],
       "table": {
         "h": "Side by side",
-        "head": ["", "Loopky", "Anki", "Quizlet"],
+        "head": [
+          "",
+          "Loopky",
+          "Anki",
+          "Quizlet"
+        ],
         "rows": [
-          ["Price", "Free, no ads", "Free; paid app on iPhone", "Free with ads; paid plan"],
-          ["Opens Anki decks", "Yes", "Yes", "No"],
-          ["Scheduling", "Fixed intervals you set", "FSRS or SM-2", "Study modes"],
-          ["Reads cards aloud", "Yes, 35 languages", "With setup", "Yes"],
-          ["Pronunciation check", "Yes", "With add-ons", "Not a core feature"],
-          ["Share by link", "Yes", "AnkiWeb shared decks", "Yes"],
-          ["Full offline study", "No", "Yes", "Limited"],
-          ["Open source", "Yes", "Yes", "No"]
+          [
+            "Price",
+            "Free, no ads",
+            "Free; paid app on iPhone",
+            "Free with ads; paid plan"
+          ],
+          [
+            "Opens Anki decks",
+            "Yes",
+            "Yes",
+            "No"
+          ],
+          [
+            "Scheduling",
+            "Fixed intervals you set",
+            "FSRS or SM-2",
+            "Study modes"
+          ],
+          [
+            "Reads cards aloud",
+            "Yes, 35 languages",
+            "With setup",
+            "Yes"
+          ],
+          [
+            "Pronunciation check",
+            "Yes",
+            "With add-ons",
+            "Not a core feature"
+          ],
+          [
+            "Share by link",
+            "Yes",
+            "AnkiWeb shared decks",
+            "Yes"
+          ],
+          [
+            "Full offline study",
+            "No",
+            "Yes",
+            "Limited"
+          ],
+          [
+            "Open source",
+            "Yes",
+            "Yes",
+            "No"
+          ]
         ],
         "note": "Other apps change over time. Check their own sites for current prices."
       },
       "sections": [
-        { "h": "Switching from Anki?", "p": "Export each deck as .apkg and open it in Loopky. Text, images and cloze come across, and big screens get two-pane layouts.", "alt": "Loopky's deck library on a tablet" }
+        {
+          "h": "Switching from Anki?",
+          "p": "Export each deck as .apkg and open it in Loopky. Text, images and cloze come across, and big screens get two-pane layouts.",
+          "alt": "Loopky's deck library on a tablet"
+        }
       ],
       "faq": [
-        ["Is Loopky better than Anki?", "For many learners. It is simpler, free on the phone, and has speaking practice and sharing built in. Anki has FSRS, full offline study, audio and LaTeX."],
-        ["What is a free alternative to Quizlet?", "Loopky is free with no ads and no paid tier, and it uses spaced repetition."],
-        ["How do I switch from Anki?", "Export each deck from Anki as .apkg with media and import it in Loopky. Review history starts fresh."]
+        [
+          "Is Loopky better than Anki?",
+          "For many learners. It is simpler, free on the phone, and has speaking practice and sharing built in. Anki has FSRS, full offline study, audio and LaTeX."
+        ],
+        [
+          "What is a free alternative to Quizlet?",
+          "Loopky is free with no ads and no paid tier, and it uses spaced repetition."
+        ],
+        [
+          "How do I switch from Anki?",
+          "Export each deck from Anki as .apkg with media and import it in Loopky. Review history starts fresh."
+        ]
       ]
     },
     "faq": {
@@ -352,18 +887,54 @@
       "lead": "What it costs, where it runs, what it imports, and where your data goes.",
       "heroAlt": "Loopky's Today screen with the daily queue",
       "faq": [
-        ["What is Loopky?", "A free flashcards app with spaced repetition. You make or import decks, study a few minutes a day, and each card comes back right before you forget it."],
-        ["Is it really free?", "Yes. No price, no subscription, no ads and no in-app purchases. The code is open source under MIT."],
-        ["Where does it run?", "Android 10 and later, on phones and tablets. On iPhone and iPad, iOS 18.2 and later, from the App Store. On a Mac, the same App Store app runs too. On computers, a command line tool also manages decks."],
-        ["Can I import Anki decks?", "Yes: .apkg with text, images and cloze, plus .txt, .csv and pasted lists. Audio, LaTeX and review history are not imported."],
-        ["How does it schedule cards?", "Fixed intervals per button: under 10 minutes for Again, then 1, 3 and 7 days by default, each adjustable up to 365."],
-        ["Can it read cards aloud?", "Yes, in 35 languages and variants, and Speak mode checks your pronunciation."],
-        ["Can I share decks?", "Yes. Publish a deck and share its link. Others can follow it or clone it."],
-        ["Are my decks private?", "No. Published decks are public and searchable. Your study progress stays under your own key."],
-        ["How do I sign in?", "With a Pubky key through the Pubky Ring app, or by creating an account in the app. No email or password."],
-        ["Does Loopky track me?", "No. No analytics, no telemetry, no crash reporting, no ads."],
-        ["Does it work offline?", "Partly. Offline reviews are saved and sent later, but loading decks needs a connection."],
-        ["Can an AI make decks for me?", "Yes. The command line tool is built for AI agents like Claude, ChatGPT and Gemini."]
+        [
+          "What is Loopky?",
+          "A free flashcards app with spaced repetition. You make or import decks, study a few minutes a day, and each card comes back right before you forget it."
+        ],
+        [
+          "Is it really free?",
+          "Yes. No price, no subscription, no ads and no in-app purchases. The code is open source under MIT."
+        ],
+        [
+          "Where does it run?",
+          "Android 10 and later, on phones and tablets. On iPhone and iPad, iOS 18.2 and later, from the App Store. On a Mac, the same App Store app runs too. On computers, a command line tool also manages decks."
+        ],
+        [
+          "Can I import Anki decks?",
+          "Yes: .apkg with text, images and cloze, plus .txt, .csv and pasted lists. Audio, LaTeX and review history are not imported."
+        ],
+        [
+          "How does it schedule cards?",
+          "Fixed intervals per button: under 10 minutes for Again, then 1, 3 and 7 days by default, each adjustable up to 365."
+        ],
+        [
+          "Can it read cards aloud?",
+          "Yes, in 35 languages and variants, and Speak mode checks your pronunciation."
+        ],
+        [
+          "Can I share decks?",
+          "Yes. Publish a deck and share its link. Others can follow it or clone it."
+        ],
+        [
+          "Are my decks private?",
+          "No. Published decks are public and searchable. Your study progress stays under your own key."
+        ],
+        [
+          "How do I sign in?",
+          "With a Pubky key through the Pubky Ring app, or by creating an account in the app. No email or password."
+        ],
+        [
+          "Does Loopky track me?",
+          "No. No analytics, no telemetry, no crash reporting, no ads."
+        ],
+        [
+          "Does it work offline?",
+          "Partly. Offline reviews are saved and sent later, but loading decks needs a connection."
+        ],
+        [
+          "Can an AI make decks for me?",
+          "Yes. The command line tool is built for AI agents like Claude, ChatGPT and Gemini."
+        ]
       ]
     }
   }

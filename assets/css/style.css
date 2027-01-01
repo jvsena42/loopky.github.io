@@ -810,6 +810,7 @@ a.feat h3 { color: var(--fg); }
 .split-art { display: flex; justify-content: center; }
 .split-copy p { color: var(--fg-2); font-size: 1.05rem; }
 .split-copy .ticks { margin-bottom: 0; }
+.split-copy .ticks + * { margin-top: 18px; }
 
 .dtable-wrap { overflow-x: auto; margin: 18px 0 6px; padding: 0; }
 .dtable { border-collapse: collapse; width: 100%; font-size: .95rem; }
@@ -821,6 +822,26 @@ a.feat h3 { color: var(--fg); }
 /* Card text on a deck page is whatever its author typed, a long URL included. */
 .cardpreview td { overflow-wrap: anywhere; }
 .table-note { margin-top: 10px; }
+
+/* A deck's cards printed on its page: the term, then what it means, in as many
+   columns as fit. */
+.wordlist { list-style: none; margin: 18px 0 0; padding: 0; columns: 260px; column-gap: 32px; }
+.wordlist li {
+  break-inside: avoid; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  padding: 8px 0; border-bottom: 1px solid var(--border); font-size: .97rem;
+}
+.wordlist li > * { min-width: 0; overflow-wrap: anywhere; }
+.wordlist b { color: var(--fg); }
+.wordlist span { color: var(--fg-2); }
+.wordlist-more { margin: 28px 0 0; }
+
+/* The .apkg converter. */
+.apkg { padding: 24px; margin-top: 18px; }
+.apkg-pick { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; font-weight: 700; }
+.apkg-pick input { font: inherit; font-weight: 400; width: 100%; min-width: 0; }
+.apkg #apkg-status { margin: 16px 0 0; color: var(--fg-2); }
+.apkg .cta-row[hidden] { display: none; }
+.apkg td { overflow-wrap: anywhere; min-width: 120px; }
 
 .cli-box.cli-hero { width: 100%; max-width: 560px; }
 .cli-box pre .c { color: rgba(237, 235, 241, .5); }

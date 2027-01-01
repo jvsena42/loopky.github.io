@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>用 AI 做記憶卡：Claude、ChatGPT 和 Gemini，支援匯入 Anki · Loopky</title>
+<title>用 AI 製作記憶卡：Claude、ChatGPT 或 Gemini · Loopky</title>
 <meta name="description" content="把主題、PDF、筆記或 Anki 牌組交給 Claude、ChatGPT 或 Gemini，它會寫好並發布記憶卡，你在手機上用間隔重複來學。另有 Claude 連接器，以及 Claude Code 和 Codex 外掛。">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
@@ -31,14 +31,14 @@
 <meta property="og:site_name" content="Loopky">
 <meta property="og:locale" content="zh_TW">
 <meta property="og:url" content="https://loopky.app/zh-hant/ai-flashcards/">
-<meta property="og:title" content="用 AI 做記憶卡：Claude、ChatGPT 和 Gemini，支援匯入 Anki · Loopky">
+<meta property="og:title" content="用 AI 製作記憶卡：Claude、ChatGPT 或 Gemini · Loopky">
 <meta property="og:description" content="把主題、PDF、筆記或 Anki 牌組交給 Claude、ChatGPT 或 Gemini，它會寫好並發布記憶卡，你在手機上用間隔重複來學。另有 Claude 連接器，以及 Claude Code 和 Codex 外掛。">
 <meta property="og:image" content="https://loopky.app/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="600">
 <meta property="og:image:alt" content="Loopky，一款免費的間隔重複記憶卡應用程式">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="用 AI 做記憶卡：Claude、ChatGPT 和 Gemini，支援匯入 Anki · Loopky">
+<meta name="twitter:title" content="用 AI 製作記憶卡：Claude、ChatGPT 或 Gemini · Loopky">
 <meta name="twitter:description" content="把主題、PDF、筆記或 Anki 牌組交給 Claude、ChatGPT 或 Gemini，它會寫好並發布記憶卡，你在手機上用間隔重複來學。另有 Claude 連接器，以及 Claude Code 和 Codex 外掛。">
 <meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
 <meta name="twitter:image:alt" content="Loopky，一款免費的間隔重複記憶卡應用程式">
@@ -62,7 +62,7 @@ function iosShots() {
 }
 </script>
 
-<link rel="stylesheet" href="../../assets/css/style.css?v=b132f4be">
+<link rel="stylesheet" href="../../assets/css/style.css?v=12bad7e2">
 
 <script type="application/ld+json">
 {
@@ -71,13 +71,13 @@ function iosShots() {
     {
       "@type": "Article",
       "@id": "https://loopky.app/zh-hant/ai-flashcards/#page",
-      "headline": "讓你的 AI 來寫記憶卡",
-      "name": "用 AI 做記憶卡：Claude、ChatGPT 和 Gemini，支援匯入 Anki · Loopky",
+      "headline": "用 Claude、ChatGPT 或 Gemini 製作記憶卡",
+      "name": "用 AI 製作記憶卡：Claude、ChatGPT 或 Gemini · Loopky",
       "description": "把主題、PDF、筆記或 Anki 牌組交給 Claude、ChatGPT 或 Gemini，它會寫好並發布記憶卡，你在手機上用間隔重複來學。另有 Claude 連接器，以及 Claude Code 和 Codex 外掛。",
       "url": "https://loopky.app/zh-hant/ai-flashcards/",
       "inLanguage": "zh-Hant",
       "datePublished": "2026-09-26",
-      "dateModified": "2026-12-25",
+      "dateModified": "2027-01-01",
       "image": "https://loopky.app/assets/img/og.png",
       "author": {
         "@type": "Person",
@@ -212,7 +212,7 @@ function iosShots() {
 <main id="main">
 
 <section class="ghero">
-  <div class="wrap ghero-in ghero-wide">
+  <div class="wrap ghero-in">
     <div class="ghero-copy">
       <nav class="crumbs" aria-label="Breadcrumb">
         <ol>
@@ -221,7 +221,7 @@ function iosShots() {
         </ol>
       </nav>
       <p class="eyebrow">AI 記憶卡製作</p>
-      <h1>讓你的 AI 來寫記憶卡</h1>
+      <h1>用 Claude、ChatGPT 或 Gemini 製作記憶卡</h1>
       <p class="lead">把一個主題或一個檔案交給 Claude、ChatGPT 或 Gemini。它會寫好卡片，把牌組發布到你的手機上。</p>
       <div class="cta-row">
         <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-zh-Hant.png" width="175" height="52" alt="立即下載 Google Play"></a>
@@ -230,14 +230,7 @@ function iosShots() {
       <p class="fineprint">免費。沒有廣告。開源。</p>
     </div>
     <div class="ghero-art">
-      <div class="cli-box cli-hero" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
-<span class="p">$</span> loopky login
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --from-file cards.tsv --dry-run --json
-<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
-    --tag spanish --from-file cards.tsv \
-    --front-lang es-ES --back-lang en-US --listen --speak
-<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 裡做好的牌組" loading="eager" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
@@ -270,9 +263,24 @@ function iosShots() {
 </section>
 
 <section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>在 Claude 裡做記憶卡，只要三步</h2>
+      <p>Loopky 有給 Claude 用的連接器，網頁版、桌面版和手機版都能用，什麼都不用安裝。</p>
+      <ul class="ticks">
+        <li>在 Claude 中開啟 設定 → 連接器，找到 Loopky 並連接。登入只需在手機上核准一次。</li>
+        <li>直接提出要求：「用這些筆記做 30 張記憶卡」，把筆記或主題放進聊天裡。</li>
+        <li>檢查 Claude 給你看的清單，請它發布，然後打開 Loopky 開始學習。</li>
+      </ul>
+      <p><a class="textlink" href="https://claude.ai/directory/loopky">在 Claude 目錄中開啟 Loopky</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap split">
     <div class="split-copy">
-      <h2>提示詞</h2>
+      <h2>ChatGPT、Gemini 等其他 AI：使用提示詞</h2>
       <p>把這段貼給你的 AI，填上主題或附上檔案。登入由你在手機上確認。</p>
     </div>
     <div class="split-art">
@@ -305,29 +313,39 @@ Not installed? Read the skill and follow it:
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap split">
+<section class="section section-alt">
+  <div class="wrap split split-rev">
     <div class="split-copy">
       <h2>然後在手機上學習</h2>
       <p>牌組會出現在 Loopky 裡，可以直接用間隔重複學習，語言牌組還有語音。AI 寫的卡片請檢查一下有沒有錯誤。</p>
     </div>
     <div class="split-art">
-      <img class="shot" src="../../assets/img/guides/phone-deck.webp" data-ios-src="../../assets/img/guides/phone-deck-ios.webp" data-ios-height="1200" width="540" height="1200" alt="Loopky 裡做好的牌組" loading="lazy" decoding="async"><script>iosShots()</script>
+      <img class="shot" src="../../assets/img/guides/phone-answer.webp" data-ios-src="../../assets/img/guides/phone-answer-ios.webp" data-ios-height="1200" width="540" height="1200" alt="替卡片評分，每個按鈕顯示下次複習時間" loading="lazy" decoding="async"><script>iosShots()</script>
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="wrap split split-solo">
+<section class="section">
+  <div class="wrap split">
     <div class="split-copy">
       <h2>什麼都不用你裝</h2>
       <p>AI 會自己安裝 Loopky，macOS、Linux 都行，在瀏覽器裡和 AI 聊天時也可以。也有 Homebrew、.deb 套件和 Docker。在 Windows 上，請改用給 Claude 用的 Loopky 連接器。</p>
       <p><a class="textlink" href="https://github.com/jvsena42/loopky/tree/main/cli">查看 CLI 文件</a></p>
     </div>
+    <div class="split-art">
+      <div class="cli-box" aria-hidden="true"><div class="cli-bar"><span>loopky</span></div><pre><code><span class="c"># Your AI agent runs these for you</span>
+<span class="p">$</span> loopky login
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --from-file cards.tsv --dry-run --json
+<span class="p">$</span> loopky deck create --title &quot;Spanish verbs&quot; \
+    --tag spanish --from-file cards.tsv \
+    --front-lang es-ES --back-lang en-US --listen --speak
+<span class="c"># Open Loopky on your phone and start studying</span></code></pre></div>
+    </div>
   </div>
 </section>
 
-<section class="section" id="questions">
+<section class="section section-alt" id="questions">
   <div class="wrap">
     <h2>常見問題</h2>
     <div class="faqlist">
@@ -379,6 +397,7 @@ Not installed? Read the skill and follow it:
     <h2>更多關於 Loopky</h2>
     <nav class="guide-links" aria-label="更多關於 Loopky">
       <a class="card" href="../../zh-hant/anki-alternative/">從 Anki 轉過來<span>帶上你的 .apkg 牌組，不再需要外掛。</span></a>
+      <a class="card" href="../../zh-hant/open-apkg-file/">開啟 .apkg 檔案<span>查看卡片，或存成 CSV、TXT。</span></a>
       <a class="card" href="../../zh-hant/language-learning/">語言學習者<span>聽每個詞，跟著說，牢牢記住。</span></a>
       <a class="card" href="../../zh-hant/study-while-driving/">開車時學習<span>在車裡朗讀卡片，用車上的按鍵作答。</span></a>
       <a class="card" href="../../zh-hant/medical-students/">醫學生<span>你的醫學院牌組，圖片和克漏字都在。</span></a>
@@ -406,6 +425,7 @@ Not installed? Read the skill and follow it:
       <a href="https://apps.apple.com/app/id6818114611">App Store</a>
       <a href="https://github.com/jvsena42/loopky">原始碼</a>
       <a href="../../learn-english/">學英語</a>
+      <a href="../../decks/">現成牌組</a>
       <a href="../../privacy/">隱私</a>
       <a href="../../terms/">條款</a>
       <a href="../../support/">支援</a>

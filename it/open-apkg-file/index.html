@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aprire un file .apkg online e convertirlo in CSV o TXT · Loopky</title>
+<meta name="description" content="Guarda cosa c’è in un file .apkg di Anki senza installare Anki e salva le carte in CSV o TXT. Gratis, e il file non lascia il tuo dispositivo.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#FF5C00" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0D0B11" media="(prefers-color-scheme: dark)">
+<meta name="apple-itunes-app" content="app-id=6818114611">
+<link rel="canonical" href="https://loopky.app/it/open-apkg-file/">
+<link rel="alternate" hreflang="en" href="https://loopky.app/open-apkg-file/">
+<link rel="alternate" hreflang="pt-BR" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="pt" href="https://loopky.app/pt-br/open-apkg-file/">
+<link rel="alternate" hreflang="es" href="https://loopky.app/es/open-apkg-file/">
+<link rel="alternate" hreflang="fr" href="https://loopky.app/fr/open-apkg-file/">
+<link rel="alternate" hreflang="de" href="https://loopky.app/de/open-apkg-file/">
+<link rel="alternate" hreflang="it" href="https://loopky.app/it/open-apkg-file/">
+<link rel="alternate" hreflang="ja" href="https://loopky.app/ja/open-apkg-file/">
+<link rel="alternate" hreflang="ko" href="https://loopky.app/ko/open-apkg-file/">
+<link rel="alternate" hreflang="vi" href="https://loopky.app/vi/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hans" href="https://loopky.app/zh-hans/open-apkg-file/">
+<link rel="alternate" hreflang="zh-Hant" href="https://loopky.app/zh-hant/open-apkg-file/">
+<link rel="alternate" hreflang="x-default" href="https://loopky.app/open-apkg-file/">
+<link rel="icon" href="../../assets/img/logo.png" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/logo.png">
+<link rel="alternate" type="text/plain" title="Loopky for LLMs" href="../../llms.txt">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Loopky">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://loopky.app/it/open-apkg-file/">
+<meta property="og:title" content="Aprire un file .apkg online e convertirlo in CSV o TXT · Loopky">
+<meta property="og:description" content="Guarda cosa c’è in un file .apkg di Anki senza installare Anki e salva le carte in CSV o TXT. Gratis, e il file non lascia il tuo dispositivo.">
+<meta property="og:image" content="https://loopky.app/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aprire un file .apkg online e convertirlo in CSV o TXT · Loopky">
+<meta name="twitter:description" content="Guarda cosa c’è in un file .apkg di Anki senza installare Anki e salva le carte in CSV o TXT. Gratis, e il file non lascia il tuo dispositivo.">
+<meta name="twitter:image" content="https://loopky.app/assets/img/og.png">
+<meta name="twitter:image:alt" content="Loopky, un’app di flashcard gratuita con ripetizione dilazionata">
+
+<script>
+/* The theme a visitor picked on the home page, before the first paint. */
+(function () {
+  try {
+    var t = localStorage.getItem('loopky.theme');
+    if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+  } catch (e) { /* storage can be off */ }
+})();
+/* Apple devices see the iOS screenshots. */
+function iosShots() {
+  if (!/iPhone|iPad|iPod|Macintosh/i.test(navigator.userAgent)) return;
+  [].forEach.call(document.querySelectorAll('img[data-ios-src]'), function (img) {
+    img.height = img.getAttribute('data-ios-height');
+    img.src = img.getAttribute('data-ios-src');
+    img.removeAttribute('data-ios-src');
+  });
+}
+</script>
+
+<link rel="stylesheet" href="../../assets/css/style.css?v=12bad7e2">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://loopky.app/it/open-apkg-file/#page",
+      "headline": "Apri un file .apkg senza Anki",
+      "name": "Aprire un file .apkg online e convertirlo in CSV o TXT · Loopky",
+      "description": "Guarda cosa c’è in un file .apkg di Anki senza installare Anki e salva le carte in CSV o TXT. Gratis, e il file non lascia il tuo dispositivo.",
+      "url": "https://loopky.app/it/open-apkg-file/",
+      "inLanguage": "it",
+      "datePublished": "2027-01-01",
+      "dateModified": "2027-01-01",
+      "image": "https://loopky.app/assets/img/og.png",
+      "author": {
+        "@type": "Person",
+        "name": "João Victor Sena",
+        "url": "https://github.com/jvsena42"
+      },
+      "publisher": {
+        "@id": "https://loopky.app/#org"
+      },
+      "isPartOf": {
+        "@id": "https://loopky.app/#website"
+      },
+      "about": {
+        "@id": "https://loopky.app/#app"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Loopky",
+          "item": "https://loopky.app/it/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Aprire un file .apkg",
+          "item": "https://loopky.app/it/open-apkg-file/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://loopky.app/it/open-apkg-file/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Che cos’è un file .apkg?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un pacchetto di mazzi di Anki, l’app di flashcard. Contiene uno o più mazzi con note, immagini e audio. Un .colpkg è la stessa cosa per l’intera collezione."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Come apro un .apkg su Android o iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aprilo in Loopky, AnkiDroid o AnkiMobile. Loopky è gratis su entrambi, e le carte ripartono da zero."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso trasformare un TXT o CSV in flashcard?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Loopky importa direttamente i file .txt e .csv, e puoi anche incollare una lista. Non serve creare prima un .apkg."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Il convertitore conserva immagini e audio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Salva il testo di ogni campo e le etichette. Per tenere le immagini, importa il file .apkg in Loopky."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#main">Vai al contenuto</a>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="../">
+      <img src="../../assets/img/logo.png" width="34" height="34" alt="Loopky">
+      <span>Loopky</span>
+    </a>
+    <div class="topright">
+      <label class="lang">
+        <span class="sr-only">Lingua</span>
+        <select id="lang-select">
+          <option value="../../open-apkg-file/" data-lang="en">English</option>
+          <option value="../../pt-br/open-apkg-file/" data-lang="pt-BR">Português</option>
+          <option value="../../es/open-apkg-file/" data-lang="es">Español</option>
+          <option value="../../fr/open-apkg-file/" data-lang="fr">Français</option>
+          <option value="../../de/open-apkg-file/" data-lang="de">Deutsch</option>
+          <option value="../../it/open-apkg-file/" data-lang="it" selected>Italiano</option>
+          <option value="../../ja/open-apkg-file/" data-lang="ja">日本語</option>
+          <option value="../../ko/open-apkg-file/" data-lang="ko">한국어</option>
+          <option value="../../vi/open-apkg-file/" data-lang="vi">Tiếng Việt</option>
+          <option value="../../zh-hans/open-apkg-file/" data-lang="zh-Hans">简体中文</option>
+          <option value="../../zh-hant/open-apkg-file/" data-lang="zh-Hant">繁體中文</option>
+        </select>
+      </label>
+      <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky" data-get-app>Scarica l’app</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="ghero">
+  <div class="wrap ghero-in">
+    <div class="ghero-copy">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="../">Loopky</a></li>
+          <li aria-current="page">Aprire un file .apkg</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Visualizzatore e convertitore .apkg</p>
+      <h1>Apri un file .apkg senza Anki</h1>
+      <p class="lead">Un .apkg è un mazzo di flashcard esportato da Anki. Leggi qui le carte, convertile in CSV o TXT o studia il mazzo sul telefono.</p>
+      <div class="cta-row">
+        <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-it.png" width="175" height="52" alt="Disponibile su Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-it.svg" width="156" height="52" alt="Scarica su App Store"></a>
+      </div>
+      <p class="fineprint">Gratis. Senza pubblicità. Open source.</p>
+    </div>
+    <div class="ghero-art">
+      <img class="shot" src="../../assets/img/guides/phone-decks.webp" data-ios-src="../../assets/img/guides/phone-decks-ios.webp" data-ios-height="1200" width="540" height="1200" alt="La libreria dei mazzi di Loopky con il pulsante Importa da Anki" loading="eager" decoding="async"><script>iosShots()</script>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="converter">
+  <div class="wrap">
+    <h2>Convertire .apkg in CSV o TXT</h2>
+    <p>Scegli il file. Viene letto nel tuo browser e non viene caricato da nessuna parte.</p>
+    <div class="card apkg" id="apkg" data-reading="Lettura del file…" data-found="Note trovate: {n}. Le prime sono qui sotto." data-field="Campo {n}" data-tags="Etichette" data-new="Questo file usa il formato più recente di Anki, che il tuo browser non può aprire. In Anki, esportalo di nuovo con &quot;Support older Anki versions&quot; spuntato." data-bad="Non sembra un mazzo di Anki, oppure il file è danneggiato.">
+      <label class="apkg-pick"><span>Scegli un file .apkg</span><input type="file" id="apkg-file" accept=".apkg,.colpkg"></label>
+      <p id="apkg-status" role="status">Nessun file scelto per ora. Serve JavaScript.</p>
+      <div class="cta-row" id="apkg-out" hidden>
+        <button type="button" class="btn" id="apkg-csv">Scarica CSV</button>
+        <button type="button" class="btn btn-ghost" id="apkg-txt">Scarica TXT</button>
+      </div>
+      <div class="dtable-wrap" id="apkg-preview" tabindex="0" role="region" aria-label="Le prime carte del file" hidden></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid-feat">
+      <article class="card feat">
+        <span class="ico ico-orange" aria-hidden="true">👀</span>
+        <h2 class="h3">Prima vedi le carte</h2>
+        <p>Le prime note compaiono nella pagina, con tutti i campi.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-purple" aria-hidden="true">📄</span>
+        <h2 class="h3">CSV o TXT</h2>
+        <p>Il CSV si apre in Excel e Google Sheets. Il TXT è separato da tabulazioni, pronto da incollare in un’altra app.</p>
+      </article>
+      <article class="card feat">
+        <span class="ico ico-blue" aria-hidden="true">🔒</span>
+        <h2 class="h3">Non si carica nulla</h2>
+        <p>Fa tutto il tuo browser, e il mazzo resta sul tuo dispositivo.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Studia il file .apkg sul telefono</h2>
+      <p>Installa Loopky, apri il file .apkg con l’app e scegli i campi fronte e retro. Passano testo, immagini e cloze; audio e cronologia dei ripassi no.</p>
+      <p><a class="textlink" href="../anki-alternative/">Cosa arriva da Anki</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap split split-solo">
+    <div class="split-copy">
+      <h2>Cosa c’è in un .apkg</h2>
+      <p>È un file zip: un piccolo database con le note, più le immagini e gli audio. Il convertitore prende il testo delle note. Immagini e suoni restano nel file .apkg.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="questions">
+  <div class="wrap">
+    <h2>Domande</h2>
+    <div class="faqlist">
+      <details class="card" open>
+        <summary>Che cos’è un file .apkg?</summary>
+        <p>Un pacchetto di mazzi di Anki, l’app di flashcard. Contiene uno o più mazzi con note, immagini e audio. Un .colpkg è la stessa cosa per l’intera collezione.</p>
+      </details>
+      <details class="card">
+        <summary>Come apro un .apkg su Android o iPhone?</summary>
+        <p>Aprilo in Loopky, AnkiDroid o AnkiMobile. Loopky è gratis su entrambi, e le carte ripartono da zero.</p>
+      </details>
+      <details class="card">
+        <summary>Posso trasformare un TXT o CSV in flashcard?</summary>
+        <p>Sì. Loopky importa direttamente i file .txt e .csv, e puoi anche incollare una lista. Non serve creare prima un .apkg.</p>
+      </details>
+      <details class="card">
+        <summary>Il convertitore conserva immagini e audio?</summary>
+        <p>No. Salva il testo di ogni campo e le etichette. Per tenere le immagini, importa il file .apkg in Loopky.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-band">
+  <div class="wrap cta-in">
+    <h2>Learn anything, remember everything.</h2>
+    <p>Bastano pochi minuti al giorno.</p>
+    <div class="cta-row center">
+      <a class="store-badge" href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky"><img src="../../assets/img/badges/google-play-it.png" width="175" height="52" alt="Disponibile su Google Play"></a>
+        <a class="store-badge" href="https://apps.apple.com/app/id6818114611"><img src="../../assets/img/badges/app-store-it.svg" width="156" height="52" alt="Scarica su App Store"></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Altro su Loopky</h2>
+    <nav class="guide-links" aria-label="Altro su Loopky">
+      <a class="card" href="../../it/anki-alternative/">Se arrivi da Anki<span>Porta i tuoi mazzi .apkg e dimentica gli add-on.</span></a>
+      <a class="card" href="../../it/language-learning/">Chi studia le lingue<span>Ascolta ogni parola, ripetila, tienila per sempre.</span></a>
+      <a class="card" href="../../it/study-while-driving/">Studiare mentre guidi<span>Carte lette ad alta voce in auto, a cui rispondi con i suoi pulsanti.</span></a>
+      <a class="card" href="../../it/medical-students/">Studenti di medicina<span>I tuoi mazzi di medicina, con immagini e cloze.</span></a>
+      <a class="card" href="../../it/law-students/">Giurisprudenza ed esame di avvocato<span>Articoli, massime ed esame di avvocato, con l’IA.</span></a>
+      <a class="card" href="../../it/teachers/">Insegnanti e gruppi di studio<span>Pubblica un mazzo una volta e invia un solo link.</span></a>
+      <a class="card" href="../../it/ai-flashcards/">Flashcard create con l’IA<span>Claude, ChatGPT o Gemini scrivono il mazzo per te.</span></a>
+      <a class="card" href="../../it/spaced-repetition/">Cos’è la ripetizione dilazionata?<span>Come funziona, e come scrivere carte che restano.</span></a>
+      <a class="card" href="../../it/compare/">Loopky, Anki o Quizlet?<span>Quale app di flashcard per quale studente.</span></a>
+      <a class="card" href="../../it/faq/">Domande e risposte<span>Prezzo, piattaforme, privacy, Anki e accesso.</span></a>
+      <a class="card" href="../../it/concorsi-pubblici/">Concorsi pubblici<span>Bando, norme e quiz sbagliati diventano carte.</span></a>
+    </nav>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <p class="foot-brand">
+      <img src="../../assets/img/logo.png" width="22" height="22" alt="">
+      <span>Loopky</span>
+    </p>
+    <nav class="footlinks">
+      <a href="../">Home</a>
+      <a href="https://play.google.com/store/apps/details?id=com.github.jvsena42.loopky">Google Play</a>
+      <a href="https://apps.apple.com/app/id6818114611">App Store</a>
+      <a href="https://github.com/jvsena42/loopky">Codice sorgente</a>
+      <a href="../../learn-english/it/">Impara l’inglese</a>
+      <a href="../../decks/">Mazzi pronti</a>
+      <a href="../../privacy/">Privacy</a>
+      <a href="../../terms/">Termini</a>
+      <a href="../../support/">Assistenza</a>
+      <a href="../../llms.txt">llms.txt</a>
+    </nav>
+    <p class="foot-note">Costruita su Pubky. Licenza MIT.</p>
+  </div>
+</footer>
+
+<script>
+/* The picker goes to this guide in the chosen language, and remembers the choice for
+   the home page, which reads the same key. */
+(function () {
+  var sel = document.getElementById('lang-select');
+  if (!sel) return;
+  sel.addEventListener('change', function () {
+    var opt = sel.options[sel.selectedIndex];
+    try { localStorage.setItem('loopky.lang', opt.getAttribute('data-lang')); } catch (e) { /* storage can be off */ }
+    location.href = opt.value;
+  });
+})();
+/* "Get the app" goes to the App Store on an iPhone, an iPad or a Mac, which all run the
+   Apple app. On an iPhone or iPad, where Google Play has nothing, the Google Play buttons
+   beside the App Store ones are hidden too; a Mac keeps them, as its owner may carry an
+   Android phone. */
+(function () {
+  var ua = navigator.userAgent;
+  if (/Android/i.test(ua) || !/iPhone|iPad|iPod|Macintosh/i.test(ua)) return;
+  [].forEach.call(document.querySelectorAll('a[data-get-app]'), function (a) { a.href = 'https://apps.apple.com/app/id6818114611'; });
+  if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
+  [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
+})();
+</script>
+<script src="../../assets/js/apkg.js?v=c19b13cb"></script>
+</body>
+</html>
