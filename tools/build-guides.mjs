@@ -143,7 +143,7 @@ const LAYOUT = {
        line comes last, where it read as a page for programmers when it was the hero. */
     hero: P('phone-deck'), icons: ['📂', '👀', '🔒', '☁️'],
     sections: [{ link: 'https://claude.ai/directory/loopky' }, P('phone-answer'), { terminal: TERM_AI, link: `${GH}/tree/main/cli` }],
-    prompt: true, promptAfter: 0,
+    prompt: true, promptAfter: 0, builder: true,
   },
   'spaced-repetition': {
     hero: P('phone-answer'), icons: ['📉', '📅', '🧠'],
@@ -253,6 +253,8 @@ const COPY_SCRIPT = `
   if (!btn || !code) return;
   var label = btn.textContent;
   var select = function () {
+    var box = code.closest('details');
+    if (box) box.open = true;
     var r = document.createRange();
     r.selectNodeContents(code);
     var s = window.getSelection();
@@ -275,6 +277,50 @@ const COPY_SCRIPT = `
   document.querySelectorAll('.ai-app').forEach(function (a) {
     a.addEventListener('click', function () { copy(null); });
   });
+})();
+`;
+
+/* The home page's prompt builder, on the AI flashcards page: an idea fills the request
+   box, and typing in it repaints the prompt and the links that carry it. app.js does this
+   on the home page. aiPrompt and aiAppUrl are printed from i18n.js, so a page that loads
+   neither file still writes the same prompt. */
+const IDEA_ICON = Object.fromEntries([...read('index.html')
+  .matchAll(/data-idea="([\w-]+)"[^>]*><span aria-hidden="true">([^<]+)</g)].map(([, id, icon]) => [id, icon]));
+for (const id of IDEAS) if (!IDEA_ICON[id]) throw new Error(`index.html has no button for the idea "${id}"`);
+const BUILDER_SCRIPT = `
+/* The prompt builder, as on the home page. */
+(function () {
+  var AI_PROMPT = ${JSON.stringify(AI_PROMPT).replace(/</g, '\\u003c')};
+  var AI_APPS = ${JSON.stringify(AI_APPS).replace(/</g, '\\u003c')};
+  ${aiPrompt}
+  ${aiAppUrl}
+  var ask = document.getElementById('ai-ask');
+  var code = document.querySelector('#ai-prompt code');
+  var ideas = document.querySelectorAll('#ideas [data-idea]');
+  function fit() {
+    ask.style.height = 'auto';
+    ask.style.height = ask.scrollHeight + 2 + 'px';
+  }
+  function paint() {
+    var text = ask.value.trim();
+    text = text ? aiPrompt(text) : AI_PROMPT;
+    code.textContent = text;
+    document.querySelectorAll('.ai-app[data-ai]').forEach(function (a) {
+      var href = aiAppUrl(a.getAttribute('data-ai'), text);
+      if (href) a.href = href;
+    });
+    fit();
+  }
+  ask.addEventListener('input', paint);
+  ideas.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      ideas.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      ask.value = btn.getAttribute('data-ask');
+      paint();
+    });
+  });
+  /* A browser that restores typed text on Back restores it without an input event. */
+  window.addEventListener('pageshow', paint);
 })();
 `;
 
@@ -361,7 +407,23 @@ ${p.features.map((f, i) => `      <article class="card feat">
   }
 
   /* The prompt box: the plain prompt, or one carrying this page's own request. */
-  const promptText = p.promptAsk ? aiPrompt(p.promptAsk) : AI_PROMPT;
+  const ideaAsk = (id) => tr(`idea.${id}.p`);
+  const promptText = L.builder ? aiPrompt(ideaAsk(IDEAS[0]))
+    : p.promptAsk ? aiPrompt(p.promptAsk) : AI_PROMPT;
+  const builder = () => `
+        <div class="cli-body">
+          <p class="cli-label">${esc(tr('cli.pick'))}</p>
+          <div class="ideas" id="ideas">
+${IDEAS.map((id, i) => `            <button type="button" class="idea" data-idea="${id}" data-ask="${esc(ideaAsk(id))}" aria-pressed="${i === 0}"><span aria-hidden="true">${IDEA_ICON[id]}</span> <span>${esc(tr(`idea.${id}.t`))}</span></button>`).join('\n')}
+          </div>
+          <label class="cli-label" for="ai-ask">${esc(tr('cli.asklabel'))}</label>
+          <textarea id="ai-ask" class="cli-ask" rows="4">${esc(ideaAsk(IDEAS[0]))}</textarea>
+          <p class="cli-hint">${esc(tr('cli.hint'))}</p>
+        </div>
+        <details class="cli-full">
+          <summary>${esc(tr('cli.full'))}</summary>
+          <pre id="ai-prompt"><code>${esc(promptText)}</code></pre>
+        </details>`;
   const promptBlock = () => `<section class="${open()}">
   <div class="wrap split">
     <div class="split-copy">
@@ -373,8 +435,8 @@ ${p.features.map((f, i) => `      <article class="card feat">
         <div class="cli-bar">
           <span>${esc(tr('cli.promptlabel'))}</span>
           <button type="button" class="btn btn-sm" id="copy-prompt" data-copied="${esc(tr('cli.copied'))}">${esc(tr('cli.copy'))}</button>
-        </div>
-        <pre id="ai-prompt"><code>${esc(promptText)}</code></pre>
+        </div>${L.builder ? builder() : `
+        <pre id="ai-prompt"><code>${esc(promptText)}</code></pre>`}
         <div class="cli-open">
           <span>${esc(tr('cli.open'))}</span>
 ${AI_APPS.map(([id, name]) => `          <a class="ai-app" data-ai="${id}" href="${esc(aiAppUrl(id, promptText))}" target="_blank" rel="noopener" title="${esc(name)}"><img src="${prefix}assets/img/ai/${id}.svg" alt="${esc(name)}" width="22" height="22"></a>`).join('\n')}
@@ -626,7 +688,7 @@ ${others}
   if (/Macintosh/i.test(ua) && !(navigator.maxTouchPoints > 1)) return;
   [].forEach.call(document.querySelectorAll('.cta-row a[href^="https://play.google.com/"]'), function (a) { a.hidden = true; });
 })();
-${L.prompt ? COPY_SCRIPT : ''}</script>${L.tool ? `\n<script src="${prefix}assets/js/apkg.js?v=${stampFor('assets/js/apkg.js')}"></script>` : ''}
+${L.prompt ? COPY_SCRIPT : ''}${L.builder ? BUILDER_SCRIPT : ''}</script>${L.tool ? `\n<script src="${prefix}assets/js/apkg.js?v=${stampFor('assets/js/apkg.js')}"></script>` : ''}
 </body>
 </html>
 `;

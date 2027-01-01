@@ -658,7 +658,7 @@
         }
       ],
       "promptH": "ChatGPT, Gemini và AI khác: dùng prompt",
-      "promptP": "Dán đoạn này vào AI của bạn, rồi điền chủ đề hoặc đính kèm một tệp. Bạn duyệt đăng nhập trên điện thoại.",
+      "promptP": "Chọn một ý tưởng hoặc viết yêu cầu của bạn, sao chép prompt rồi dán vào AI. Bạn có thể đính kèm tệp ở đó. Bạn duyệt đăng nhập trên điện thoại.",
       "sections": [
         {
           "h": "Tạo thẻ trong Claude qua ba bước",

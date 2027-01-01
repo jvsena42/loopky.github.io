@@ -658,7 +658,7 @@
         }
       ],
       "promptH": "ChatGPT, Gemini et les autres : utilisez le prompt",
-      "promptP": "Collez ceci dans votre IA, puis indiquez le sujet ou joignez un fichier. Vous validez la connexion sur votre téléphone.",
+      "promptP": "Choisissez une idée ou écrivez votre demande, copiez le prompt et collez-le dans votre IA. Vous pouvez y joindre un fichier. Vous validez la connexion sur votre téléphone.",
       "sections": [
         {
           "h": "Des flashcards dans Claude en trois étapes",

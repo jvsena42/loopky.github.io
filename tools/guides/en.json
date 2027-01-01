@@ -658,7 +658,7 @@
         }
       ],
       "promptH": "ChatGPT, Gemini and others: use the prompt",
-      "promptP": "Paste this into your AI, then fill in the topic or attach a file. You approve the sign-in on your phone.",
+      "promptP": "Pick an idea or write your own request, copy the prompt and paste it into your AI. You can attach a file there. You approve the sign-in on your phone.",
       "sections": [
         {
           "h": "Make flashcards in Claude, in three steps",

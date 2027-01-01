@@ -183,7 +183,9 @@ build in `--check` mode and fails when the output is stale, and it fails when a
 language's JSON drifts from `en.json` (a missing key, a question too few). Adding a
 guide means a slug in `tools/guides.mjs`, a layout entry, and the text in all eleven
 files. The pages carry no script beyond the theme and the language picker, apart from
-the copy button beside a prompt and the converter on `/open-apkg-file/`.
+the copy button beside a prompt, the prompt builder on `/ai-flashcards/` and the
+converter on `/open-apkg-file/`. The builder is the home page's: its ideas, words and
+prompt are read from `index.html` and `i18n.js` at build time.
 
 That converter (`assets/js/apkg.js`) reads an Anki `.apkg` in the browser and saves its
 text as CSV or TXT. Nothing is uploaded, and the page says so, so keep it that way. It
